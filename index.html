@@ -1991,7 +1991,7 @@ const TIPS = {
   situation: "A way of slicing the same consensus picks, such as favorite or underdog.",
   score: "The pick score the game had at its last run before kickoff. Higher means more evidence backs the pick; it is not a win probability.",
   scorebelow: "Record of games that scored below the slider value.",
-  wilsonmin: "Wilson score is a cautious estimate of a pattern's true win rate: a high win rate over few games is marked down. Above 50% suggests the edge is real, not luck. The slider shows the record of games at or above this value.",
+  wilsonmin: "Wilson score is a cautious estimate of a pattern's true win rate: a high win rate over few games is marked down. It is measured on the same games the pattern was found on, so even above 50% it can overstate the edge. The slider shows the record of games at or above this value, using the score each game had before kickoff.",
   undefeated: "Consensus record in games that, when their card locked, fit at least one winning combination and no losing one (the card's 'winning, 0 losing'). Rebuilt for every graded game from the history available the day before, so it does not look ahead.",
   net: "Wins minus losses. +5 means five more wins than losses.",
 };
@@ -2156,7 +2156,7 @@ function moneyBetsHtml(keys) {
   mbKeys = keys;
   if (!splitsHist && !splitsHistFailed) loadSplitsHist().then(renderMb);
   return `<div class="perf-sub" style="margin-top:16px">Money vs bets</div>`
-    + `<div class="perf-note">Consensus record by how much of the money, compared with the bets, is on the team we picked, using Circa splits from the last run before kickoff. Circa is the biggest book in the country, so the most volume flows through it. `
+    + `<div class="perf-note">Consensus record by how much of the money, compared with the bets, is on the team we picked, using Circa splits from the last run before kickoff. Circa is a high-limit book that sharp bettors are known to use. `
     + `High ratios are rare, so read small samples as leads, not conclusions.</div>`
     + `<div id="mb-wrap">${mbInnerHtml()}</div>`;
 }
@@ -2292,12 +2292,12 @@ function renderTracker() {
     const found = r.all ? `${trkRec(r.all)}<br><span class="books-dim">all games</span>` : trkRec(r.found), held = r.all ? "none" : trkRec(r.test);
     return `<tr><td class="trk-combo">${r.c.map(trackText).join("<br>+ ")}${r.note ? ` <span class="books-dim">(${r.note})</span>` : ""}</td><td>${found}</td><td>${held}</td><td><b>${trkRec(fw)}</b></td></tr>`;
   }).join("");
-  body.innerHTML = `<div class="perf-note">${t.held ? TRACK_NOTES.held : TRACK_NOTES.weak}</div>`
+  body.innerHTML = `<div class="perf-note">${t.held ? TRACK_NOTES.held : TRACK_NOTES.weak}${t.rows.some(r => r.all) ? " Rows marked 'no held-out check' were found on all of the games, so they have no held-out record, only the shuffle-test result." : ""}</div>`
     + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>${sport.label} combination (consensus pick)</th>`
     + `<th>${tip("Found", "Record on the first 60% of this league's graded games up to 2026-11-29, where the combination was picked as a top performer. Inflated by the search.")}</th>`
     + `<th>${tip("Held-out", "Record on the later 40% of those games, which the search had not seen. A fairer check than Found.")}</th>`
     + `<th>${tip("Forward", "Live record on games graded since " + TRACK_START + ". The only number here that is not affected by the search.")}</th></tr></thead><tbody>${rows}</tbody></table>`
-    + `<div class="tracker-note">Break-even against the spread is about 52.4%. A combination is worth building into the pick score only if its Forward record stays well above that over roughly 50 or more games. Games from before ${fmtDate(TRACK_START)} are never counted in Forward.</div>`;
+    + `<div class="tracker-note">Break-even against the spread is about 52.4%. A combination is only a candidate for the pick score after at least 100 forward games with a 90% or better Chance and a forward win rate of 55% or more (see the Chance column on the All leagues tab). Games from before ${fmtDate(TRACK_START)} are never counted in Forward.</div>`;
 }
 
 
@@ -2347,9 +2347,9 @@ function leansTableHtml() {
       + `<td><b>${trkRec(fwd)}</b></td><td><b>${Math.round(chanceBeatsBreakEven(fw[0], fw[1], fwd[0], fwd[1]) * 100)}%</b></td></tr>`;
   }).join("");
   return `<div class="perf-sub" style="margin-top:16px">Watch list (not screened in)</div>`
-    + `<div class="perf-note">Traits and combinations that lean the same way across leagues. The single traits showed up in the wins-versus-losses analysis (raw p between 0.006 and 0.03) but none survived the correction for testing 48 traits; the Circa rows came from the combination analysis and were uneven between the first and second half of the season. Their edges are small, so confirming one would take months. `
+    + `<div class="perf-note">Traits and combinations that lean the same way across leagues. The single traits showed up in the wins-versus-losses analysis (raw p between 0.006 and 0.03) but none survived the correction for testing 48 traits; the Circa rows came from the combination analysis, and the two M8 + Circa rows were uneven between the first and second half of the season. Their edges are small, so confirming one would take months. `
     + `They have a lot of games, though, so forward results build quickly. Same promotion bar as above.</div>`
-    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>Signal (consensus pick)</th><th>Found</th><th>Forward</th><th>Chance</th></tr></thead><tbody>${rows}</tbody></table>`;
+    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>Signal (consensus pick)</th><th>${tip("Found", "Record on games graded before " + TRACK_START + ", counted since each league's stats reset. The line under it is the first half / second half. Inflated by the search.")}</th><th>${tip("Forward", "Live record on games graded since " + TRACK_START + ".")}</th><th>${tip("Chance", "Chance the true win rate beats the 52.4% break-even, starting from a skeptical 50% prior worth 100 games, with the Found record counted at a quarter of its weight and every forward game at full weight.")}</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 function circaTrackerHtml() {
@@ -2380,7 +2380,7 @@ function circaTrackerHtml() {
     + `<th>${tip("Found", "Record on games graded before " + TRACK_START + ", where the signal was found and screened. The line under it is the first half / second half of that period. Inflated by the search.")}</th>`
     + `<th>${tip("Forward", "Live record on games graded since " + TRACK_START + ". The only record here that the search could not have shaped.")}</th>`
     + `<th>${tip("Chance", "Chance the true win rate beats the 52.4% break-even. It starts from a skeptical 50% prior worth 100 games, counts the Found record at a quarter of its weight, then adds every forward game at full weight.")}</th></tr></thead><tbody>${rows}</tbody></table>`
-    + `<div class="tracker-note">A signal is only a candidate for the pick score after at least 100 forward games with a 90% or better Chance and a forward win rate of 56% or more. Until then it is a lead. `
+    + `<div class="tracker-note">A signal is only a candidate for the pick score after at least 100 forward games with a 90% or better Chance and a forward win rate of 55% or more. Until then it is a lead. `
     + `The screen: 60+ games, 55%+ win rate, 55%+ in both halves, no league under 45%, the same strength at both Circa thresholds, and enough new games to confirm it within about 6 months.</div>`
     + leansTableHtml();
 }
@@ -2567,7 +2567,7 @@ function wilsonTableHtml(sportKey) {
     + `<span class="win-combo-rec">${c.w}-${c.l} (${Math.round(c.w / c.n * 100)}%) &middot; <b class="${c.score > WILSON_MIN ? "wilson-ok" : "wilson-low"}">Wilson ${Math.round(c.score * 100)}%</b></span></div>`).join("");
   return `<div class="win-combos" style="margin-top:14px"><div class="win-combos-label">Top combinations by Wilson score</div>`
     + (rows || `<div class="win-combo-more">No winning combinations yet.</div>`)
-    + `<div class="win-combo-more">Wilson score is a cautious estimate of a combination's true win rate: a high win rate over few games is marked down. Above 50% suggests the edge is real, not luck.</div></div>`;
+    + `<div class="win-combo-more">Wilson score is a cautious estimate of a combination's true win rate: a high win rate over few games is marked down. These combinations were found on the same games they are scored on, so treat even a high score as a lead, not proof.</div></div>`;
 }
 
 // ---- Record by Wilson score: each graded game's Wilson score is the best Wilson bound among the winning combinations
@@ -2812,17 +2812,15 @@ function renderTop() {
   const W = { ...TOP_DEFAULT_W, ...((topWeights && topWeights.weights) || {}) };
   const pt = v => String(Math.round(v * 10) / 10);
   const lr = topWeights && topWeights.last_run;
-  const tuneNote = topWeights
-    ? `Points are retuned every Sunday from graded results and only change when the new weights rank games they haven't seen better. Version ${topWeights.version}, last checked ${shortDay(String(topWeights.updated).slice(0, 10))}${lr && lr.note ? `: ${lr.note}` : ""}`
-    : "Points are retuned every Sunday from graded results once enough scored games have been graded.";
+  const tuneNote = `The points are fixed${topWeights ? ` (version ${topWeights.version})` : ""}. Automatic weekly retuning is switched off, so the scoring only changes when we decide to change it.`;
   const guide = `<details class="top-guide"${topGuideOpen ? " open" : ""} ontoggle="topGuideOpen = this.open"><summary>How the score works</summary>
     <div class="top-guide-body">
     <p>Each game's pick is our consensus: the vote of our models. The score rates how well other evidence backs that pick. Higher is stronger. It ranks picks against each other and is not a win probability.</p>
     <table class="perf"><tr><th>Signal</th><th>Points</th></tr>
       <tr><td>Consensus confidence above 50%</td><td>0 to +${pt(W.conf)}</td></tr>
       <tr><td>Share of models voting for the pick</td><td>0 to +${pt(W.agree)}</td></tr>
-      <tr><td>Sharp sources side with it (extra for a big money gap)</td><td>+${pt(W.sharp)} (up to +${pt(W.sharp + W.tier)})</td></tr>
-      <tr><td>Sharp sources lean the other way</td><td>-${pt(W.sharp)}</td></tr>
+      <tr><td>Circa and DraftKings both side with it (extra for a big money gap)</td><td>+${pt(W.sharp)} (up to +${pt(W.sharp + W.tier)})</td></tr>
+      <tr><td>Circa and DraftKings both lean the other way</td><td>-${pt(W.sharp)}</td></tr>
       <tr><td>Line moved toward the pick</td><td>+${pt(W.line)}</td></tr>
       <tr><td>Line moved against the pick</td><td>-${pt(W.line)}</td></tr>
       <tr><td>Fits a winning pattern in graded history (by Wilson score)</td><td>up to +${pt(W.pattern)}</td></tr>
@@ -2908,7 +2906,7 @@ function bestBannerHtml(sportKey) {
   const c = bestFor(sportKey);
   if (!c) return "";
   const sport = SPORTS.find(s => s.key === sportKey);
-  const head = `Best combination &middot; ${sport.label}`;
+  const head = `Best combination (found on these same games) &middot; ${sport.label}`;
   if (!c.best) {
     const msg = c.all.n < COMBO_MIN_GAMES
       ? `Needs a combination with at least ${COMBO_MIN_GAMES} graded games.`
@@ -3175,7 +3173,7 @@ function winCombosHtml(m) {
     + part("Top winning", m.wins, "") + part("Top losing", m.losses, "lose") + `</details>`;
   if (m.hideWilson) return expansion;  // Top picks cards leave the Wilson line off
   return expansion
-    + `<div class="wilson-metric" title="Best Wilson lower bound (95%) on the win rate among the winning combinations this game fits. Above 50% means the edge holds up after allowing for small samples.">`
+    + `<div class="wilson-metric" title="Best Wilson lower bound (95%) on the win rate among the winning combinations this game fits. The combinations were found on past games, so it can overstate the edge.">`
     + `<span class="win-combos-label">Wilson score</span> <b class="${m.wilson > WILSON_MIN ? "ok" : ""}">${m.wilson === null ? "n/a" : Math.round(m.wilson * 100) + "%"}</b></div>`;
 }
 
