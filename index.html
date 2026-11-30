@@ -2092,7 +2092,7 @@ function allWilsonOut(min) {
   const tA = sumRec(per.map(p => p.all));
   const rows = per.map(p => `<tr><td>${p.sp.label}</td><td>${p.all.n ? p.all.w + "-" + p.all.l : "N/A"}</td><td class="perf-pct">${p.all.n ? Math.round(p.all.w / p.all.n * 100) + "%" : "N/A"}</td></tr>`).join("")
     + `<tr><td><b>All sports</b></td><td><b>${tA.n ? tA.w + "-" + tA.l : "N/A"}</b></td><td class="perf-pct"><b>${tA.n ? Math.round(tA.w / tA.n * 100) + "%" : "N/A"}</b></td></tr>`;
-  return `<div>All-time: <b>${recTxt(tA)}</b> with a Wilson score of ${min}% or higher</div>`
+  return `<div>Forward record: <b>${recTxt(tA)}</b> with a Wilson score of ${min}% or higher</div>`
     + `<table class="perf" style="margin-top:8px"><tr><th>Sport</th><th>Record</th><th>${tip('Win %', TIPS.winpct)}</th></tr>${rows}</table>`;
 }
 function setAllScore(v) {
@@ -2124,7 +2124,7 @@ function allSportsBodyHtml() {
   if (top < 51) out += `<div class="perf-note">No game has a Wilson score above 50% yet.</div>`;
   else {
     const cur = Math.min(Math.max(allWilsonMin, 50), top);
-    out += `<div class="perf-note">Every sport together. All-time scores each graded game by the best winning combination it fits today.</div>`
+    out += `<div class="perf-note">Every sport together. Each game uses the Wilson score it had before kickoff (no hindsight), counted from when scores began to be saved.</div>`
       + `<div class="combo-dim"><span class="combo-dim-label">${tip("Min Wilson", TIPS.wilsonmin)}</span><input type="range" class="combo-slider" min="50" max="${top}" step="1" value="${cur}" aria-label="Minimum Wilson score, all sports" oninput="setAllWilson(this.value)"><span class="combo-conf-val" id="all-wilson-val">${cur}%+</span></div>`
       + `<div id="all-wilson-out" style="margin-top:6px">${allWilsonOut(cur)}</div>`;
   }
@@ -2347,15 +2347,9 @@ function gameWilsonPct(sportKey, x) {
   }
   return 0;
 }
-// All-time Wilson score of a graded game: the best Wilson bound among the sport's current winning combinations it fits (0 if none).
-function allTimeWilsonPct(sportKey, x) {
-  const lists = comboListsFor(sportKey);  // cached per sport until its graded games change
-  if (x._aw && x._aw.l === lists) return x._aw.v;  // slider drags re-ask for every game, so remember the answer
-  const m = winMatchesFor(sportKey, comboFacts(x));
-  const v = m.wilson === null ? 0 : Math.round(m.wilson * 100);
-  x._aw = { l: lists, v };
-  return v;
-}
+// Wilson score used for the records: the forward score the pick had before kickoff (null for games from before scores were saved, which
+// are left out). The old hindsight version scored each game by combinations mined from the same graded games, which inflated the record.
+function allTimeWilsonPct(sportKey, x) { return gameWilsonPct(sportKey, x); }
 function wilsonRecord(sportKey, min) {
   let w = 0, l = 0;
   for (const x of histGames[sportKey] || []) {
@@ -2394,7 +2388,7 @@ function wilsonSliderHtml(sportKey) {
     + `<span class="combo-conf-val" id="wilson-slider-val">${cur}%+</span></div>`
     + `<div id="wilson-slider-out" style="margin-top:6px">${wilsonRecordText(sportKey, cur)}</div>`
     + `<div style="margin-top:6px">${steps}</div>`
-    + `<div class="win-combo-more">Each graded game is scored by the best winning combination it fits today.</div></div>`;
+    + `<div class="win-combo-more">Each game is scored by the Wilson score it had before kickoff, so there is no hindsight. Games from before scores were saved are not counted.</div></div>`;
 }
 
 
