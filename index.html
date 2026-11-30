@@ -4061,9 +4061,16 @@ function checkRefreshFresh() {
     if (st.state !== "published" || refreshChecking[sp.key]) continue;
     refreshLastCheck = Date.now();
     refreshChecking[sp.key] = true;
-    fetch(sp.file + "?_=" + Date.now()).then(r => r.json()).then(d => {
+    // A sport with no games today never gets a new snapshot, so its refresh is also confirmed by the upcoming file's own timestamp,
+    // which every run rewrites. Without this the page would show "Refreshing" for that sport until the 10 minute timeout.
+    Promise.all([
+      fetch(sp.file + "?_=" + Date.now()).then(r => r.json()),
+      fetch(`${sp.key}_upcoming.json?_=` + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null),
+    ]).then(([d, up]) => {
       const snaps = d.snapshots || [];
-      const last = snaps.length ? Date.parse(snaps[snaps.length - 1].time) : 0;
+      const snapAt = snaps.length ? Date.parse(snaps[snaps.length - 1].time) : 0;
+      const upAt = up && up.updated ? Date.parse(up.updated) : 0;
+      const last = Math.max(snapAt, isNaN(upAt) ? 0 : upAt);
       if (last >= st.startedAt - 15000) {
         refreshDone[st.id] = true;
         refreshDoneAt[sp.key] = Date.now();
