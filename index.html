@@ -132,15 +132,25 @@
     table.perf td.trk-combo { white-space: normal; min-width: 210px; }
     table.perf th:first-child, table.perf td:first-child { position: sticky; left: 0; background: var(--card-bg); z-index: 1; }
   }
+  /* Phones: the tracker tables become compact cards (name on top, three labeled numbers under it) so nothing important is off-screen. */
   @media (max-width: 600px) {
-    .util-btn { padding: 0 11px; }
-    .util-btn .util-label { display: none; }
+    table.tracker { display: block; overflow: visible; }
+    table.tracker thead { display: none; }
+    table.tracker tbody { display: block; }
+    table.tracker tr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 10px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+    table.tracker td { padding: 0; border: none; white-space: normal; position: static; background: none; }
+    table.tracker td:first-child { grid-column: 1 / -1; min-width: 0; font-weight: 600; }
+    table.tracker td[data-l]::before { content: attr(data-l); display: block; font-size: 0.7rem; font-weight: 600; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
   }
-  @media (max-width: 480px) {
-    .tab-btn { padding: 8px 2px; font-size: 0.72rem; }
-    .util-btn { padding: 0 8px; }
-    .util-tabs { gap: 4px; }
-    .nav-row { gap: 4px; }
+  /* Phones: the four sections live in a labeled bar at the bottom (thumb reach); the league tabs get their own full-width row. */
+  @media (max-width: 600px) {
+    .nav-row .tab-bar { flex: 1 1 100%; }
+    .tab-btn { padding: 11px 4px; font-size: 0.8rem; }
+    .util-tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px;
+      background: var(--bg); border-top: 1px solid var(--border); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); }
+    .util-btn { flex-direction: column; justify-content: center; align-items: center; gap: 3px; padding: 7px 2px; border: none; border-radius: 10px; font-size: 0.68rem; }
+    .util-btn .util-label { display: block; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
   }
 
 
@@ -425,6 +435,9 @@
   }
   table.perf th:last-child .tip:hover::after, table.perf th:last-child .tip:focus::after, table.perf th:last-child .tip.open::after { left: auto; right: 0; }
   .trk-help { margin-top: 12px; }
+  .perf-view-bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 12px; }
+  .perf-view-note { color: var(--text-dim); font-size: 0.86rem; }
+  #perf-results[hidden], #perf-signals[hidden] { display: none; }
   .trk-help summary { cursor: pointer; color: var(--accent); font-size: 0.88rem; font-weight: 600; }
   .net-head h2 { font-size: 1.05rem; margin: 10px 0 2px; letter-spacing: 0.01em; }
   .net-sub { color: var(--text-dim); font-size: 0.86rem; line-height: 1.4; }
@@ -1963,12 +1976,12 @@ function renderPerfPane() {
     models: since ? `Each model's graded record since ${fmtDate(since)}. Consensus is highlighted.` : "Each model's graded record since the last reset. Consensus is highlighted.",
     score: "How consensus picks did by the pick score they had before kickoff, and the stars.",
     patterns: "Pick signals to see how consensus has done when they line up, and the winning combinations.",
-    sharps: "How the sharp sources, head to head with consensus, the closing line, and money vs bets have done.",
+    sharps: "How the sharp sources, head to head with consensus, and the closing line have done.",
   };
   const tabsEl = document.getElementById("perf-tabs");
   if (tabsEl) tabsEl.style.display = perfSport === "all" ? "none" : "";
   if (perfSport === "all") {
-    if (sub) sub.textContent = "Star picks and money vs bets across NFL, NBA, NCAAF and NCAAB.";
+    if (sub) sub.textContent = "Star picks across NFL, NBA, NCAAF and NCAAB.";
     body.innerHTML = SPORTS.every(sp => histGames[sp.key]) ? allSportsBodyHtml() : wait;
     return;
   }
@@ -1978,7 +1991,7 @@ function renderPerfPane() {
   else if (!games.length) body.innerHTML = none;
   else if (perfTab === "score") body.innerHTML = topPickRecordHtml(games, perfSport);
   else if (perfTab === "patterns") { body.innerHTML = '<div id="combo-body"></div>'; renderCombo(); }
-  else body.innerHTML = sourceQualityHtml(games) + headToHeadHtml(perfSport) + marketValueHtml(games) + moneyBetsHtml([perfSport]);
+  else body.innerHTML = sourceQualityHtml(games) + headToHeadHtml(perfSport) + marketValueHtml(games);
 }
 
 // ---- All sports: star picks by score slider, combined across the four sports (with a per-sport split).
@@ -2065,7 +2078,6 @@ function allSportsBodyHtml() {
       + `<div class="combo-dim"><span class="combo-dim-label">${tip("Min score", TIPS.score)}</span><input type="range" class="combo-slider" min="${lo}" max="${hi}" step="5" value="${cur}" aria-label="Minimum pick score, all sports" oninput="setAllScore(this.value)"><span class="combo-conf-val" id="all-score-val">${cur}+</span></div>`
       + `<div id="all-score-out">${allScoreOut(cur)}</div>`;
   }
-  out += moneyBetsHtml(SPORTS.map(sp => sp.key));
   return out;
 }
 
@@ -2171,10 +2183,12 @@ function setMbMin(v) {
 function moneyBetsHtml(keys) {
   mbKeys = keys;
   if (!splitsHist && !splitsHistFailed) loadSplitsHist().then(renderMb);
-  return `<div class="perf-sub" style="margin-top:16px">Money vs bets</div>`
-    + `<div class="perf-note">Consensus record by how much of the money, compared with the bets, is on the team we picked, using Circa splits from the last run before kickoff. Circa is a high-limit book that sharp bettors are known to use. `
-    + `High ratios are rare, so read small samples as leads, not conclusions.</div>`
+  return `<div class="perf-note">Consensus record by how much of the money, compared with the bets, is on the team we picked, using Circa splits from the last run before kickoff. Circa is a high-limit book that sharp bettors are known to use. High ratios are rare, so read small samples as leads, not conclusions.</div>`
     + `<div id="mb-wrap">${mbInnerHtml()}</div>`;
+}
+function moneyBetsCardHtml() {
+  return `<div class="perf-card" id="mb-card"><div class="net-head"><h2>Money vs Bets</h2>`
+    + `<div class="net-sub">How picks did by how much of the money, compared with the bets, was on the team we picked at Circa.</div></div>${moneyBetsHtml(SPORTS.map(sp => sp.key))}</div>`;
 }
 
 // ---- Forward tests: the best leading combinations per league, tracked only on games graded from TRACK_START on.
@@ -2318,7 +2332,7 @@ function renderTracker() {
   const rows = t.rows.map(r => {
     const fw = trackForward(trackSport, r.c);
     const found = r.all ? `${trkRec(r.all)}<br><span class="books-dim">all games</span>` : trkRec(r.found), held = r.all ? "none" : trkRec(r.test);
-    return `<tr><td class="trk-combo">${r.c.map(trackText).join("<br>+ ")}${r.note ? ` <span class="books-dim">(${r.note})</span>` : ""}</td><td>${found}</td><td>${held}</td><td><b>${trkRec(fw)}</b></td></tr>`;
+    return `<tr><td class="trk-combo">${r.c.map(trackText).join("<br>+ ")}${r.note ? ` <span class="books-dim">(${r.note})</span>` : ""}</td><td data-l="Early games">${found}</td><td data-l="Later games">${held}</td><td data-l="Live"><b>${trkRec(fw)}</b></td></tr>`;
   }).join("");
   body.innerHTML = `<div class="perf-note"><b>${t.held ? TRACK_NOTES.held : TRACK_NOTES.weak}</b></div>`
     + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>${sport.label} signal (consensus pick)</th>`
@@ -2371,8 +2385,8 @@ function leansTableHtml() {
   const rows = LEAN_ROWS.map(r => {
     const f = found.filter(r.test), fw = rec(f), e = rec(f.filter(g => g.day < mid)), l = rec(f.filter(g => g.day >= mid));
     const fwd = rec(games.filter(g => g.day >= TRACK_START && r.test(g)));
-    return `<tr><td class="trk-combo">${r.label}</td><td>${trkRec(fw)}<br><span class="books-dim">${e[0]}-${e[1]} / ${l[0]}-${l[1]}</span></td>`
-      + `<td><b>${trkRec(fwd)}</b></td><td><b>${Math.round(chanceBeatsBreakEven(fw[0], fw[1], fwd[0], fwd[1]) * 100)}%</b></td></tr>`;
+    return `<tr><td class="trk-combo">${r.label}</td><td data-l="Before ${shortDay(TRACK_START)}">${trkRec(fw)}<br><span class="books-dim">${e[0]}-${e[1]} / ${l[0]}-${l[1]}</span></td>`
+      + `<td data-l="Live"><b>${trkRec(fwd)}</b></td><td data-l="Odds"><b>${Math.round(chanceBeatsBreakEven(fw[0], fw[1], fwd[0], fwd[1]) * 100)}%</b></td></tr>`;
   }).join("");
   return `<div class="perf-sub" style="margin-top:16px">Watch list (not screened in)</div>`
     + `<div class="perf-note"><b>Smaller leans that did not pass the screen</b> but have plenty of games, so live results build quickly. Same promotion bar.</div>`
@@ -2408,8 +2422,8 @@ function circaTrackerHtml() {
     const fwd = rec(games.filter(g => g.day >= TRACK_START && r.test(g.c, g.d)));
     const chance = chanceBeatsBreakEven(fw[0], fw[1], fwd[0], fwd[1]);
     return `<tr><td class="trk-combo">${r.label}${r.control ? ' <span class="books-dim">(comparison, not a signal)</span>' : r.tier ? ' <span class="books-dim">(a stronger version of the signal above)</span>' : ""}</td>`
-      + `<td>${trkRec(fw)}<br><span class="books-dim">${e[0]}-${e[1]} / ${l[0]}-${l[1]}</span></td><td><b>${trkRec(fwd)}</b></td>`
-      + `<td><b>${Math.round(chance * 100)}%</b></td></tr>`;
+      + `<td data-l="Before ${shortDay(TRACK_START)}">${trkRec(fw)}<br><span class="books-dim">${e[0]}-${e[1]} / ${l[0]}-${l[1]}</span></td><td data-l="Live"><b>${trkRec(fwd)}</b></td>`
+      + `<td data-l="Odds"><b>${Math.round(chance * 100)}%</b></td></tr>`;
   }).join("");
   return `<div class="perf-note"><b>One signal passed our screen:</b> Circa money-heavy while DraftKings is bets-heavy on the same team. Circa money-heavy on its own is shown only as a comparison.</div>`
     + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>Signal (consensus pick)</th>`
@@ -3504,7 +3518,23 @@ function netCardHtml() {
     </div>`;
 }
 
-window.addEventListener("resize", () => { if (currentView === "performance") renderNetChart(false); });
+window.addEventListener("resize", () => { if (currentView === "performance" && perfView === "results") renderNetChart(false); });
+
+// Performance has two views so each one has a single level of tabs: Results (chart, star picks, model records) and Signals (Forward Tests, Money vs bets).
+let perfView = "results";
+function perfViewSwitchHtml() {
+  return `<div class="perf-view-bar"><div class="seg" role="group" aria-label="Performance view">`
+    + [["results", "Results"], ["signals", "Signals"]].map(([k, t]) => `<button type="button" class="range-btn perf-view-btn${perfView === k ? " active" : ""}" data-view="${k}" onclick="selectPerfView('${k}')">${t}</button>`).join("")
+    + `</div><span class="perf-view-note" id="perf-view-note">${perfView === "results" ? "How our picks have done." : "The signals we are testing on new games."}</span></div>`;
+}
+function selectPerfView(v) {
+  perfView = v;
+  document.querySelectorAll(".perf-view-btn").forEach(b => b.classList.toggle("active", b.dataset.view === v));
+  const note = document.getElementById("perf-view-note"); if (note) note.textContent = v === "results" ? "How our picks have done." : "The signals we are testing on new games.";
+  const r = document.getElementById("perf-results"), g = document.getElementById("perf-signals");
+  if (r) r.hidden = v !== "results"; if (g) g.hidden = v !== "signals";
+  if (v === "results") renderNetChart(false); else { renderTracker(); renderMb(); }
+}
 
 function loadPerformance() {
   const container = document.getElementById("performance");
@@ -3517,13 +3547,16 @@ function loadPerformance() {
   )).then(results => {
     perfResults = results;
     if (!perfSport) perfSport = "all";
-    container.innerHTML = netCardHtml() + perfCardHtml() + trackerCardHtml();
+    container.innerHTML = perfViewSwitchHtml()
+      + `<div id="perf-results"${perfView === "results" ? "" : " hidden"}>${netCardHtml() + perfCardHtml()}</div>`
+      + `<div id="perf-signals"${perfView === "signals" ? "" : " hidden"}>${trackerCardHtml() + moneyBetsCardHtml()}</div>`;
     selectPerfSport(perfSport);
     // One load of the graded history feeds the chart, the All Sports card and every pane; no second fetch.
     loadNetData().then(() => {
       renderNetChart(true);
       renderPerfPane();
       renderTracker();
+      renderMb();
     });
   });
 }
