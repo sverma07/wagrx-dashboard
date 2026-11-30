@@ -2169,7 +2169,7 @@ function trackText([k, v]) {
   const m = /^model (M\d+) (.+)$/.exec(k);
   if (m) return `${m[1]} ${m[2]} ${v} with consensus`;
   if (k.startsWith("Sharp: ")) return v === "against" ? `${k.slice(7)} picks the other team` : `${k.slice(7)} picks the same team`;
-  if (k === "venue") return v === "away" ? "Pick is the road team" : "Pick is the home team";
+  if (k === "venue") return v === "away" ? "Pick is the away team" : "Pick is the home team";
   if (k === "side") return v === "underdog" ? "Pick is the underdog" : "Pick is the favorite";
   if (k === "spread") return `Spread ${v} points`;
   if (k === "conf") return `Confidence ${v}%`;
