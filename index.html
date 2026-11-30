@@ -432,6 +432,9 @@
   table.perf th:last-child .tip:hover::after, table.perf th:last-child .tip:focus::after { left: auto; right: 0; }
   .net-head h2 { font-size: 1.05rem; margin: 10px 0 2px; letter-spacing: 0.01em; }
   .net-sub { color: var(--text-dim); font-size: 0.8rem; }
+  .seg-label { align-self: center; padding: 0 8px 0 6px; font-size: 0.76rem; font-weight: 600; color: var(--text-dim); }
+  .tracker-note { margin: 10px 0 0; font-size: 0.78rem; color: var(--text-dim); line-height: 1.45; }
+  table.tracker td.trk-combo { white-space: normal; }
   .seg { display: inline-flex; padding: 3px; gap: 2px; background: var(--neutral-bg); border: 1px solid var(--border); border-radius: 10px; }
   .range-btn {
     padding: 5px 14px; border: none; border-radius: 7px; background: transparent;
@@ -492,7 +495,7 @@
   .best-wrap .game-card { margin-bottom: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
   /* Wide screens: card views use two columns so twice as many games fit. */
   @media (min-width: 1000px) {
-    body[data-view="games"] .wrap, body[data-view="history"] .wrap, body[data-view="upcoming"] .wrap, body[data-view="best"] .wrap { max-width: 1080px; }
+    body[data-view="games"] .wrap, body[data-view="history"] .wrap, body[data-view="upcoming"] .wrap, body[data-view="top"] .wrap { max-width: 1080px; }
     #games, #history-list, #upcoming-list, #best-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; align-items: start; }
     #games > .empty-state, #history-list > .empty-state, #upcoming-list > .perf-sub { grid-column: 1 / -1; }
     #upcoming-list > .perf-sub { margin-top: 6px; }
@@ -644,7 +647,6 @@
   <main id="upcoming" style="display:none;"></main>
   <div class="refresh-row" id="top-refresh-row" style="display:none;"></div>
   <main id="toppicks" style="display:none;"></main>
-  <main id="bestbets" style="display:none;"></main>
 </div>
 
 <script>
@@ -1567,7 +1569,7 @@ function renderTabs() {
   const util = (view, label, onclick) =>
     `<button class="util-btn${currentView === view ? " active" : ""}" onclick="${onclick}" title="${label}" aria-label="${label}">${UTIL_ICONS[view]}<span class="util-label">${label}</span></button>`;
   document.getElementById("util-tabs").innerHTML =
-    util("best", "Best bets", "selectBest()") + util("top", "Top picks", "selectTop()") + util("upcoming", "Upcoming", "selectUpcoming()") + util("history", "History", "selectHistory()")
+    util("top", "Top picks", "selectTop()") + util("upcoming", "Upcoming", "selectUpcoming()") + util("history", "History", "selectHistory()")
     + util("performance", "Performance", "selectPerformance()");
 }
 
@@ -1582,7 +1584,6 @@ function setViewVisibility() {
   document.getElementById("history").style.display = currentView === "history" ? "" : "none";
   document.getElementById("upcoming").style.display = currentView === "upcoming" ? "" : "none";
   document.getElementById("toppicks").style.display = currentView === "top" ? "" : "none";
-  document.getElementById("bestbets").style.display = currentView === "best" ? "" : "none";
   renderBestBanner();
   renderRefresh();
 }
@@ -2156,6 +2157,138 @@ function perfCardHtml() {
 }
 
 
+// ---- Forward tests: the best leading combinations per league, tracked only on games graded from TRACK_START on.
+// Each was found on the first 60% of that league's graded games up to 2026-11-29 ("Found") and then checked on the remaining 40% it had
+// not seen ("Held-out"); both are fixed numbers from that analysis. "Forward" is live: the consensus record in games graded since TRACK_START
+// that fit the combination. Found records are inflated by the search, so only Forward counts as evidence.
+const TRACK_START = "2026-11-30";
+const TRACKER = {
+  nfl: { held: true, rows: [
+    { c: [["Sharp: Circa", "against"], ["spread", "3-6.5"]], found: [18, 7], test: [12, 6] },
+    { c: [["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [23, 14], test: [18, 8] },
+    { c: [["Sharp: Circa", "against"], ["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [17, 9], test: [13, 3] },
+    { c: [["Sharp: Circa", "against"], ["Sharp: DraftKings", "against"], ["model M4 ATS Trends", "agrees"]], found: [20, 8], test: [11, 5] } ] },
+  ncaaf: { held: false, rows: [
+    { c: [["models agreeing", "all"], ["side", "underdog"]], found: [31, 11], test: [6, 3] },
+    { c: [["model M8 Line Movement", "agrees"]], found: [45, 37], test: [51, 46] },
+    { c: [["conf", "80-89"]], found: [45, 30], test: [6, 6] },
+    { c: [["model M2 Relevance", "agrees"], ["model M4 ATS Trends", "agrees"], ["side", "underdog"]], found: [42, 19], test: [12, 14] } ] },
+  nba: { held: false, rows: [
+    { c: [["model M3 Efficiency", "agrees"]], found: [64, 49], test: [36, 29] },
+    { c: [["venue", "away"]], found: [60, 41], test: [37, 35] },
+    { c: [["model M8 Line Movement", "agrees"]], found: [38, 24], test: [25, 26] },
+    { c: [["Sharp: Circa", "with"], ["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [21, 7], test: [17, 16] } ] },
+  ncaa: { held: true, rows: [
+    { c: [["Sharp: DraftKings", "against"], ["model M8 Line Movement", "agrees"], ["spread", "12+"]], found: [27, 6], test: [6, 0] },
+    { c: [["Sharp: Circa", "against"], ["money vs bets on pick", "money>bets by 5+"], ["venue", "away"]], found: [22, 5], test: [10, 1] },
+    { c: [["model M6 Sharp Money", "agrees"], ["model M8 Line Movement", "agrees"], ["models agreeing", "split/minority"]], found: [26, 7], test: [7, 1] },
+    { c: [["Sharp: DraftKings", "against"], ["model M6 Sharp Money", "agrees"], ["side", "underdog"]], found: [26, 8], test: [9, 4] } ] },
+};
+const TRACK_NOTES = {
+  held: "Held up: the combinations found for this league as a group kept winning on games they were not found on. Still a small sample, so Forward is the real test.",
+  weak: "Weaker: the combinations found for this league as a group did NOT hold up on the games they were not found on. These are its best leads, not proven.",
+};
+let trackSport = "nfl";
+
+function trackText([k, v]) {
+  const m = /^model (M\d+) (.+)$/.exec(k);
+  if (m) return `${m[1]} ${m[2]} ${v} with consensus`;
+  if (k.startsWith("Sharp: ")) return v === "against" ? `${k.slice(7)} picks the other team` : `${k.slice(7)} picks the same team`;
+  if (k === "venue") return v === "away" ? "Pick is the road team" : "Pick is the home team";
+  if (k === "side") return v === "underdog" ? "Pick is the underdog" : "Pick is the favorite";
+  if (k === "spread") return `Spread ${v} points`;
+  if (k === "conf") return `Confidence ${v}%`;
+  if (k === "models agreeing") return v === "split/minority" ? "At least 2 models disagree with consensus" : v === "all" ? "All models agree" : "All but one model agree";
+  if (k === "money vs bets on pick") return "Money beats bets by 5+ points on the pick";
+  return `${k}: ${v}`;
+}
+
+// The same facts the analysis used, from a graded game.
+function trackFacts(x) {
+  const picks = x.picks || {};
+  const T = comboTeam(picks.CONSENSUS);
+  if (!T) return null;
+  const f = {};
+  const conf = x.confRaw;
+  if (!isNaN(conf)) f.conf = conf < 60 ? "<60" : conf < 70 ? "60-69" : conf < 80 ? "70-79" : conf < 90 ? "80-89" : "90+";
+  const fav = String(x.fav || "").toLowerCase(), t = T.toLowerCase();
+  if (fav) f.side = fav.startsWith(t.slice(0, 6)) || fav.includes(t) ? "favorite" : "underdog";
+  f.venue = T === x.home ? "home" : T === x.away ? "away" : null;
+  const sm = /([\d.]+)\s*$/.exec(String(x.line || ""));
+  if (sm) { const sz = parseFloat(sm[1]); f.spread = sz < 3 ? "<3" : sz < 7 ? "3-6.5" : sz < 12 ? "7-11.5" : "12+"; }
+  let n = 0, a = 0;
+  for (const [k, v] of Object.entries(picks)) {
+    if (k === "CONSENSUS" || k.startsWith("Sharp:") || k === "M5: Luck") continue;
+    const mt = comboTeam(v);
+    if (!mt) continue;
+    n++; if (mt === T) a++;
+    f["model " + k.slice(0, k.indexOf(":")) + " " + k.slice(k.indexOf(": ") + 2)] = mt === T ? "agrees" : "disagrees";
+  }
+  if (n >= 3) f["models agreeing"] = a === n ? "all" : a === n - 1 ? "all but one" : "split/minority";
+  for (const [k, v] of Object.entries(picks)) {
+    if (!k.startsWith("Sharp:")) continue;
+    const mt = comboTeam(v);
+    if (mt) f[k] = mt === T ? "with" : "against";
+  }
+  const sh = x.sharpPct;
+  if (sh && f.venue) {
+    const gap = sh[f.venue + "_m"] - sh[f.venue + "_b"];
+    if (!isNaN(gap)) f["money vs bets on pick"] = gap >= 5 ? "money>bets by 5+" : gap <= -5 ? "bets>money by 5+" : "even";
+  }
+  return f;
+}
+
+function trackForward(sportKey, combo) {
+  let w = 0, l = 0;
+  for (const x of histGames[sportKey] || []) {
+    if (x.day < TRACK_START) continue;
+    if (!x._tf) x._tf = trackFacts(x) || {};
+    if (!combo.every(([k, v]) => x._tf[k] === v)) continue;
+    if (x.result === "WIN") w++; else l++;
+  }
+  return [w, l];
+}
+
+const trkRec = ([w, l]) => w + l ? `${w}-${l} (${Math.round(w / (w + l) * 100)}%)` : "none yet";
+
+function selectTrackSport(key) {
+  trackSport = key;
+  document.querySelectorAll(".trk-sport-btn").forEach(b => b.classList.toggle("active", b.dataset.sport === key));
+  renderTracker();
+}
+
+function trackerCardHtml() {
+  return `
+    <div class="perf-card" id="tracker-card">
+      <div class="net-head">
+        <div class="seg" role="group" aria-label="League">${SPORTS.map(sp =>
+          `<button class="range-btn trk-sport-btn${sp.key === trackSport ? " active" : ""}" data-sport="${sp.key}" onclick="selectTrackSport('${sp.key}')">${sp.label}</button>`).join("")}
+        </div>
+        <h2>Forward Tests</h2>
+        <div class="net-sub">The best leading combinations for each league, tracked only on games graded from ${fmtDate(TRACK_START)} on.</div>
+      </div>
+      <div id="tracker-body"></div>
+    </div>`;
+}
+
+function renderTracker() {
+  const body = document.getElementById("tracker-body");
+  if (!body) return;
+  const t = TRACKER[trackSport], sport = SPORTS.find(s => s.key === trackSport);
+  if (!histGames[trackSport]) { body.innerHTML = '<div class="empty-state">Loading&hellip;</div>'; return; }
+  const rows = t.rows.map(r => {
+    const fw = trackForward(trackSport, r.c);
+    return `<tr><td class="trk-combo">${r.c.map(trackText).join("<br>+ ")}</td><td>${trkRec(r.found)}</td><td>${trkRec(r.test)}</td><td><b>${trkRec(fw)}</b></td></tr>`;
+  }).join("");
+  body.innerHTML = `<div class="perf-note">${t.held ? TRACK_NOTES.held : TRACK_NOTES.weak}</div>`
+    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>${sport.label} combination (consensus pick)</th>`
+    + `<th>${tip("Found", "Record on the first 60% of this league's graded games up to 2026-11-29, where the combination was picked as a top performer. Inflated by the search.")}</th>`
+    + `<th>${tip("Held-out", "Record on the later 40% of those games, which the search had not seen. A fairer check than Found.")}</th>`
+    + `<th>${tip("Forward", "Live record on games graded since " + TRACK_START + ". The only number here that is not affected by the search.")}</th></tr></thead><tbody>${rows}</tbody></table>`
+    + `<div class="tracker-note">Break-even against the spread is about 52.4%. A combination is worth building into the pick score only if its Forward record stays well above that over roughly 50 or more games. Games from before ${fmtDate(TRACK_START)} are never counted in Forward.</div>`;
+}
+
+
 // ---- Performance: combination explorer. Consensus record for games matching a mix of signals, using the
 // picks saved with each graded game (so it needs no extra data). "Aligned" = the signal picked the same team as consensus.
 const COMBO_MIN_GAMES = 5;
@@ -2426,7 +2559,6 @@ function selectTop() {
 // Every run: when a new run has been published, the Today cards (if you are on the latest run) and the Top picks tab redraw together.
 function pollNewRun() {
   if (currentView === "top") { loadTop(true); return; }
-  if (currentView === "best") { loadBest(true); return; }
   if (currentView !== "games" || !allSnapshots.length || currentSnap !== allSnapshots[allSnapshots.length - 1]) return;
   const key = currentSport, sport = SPORTS.find(x => x.key === key);
   fetch(sport.file, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null).then(data => {
@@ -2450,45 +2582,8 @@ function loadTop(silent) {
   ]).then(([d]) => [sp, d]))).then(rows => { topRows = rows; topRanks = {}; computeTop(null).items.filter(it => it.score >= STAR_MIN).forEach((it, i) => { topRanks[topKey(it.sp.key, it.g.game)] = i + 1; }); if (currentView === "top") renderTop(); });
 }
 
-// ---- Best bets: today's picks with a pick score of BEST_SCORE+, shown as the same cards as the sport tabs.
-const BEST_SCORE = 45;  // the star level; Wilson is no longer a selection bar (it only feeds the pick score through its pattern points)
-function selectBest() {
-  currentView = "best";
-  renderTabs();
-  setViewVisibility();
-  loadBest();
-}
-function loadBest(silent) {
-  const el = document.getElementById("bestbets");
-  if (!silent) el.innerHTML = '<div class="empty-state">Loading&hellip;</div>';
-  Promise.all(SPORTS.map(sp => Promise.all([
-    fetch(sp.file + "?_=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null),
-    ensureBestCombo(sp.key).catch(() => {}),
-  ]).then(([d]) => [sp, d]))).then(rows => {
-    topRows = rows;
-    if (currentView === "best") renderBest();
-  });
-}
-function renderBest() {
-  const el = document.getElementById("bestbets");
-  const { items, asOf, stale } = computeTop(null);  // today's games only, each from its sport's latest run (locked once started)
-  const picks = [];
-  for (const it of items) {
-    if (it.score < BEST_SCORE) continue;
-    const m = winMatchesFor(it.sp.key, comboFactsLive(it.g));
-    picks.push({ it, m });
-  }
-  const startMs = x => { const t = Date.parse(x.it.g.start); return isNaN(t) ? Infinity : t; };
-  picks.sort((a, b) => startMs(a) - startMs(b) || b.it.score - a.it.score);  // earliest game first
-  const head = `<div class="perf-updated">Today's picks with a pick score of ${BEST_SCORE}+, earliest game first (${asOf.join(", ") || "no runs yet"}). `
-    + `Once a game starts, its card is locked at the last run before kickoff.</div>`;
-  const cards = picks.map(({ it, m }) => {
-    it.g._runAt = it.runAt;
-    return `<div class="best-wrap"><div class="best-why"><span class="best-sport">${it.sp.label}</span>Pick score <b>${Math.round(it.score)}</b> (${topTier(it.score)}, ${BEST_SCORE}+ needed).</div>`
-      + `${renderGame(it.g, 0, null, "best", { ...m, expand: true }, it.sp.key)}</div>`;
-  }).join("");
-  el.innerHTML = head + `<div id="best-list">` + (cards || `<div class="empty-state">No picks have a pick score of ${BEST_SCORE}+ yet today.${stale.length ? ` No data yet for ${stale.join(", ")}.` : ""}</div>`) + `</div>`;
-}
+// ---- Top picks: every pick with a pick score of TOP_MIN+ (the star level), shown as the same cards as the sport tabs.
+const BEST_SCORE = 45;  // the star level; Wilson is not a selection bar (it only feeds the pick score through its pattern points)
 
 // Score and reasons for one not-yet-started game, or null when it has no consensus pick to rate.
 function topPick(sp, g, ref, day) {
@@ -2624,12 +2719,17 @@ function refreshTopStars() {
   });
 }
 
+let topSort = "time";  // "time" = earliest game first, "score" = highest pick score first
+function setTopSort(v) { topSort = v; renderTop(); }
 function renderTop() {
   const el = document.getElementById("toppicks");
-  const { slots, at, shown, asOf, stale } = computeTop(topSlot);
+  const { slots, at, items, asOf, stale } = computeTop(topSlot);
   const sel = `<div class="controls-row"><label class="runtime-label">Run <select class="filter-select" onchange="setTopSlot(this.value)">`
     + slots.slice().reverse().map(t => `<option value="${t}"${t === at ? " selected" : ""}>${new Date(t).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })}${t === slots[slots.length - 1] ? " (latest)" : ""}</option>`).join("")
-    + `</select></label></div>`;
+    + `</select></label>`
+    + `<div class="seg" role="group" aria-label="Sort picks"><span class="seg-label">Sort</span>`
+    + [["time", "Game time"], ["score", "Pick score"]].map(([k, t]) => `<button type="button" class="range-btn${topSort === k ? " active" : ""}" onclick="setTopSort('${k}')">${t}</button>`).join("")
+    + `</div></div>`;
   const W = { ...TOP_DEFAULT_W, ...((topWeights && topWeights.weights) || {}) };
   const pt = v => String(Math.round(v * 10) / 10);
   const lr = topWeights && topWeights.last_run;
@@ -2654,9 +2754,18 @@ function renderTop() {
     <p>A gold star means a score of ${STAR_MIN} or more, so some days have several stars and some have none. Stars also show on the game cards.</p>
     <p>${tuneNote}</p>
     </div></details>`;
-  el.innerHTML = sel + guide + `<div class="perf-updated">Today's picks across all sports (${asOf.join(", ") || "no runs yet"}). Tap a pick for the reasons. Once a game starts, its card is locked at the last run before kickoff.</div>`
-    + (shown.length ? shown.map((it, i) => topItemHtml(it, i + 1)).join("") : '<div class="empty-state">No upcoming picks to rank for this run.</div>')
-    + `<div class="perf-note">Winning and losing patterns use today's graded history, even for earlier runs.${stale.length ? ` No data yet for ${stale.join(", ")} at this run.` : ""}</div>`;
+  const startMs = x => { const t = Date.parse(x.it.g.start); return isNaN(t) ? Infinity : t; };
+  const picks = items.filter(it => it.score >= BEST_SCORE).map(it => ({ it, m: winMatchesFor(it.sp.key, comboFactsLive(it.g)) }));
+  picks.sort(topSort === "score" ? (a, b) => b.it.score - a.it.score || startMs(a) - startMs(b) : (a, b) => startMs(a) - startMs(b) || b.it.score - a.it.score);
+  const cards = picks.map(({ it, m }) => {
+    it.g._runAt = it.runAt;
+    return `<div class="best-wrap"><div class="best-why"><span class="best-sport">${it.sp.label}</span>Pick score <b>${Math.round(it.score)}</b> (${topTier(it.score)}).</div>`
+      + `${renderGame(it.g, 0, null, "best", { ...m, expand: true }, it.sp.key)}</div>`;
+  }).join("");
+  el.innerHTML = sel + guide + `<div class="perf-updated">Today's picks with a pick score of ${BEST_SCORE}+ across all sports (${asOf.join(", ") || "no runs yet"}), ${topSort === "score" ? "highest pick score first" : "earliest game first"}. `
+    + `Once a game starts, its card is locked at the last run before kickoff.</div>`
+    + `<div id="best-list">` + (cards || `<div class="empty-state">No picks have a pick score of ${BEST_SCORE}+ yet today.${stale.length ? ` No data yet for ${stale.join(", ")}.` : ""}</div>`) + `</div>`
+    + `<div class="perf-note">Winning and losing patterns use today's graded history, even for earlier runs.</div>`;
 }
 
 // ---- Best combination: the Combination Explorer's current best pick of signals for a sport, shown as a banner at
@@ -3043,7 +3152,7 @@ function gradedGamesFrom(h, since) {
     for (const g of games || []) {
       const r = ((g.picks || {}).CONSENSUS || {}).result;
       if (r === "WIN") w++; else if (r === "LOSS") l++;
-      if (r === "WIN" || r === "LOSS") flat.push({ day, conf: comboConf(g.confidence), result: r, picks: g.picks, fav: g.favorite, home: g.team_home, away: g.team_away, line: g.line, market: g.market, score: g.score });
+      if (r === "WIN" || r === "LOSS") flat.push({ day, conf: comboConf(g.confidence), confRaw: parseFloat(g.confidence), sharpPct: g.sharp, result: r, picks: g.picks, fav: g.favorite, home: g.team_home, away: g.team_away, line: g.line, market: g.market, score: g.score });
     }
     if (w || l) byDay[day] = { w, l };
   }
@@ -3288,12 +3397,13 @@ function loadPerformance() {
   )).then(results => {
     perfResults = results;
     if (!perfSport) perfSport = "all";
-    container.innerHTML = netCardHtml() + perfCardHtml();
+    container.innerHTML = netCardHtml() + perfCardHtml() + trackerCardHtml();
     selectPerfSport(perfSport);
     // One load of the graded history feeds the chart, the All Sports card and every pane; no second fetch.
     loadNetData().then(() => {
       renderNetChart(true);
       renderPerfPane();
+      renderTracker();
     });
   });
 }
@@ -3892,13 +4002,13 @@ function keepRefreshAnimating() {
   }
 }
 
-// Best bets page: one button that asks for a refresh of every sport. It uses one manual refresh from each sport's daily allowance
+// Top picks page: one button that asks for a refresh of every sport. It uses one manual refresh from each sport's daily allowance
 // (a sport that is already refreshing or has none left is skipped).
 const usedFor = sportKey => typeof refreshStatus.used === "object" ? (refreshStatus.used[sportKey] || 0) : refreshStatus.used;
 function renderTopRefresh() {
   const row = document.getElementById("top-refresh-row");
   if (!row) return;
-  if (!refreshStatus || currentView !== "best") { row.style.display = "none"; return; }
+  if (!refreshStatus || currentView !== "top") { row.style.display = "none"; return; }
   row.style.display = "";
   const states = SPORTS.map(sp => ({ sp, st: refreshState(sp.key), left: Math.max(0, refreshStatus.limit - usedFor(sp.key)) }));
   const active = states.filter(x => refreshActive(x.st));
@@ -3916,7 +4026,7 @@ function renderTopRefresh() {
     prog = `<div class="refresh-prog"><div class="refresh-bar"><div class="refresh-track"><i style="width:${pct.toFixed(1)}%"></i></div></div>`
       + `<div class="refresh-stage">Refreshing ${active.map(x => x.sp.label).join(", ")}</div></div>`;
   } else if (justDone) {
-    prog = `<div class="refresh-prog done"><div class="refresh-bar"><div class="refresh-track"><i style="width:100%"></i></div></div><div class="refresh-stage">Done. Best bets and Top picks are up to date.</div></div>`;
+    prog = `<div class="refresh-prog done"><div class="refresh-bar"><div class="refresh-track"><i style="width:100%"></i></div></div><div class="refresh-stage">Done. Top picks are up to date.</div></div>`;
   }
   row.innerHTML = `<button type="button" class="refresh-btn" onclick="refreshAll()"${!ready.length || refreshBusy ? " disabled" : ""}>`
     + `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>`
@@ -3975,7 +4085,6 @@ function checkRefreshFresh() {
         setTimeout(renderRefresh, 8500);
         if (refreshSeen[sp.key] === st.id && sp.key === currentSport && currentView === "games") loadSport(sp.key);
         if (refreshSeen[sp.key] === st.id && currentView === "top") loadTop(true);
-        if (refreshSeen[sp.key] === st.id && currentView === "best") loadBest(true);
       }
     }).catch(() => {}).then(() => { refreshChecking[sp.key] = false; renderRefresh(); });
   }
@@ -4044,10 +4153,10 @@ function loadSplitsStatus() {
   let saved = null;
   try { saved = localStorage.getItem("wagrx-last-sport"); } catch (e) {}
   if (saved && SPORTS.some(s => s.key === saved)) currentSport = saved;
-  selectBest();  // the dashboard opens on Best bets; currentSport is still the last sport you viewed
+  selectTop();  // the dashboard opens on Top picks; currentSport is still the last sport you viewed
   refreshTopStars();
   setInterval(refreshTopStars, 10 * 60000);
-  setInterval(pollNewRun, 2 * 60000);  // an open Today, Best bets or Top picks tab picks up each new run on its own
+  setInterval(pollNewRun, 2 * 60000);  // an open Today or Top picks tab picks up each new run on its own
   pollRefresh();
   loadSplitsStatus();
   setInterval(loadSplitsStatus, 5 * 60000);
