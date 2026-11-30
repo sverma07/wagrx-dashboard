@@ -118,6 +118,13 @@
   .util-btn svg { flex-shrink: 0; }
   .util-btn:hover { color: var(--text); border-color: var(--text-dim); }
   .util-btn.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  /* Wider screens: the labelled buttons would squeeze the sport tabs, so they get their own row under them. */
+  @media (min-width: 601px) {
+    .nav-row { flex-wrap: wrap; }
+    .nav-row .tab-bar { flex: 1 1 100%; }
+    .util-tabs { flex: 1 1 100%; }
+    .util-btn { flex: 1; justify-content: center; padding: 10px 14px; }
+  }
   @media (max-width: 600px) {
     .util-btn { padding: 0 11px; }
     .util-btn .util-label { display: none; }
