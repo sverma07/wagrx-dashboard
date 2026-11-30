@@ -2256,6 +2256,14 @@ function selectTrackSport(key) {
   renderTracker();
 }
 
+// The subtitle follows the selected tab: league tabs are per league, the Circa tab pools all four leagues.
+function trackSubText(key) {
+  const since = `tracked only on games graded from ${fmtDate(TRACK_START)} on.`;
+  if (key === "circa") return `Circa money-heavy signals, all four leagues together, ${since}`;
+  const sport = SPORTS.find(s => s.key === key);
+  return `The best leading combinations for ${sport ? sport.label : "this league"}, ${since}`;
+}
+
 function trackerCardHtml() {
   return `
     <div class="perf-card" id="tracker-card">
@@ -2264,7 +2272,7 @@ function trackerCardHtml() {
           `<button class="range-btn trk-sport-btn${sp.key === trackSport ? " active" : ""}" data-sport="${sp.key}" onclick="selectTrackSport('${sp.key}')">${sp.label}</button>`).join("")}
         </div>
         <h2>Forward Tests</h2>
-        <div class="net-sub">The best leading combinations for each league, plus the one Circa signal that passed the screen, tracked only on games graded from ${fmtDate(TRACK_START)} on.</div>
+        <div class="net-sub" id="tracker-sub">${trackSubText(trackSport)}</div>
       </div>
       <div id="tracker-body"></div>
     </div>`;
@@ -2273,6 +2281,7 @@ function trackerCardHtml() {
 function renderTracker() {
   const body = document.getElementById("tracker-body");
   if (!body) return;
+  const sub = document.getElementById("tracker-sub"); if (sub) sub.textContent = trackSubText(trackSport);
   if (trackSport === "circa") { body.innerHTML = circaTrackerHtml(); return; }
   const t = TRACKER[trackSport], sport = SPORTS.find(s => s.key === trackSport);
   if (!histGames[trackSport]) { body.innerHTML = '<div class="empty-state">Loading&hellip;</div>'; return; }
