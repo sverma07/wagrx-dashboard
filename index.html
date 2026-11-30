@@ -2166,6 +2166,7 @@ const TRACK_NOTES = {
 let trackSport = "nfl";
 
 function trackText([k, v]) {
+  if (k === "model M6 Sharp Money") return v === "agrees" ? "SBD picks the same team" : "SBD picks the other team";  // M6 is SBD, a sharp source
   const m = /^model (M\d+) (.+)$/.exec(k);
   if (m) return `${m[1]} ${m[2]} ${v} with consensus`;
   if (k.startsWith("Sharp: ")) return v === "against" ? `${k.slice(7)} picks the other team` : `${k.slice(7)} picks the same team`;
@@ -2173,7 +2174,8 @@ function trackText([k, v]) {
   if (k === "side") return v === "underdog" ? "Pick is the underdog" : "Pick is the favorite";
   if (k === "spread") return `Spread ${v} points`;
   if (k === "conf") return `Confidence ${v}%`;
-  if (k === "models agreeing") return v === "split/minority" ? "At least 2 models disagree with consensus" : v === "all" ? "All models agree" : "All but one model agree";
+  // "models agreeing" counts every read on the card except Circa, DraftKings and M5 Luck: the models plus the SBD and line-movement reads.
+  if (k === "models agreeing") return v === "split/minority" ? "At least 2 of the models, SBD and line-movement reads disagree with consensus" : v === "all" ? "All of the models, SBD and line-movement reads agree with consensus" : "All but one of the models, SBD and line-movement reads agree";
   if (k === "money vs bets on pick") return "Money beats bets by 5+ points on the pick";
   return `${k}: ${v}`;
 }
