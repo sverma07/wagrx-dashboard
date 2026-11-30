@@ -3142,9 +3142,16 @@ function loadNetData() {
       .then(h => {
         // Count from the sport's last stats reset, so the chart matches the Model Records table.
         const perf = (perfResults.find(x => x.sport.key === sport.key) || {}).data;
-        const { flat, byDay } = gradedGamesFrom(h, (perf && perf.since) || "");
+        const { flat } = gradedGamesFrom(h, (perf && perf.since) || "");
         histGames[sport.key] = flat;
         histGamesLoadedAt[sport.key] = Date.now();
+        // The chart tracks picks with a saved pick score of BEST_SCORE+ (the Top picks list), so it starts when scores began to be saved.
+        const byDay = {};
+        for (const x of flat) {
+          if (!(x.score && typeof x.score.value === "number" && x.score.value >= BEST_SCORE)) continue;
+          const d = byDay[x.day] || (byDay[x.day] = { w: 0, l: 0 });
+          if (x.result === "WIN") d.w++; else d.l++;
+        }
         return [sport.key, byDay];
       })
   )).then(entries => { netData = Object.fromEntries(entries); });
@@ -3190,7 +3197,7 @@ function renderNetTiles(series) {
     btn.querySelector(".tile-label").append(s.sport.label);
     btn.querySelector(".tile-value").textContent = s.graded ? signed(s.w - s.l) : "N/A";
     btn.querySelector(".tile-meta").textContent = s.graded
-      ? `${s.w}-${s.l} · ${Math.round((s.w / total) * 100)}% ATS` : "No graded games";
+      ? `${s.w}-${s.l} · ${Math.round((s.w / total) * 100)}% ATS` : "No 45+ picks graded";
     btn.addEventListener("pointerenter", () => setNetFocus(s.sport.key));
     btn.addEventListener("pointerleave", () => setNetFocus(null));
     btn.addEventListener("focus", () => setNetFocus(s.sport.key));
@@ -3347,8 +3354,8 @@ function netCardHtml() {
         <div class="seg" role="group" aria-label="Time range">${NET_RANGES.map(r =>
           `<button class="range-btn${r.key === netRange ? " active" : ""}" data-range="${r.key}" onclick="selectNetRange('${r.key}')">${r.label}</button>`).join("")}
         </div>
-        <h2>Net Wins Over Time</h2>
-        <div class="net-sub">Consensus picks against the spread: running wins minus losses by sport, since the last stats reset.</div>
+        <h2>Top Picks Net Wins Over Time</h2>
+        <div class="net-sub">Picks with a pick score of 45+ against the spread: running wins minus losses by league, counted from Nov 17, when pick scores began to be saved.</div>
       </div>
       <div class="net-tiles"></div>
       <div class="net-legend"></div>
