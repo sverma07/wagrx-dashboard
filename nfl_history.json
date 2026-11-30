@@ -1,7 +1,1217 @@
 {
   "sport": "NFL",
-  "updated": "2026-11-29T06:15:02-05:00",
+  "updated": "2026-11-30T06:15:02-05:00",
   "days": {
+    "2026-11-29": [
+      {
+        "game": "Cincinnati Bengals (H) vs New Orleans Saints (A)",
+        "team_home": "Cincinnati Bengals",
+        "team_away": "New Orleans Saints",
+        "line": "CIN -9.5",
+        "favorite": "Cincinnati Bengals -fav",
+        "final": "Cincinnati Bengals 19, New Orleans Saints 9",
+        "cover": "Cincinnati Bengals",
+        "status": null,
+        "confidence": "84%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T12:30:18-05:00",
+        "score": {
+          "value": 40.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 84%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Line move with consensus &middot; Confidence 80%+ (4-7, 36%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": -10,
+            "best_h": -10,
+            "best_a": 10.5,
+            "tot": 52.5
+          },
+          "close": {
+            "t": "2026-11-29T12:30:19-0500",
+            "n": 13,
+            "sp": -9,
+            "best_h": -8.5,
+            "best_a": 9.5,
+            "tot": 47.5,
+            "pin_sp": -9.5,
+            "pin_h": 106,
+            "pin_a": -116,
+            "pin_tot": 47.5,
+            "pin_ml": [
+              -420,
+              348
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Cincinnati Bengals",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Cincinnati Bengals",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "New Orleans Saints",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Cincinnati Bengals",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "Cincinnati Bengals",
+            "result": "WIN"
+          },
+          "M8: Line Movement": {
+            "pick": "Cincinnati Bengals",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Cincinnati Bengals",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "New Orleans Saints",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Cincinnati Bengals",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Indianapolis Colts (H) vs New York Giants (A)",
+        "team_home": "Indianapolis Colts",
+        "team_away": "New York Giants",
+        "line": "NYG -4.5",
+        "favorite": "New York Giants -fav",
+        "final": "Indianapolis Colts 30, New York Giants 34",
+        "cover": "Indianapolis Colts",
+        "status": null,
+        "confidence": "82%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T12:30:18-05:00",
+        "score": {
+          "value": 25.5,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 82%"
+            },
+            {
+              "t": "5 of 6 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Line move with consensus &middot; Confidence 80%+ (4-7, 36%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8333,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 4,
+            "sp": 6.5,
+            "best_h": 6.5,
+            "best_a": -6,
+            "tot": 43.5
+          },
+          "close": {
+            "t": "2026-11-29T12:30:19-0500",
+            "n": 13,
+            "sp": 4,
+            "best_h": 4.5,
+            "best_a": -3.5,
+            "tot": 41.5,
+            "pin_sp": 4,
+            "pin_h": -110,
+            "pin_a": 100,
+            "pin_tot": 42,
+            "pin_ml": [
+              180,
+              -203
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "New York Giants",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "New York Giants",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "New York Giants",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "New York Giants",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Indianapolis Colts",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "New York Giants",
+            "result": "LOSS"
+          },
+          "M8: Line Movement": {
+            "pick": "New York Giants",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "New York Giants",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Indianapolis Colts",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Indianapolis Colts",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Miami Dolphins (H) vs New York Jets (A)",
+        "team_home": "Miami Dolphins",
+        "team_away": "New York Jets",
+        "line": "NYJ -6",
+        "favorite": "New York Jets -fav",
+        "final": "Miami Dolphins 12, New York Jets 23",
+        "cover": "New York Jets",
+        "status": null,
+        "confidence": "63%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T12:30:18-05:00",
+        "score": {
+          "value": 30.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 63%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            }
+          ],
+          "x": {
+            "conf": 0.4333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": 3,
+            "best_h": 3.5,
+            "best_a": -3,
+            "tot": 41.5
+          },
+          "close": {
+            "t": "2026-11-29T12:30:19-0500",
+            "n": 13,
+            "sp": 6.5,
+            "best_h": 6.5,
+            "best_a": -6,
+            "tot": 40,
+            "pin_sp": 6.5,
+            "pin_h": -101,
+            "pin_a": -109,
+            "pin_tot": 40,
+            "pin_ml": [
+              247,
+              -286
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "New York Jets",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "New York Jets",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Miami Dolphins",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Miami Dolphins",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "New York Jets",
+            "result": "WIN"
+          },
+          "M8: Line Movement": {
+            "pick": "New York Jets",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "New York Jets",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "New York Jets",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Miami Dolphins",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Minnesota Vikings (H) vs Atlanta Falcons (A)",
+        "team_home": "Minnesota Vikings",
+        "team_away": "Atlanta Falcons",
+        "line": "MIN -6.5",
+        "favorite": "Minnesota Vikings -fav",
+        "final": "Minnesota Vikings 28, Atlanta Falcons 14",
+        "cover": "Minnesota Vikings",
+        "status": null,
+        "confidence": "62%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T12:30:18-05:00",
+        "score": {
+          "value": 29.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 62%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            }
+          ],
+          "x": {
+            "conf": 0.4,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": -7,
+            "best_h": -6.5,
+            "best_a": 7.5,
+            "tot": 42.5
+          },
+          "close": {
+            "t": "2026-11-29T12:30:19-0500",
+            "n": 13,
+            "sp": -6.5,
+            "best_h": -6.5,
+            "best_a": 7,
+            "tot": 41.5,
+            "pin_sp": -6.5,
+            "pin_h": -101,
+            "pin_a": -109,
+            "pin_tot": 41.5,
+            "pin_ml": [
+              -293,
+              252
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Minnesota Vikings",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Minnesota Vikings",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Atlanta Falcons",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Minnesota Vikings",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Atlanta Falcons",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Minnesota Vikings",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Minnesota Vikings",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Atlanta Falcons",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Minnesota Vikings",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Jacksonville Jaguars (H) vs Tennessee Titans (A)",
+        "team_home": "Jacksonville Jaguars",
+        "team_away": "Tennessee Titans",
+        "line": "JAX -13.5",
+        "favorite": "Jacksonville Jaguars -fav",
+        "final": "Jacksonville Jaguars 37, Tennessee Titans 20",
+        "cover": "Jacksonville Jaguars",
+        "status": null,
+        "confidence": "79%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T12:30:18-05:00",
+        "score": {
+          "value": 38.25,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 79%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Line move with consensus &middot; Confidence 65%+ (12-14, 46%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.9667,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": -14.5,
+            "best_h": -14.5,
+            "best_a": 15.5,
+            "tot": 46.75
+          },
+          "close": {
+            "t": "2026-11-29T12:30:19-0500",
+            "n": 13,
+            "sp": -13.5,
+            "best_h": -13.5,
+            "best_a": 14,
+            "tot": 47.5,
+            "pin_sp": -13.5,
+            "pin_h": -109,
+            "pin_a": -102,
+            "pin_tot": 47.5,
+            "pin_ml": [
+              -799,
+              599
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Jacksonville Jaguars",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Jacksonville Jaguars",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Tennessee Titans",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Jacksonville Jaguars",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Jacksonville Jaguars",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Jacksonville Jaguars",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Tennessee Titans",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Jacksonville Jaguars",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Houston Texans (H) vs Baltimore Ravens (A)",
+        "team_home": "Houston Texans",
+        "team_away": "Baltimore Ravens",
+        "line": "HOU -6.5",
+        "favorite": "Houston Texans -fav",
+        "final": "Houston Texans 26, Baltimore Ravens 23",
+        "cover": "Baltimore Ravens",
+        "status": null,
+        "confidence": "87%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T12:30:18-05:00",
+        "score": {
+          "value": 40.5,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 87%"
+            },
+            {
+              "t": "5 of 6 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Confidence 85%+ (4-7, 36%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8333,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 4,
+            "sp": -6.5,
+            "best_h": -6.5,
+            "best_a": 6.5,
+            "tot": 44.5
+          },
+          "close": {
+            "t": "2026-11-29T12:30:19-0500",
+            "n": 13,
+            "sp": -6.5,
+            "best_h": -6,
+            "best_a": 6.5,
+            "tot": 47.5,
+            "pin_sp": -6.5,
+            "pin_h": -101,
+            "pin_a": -110,
+            "pin_tot": 47.5,
+            "pin_ml": [
+              -281,
+              243
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Baltimore Ravens",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          },
+          "M8: Line Movement": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Baltimore Ravens",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Houston Texans",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Los Angeles Chargers (H) vs New England Patriots (A)",
+        "team_home": "Los Angeles Chargers",
+        "team_away": "New England Patriots",
+        "line": "NE -3",
+        "favorite": "New England Patriots -fav",
+        "final": "Los Angeles Chargers 10, New England Patriots 35",
+        "cover": "New England Patriots",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T16:00:21-05:00",
+        "score": {
+          "value": 43.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "6 of 6 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Confidence 85%+ (4-7, 36%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": -4.5,
+            "best_h": -3.5,
+            "best_a": 5.5,
+            "tot": 39.5
+          },
+          "close": {
+            "t": "2026-11-29T16:00:21-0500",
+            "n": 13,
+            "sp": 3,
+            "best_h": 3.5,
+            "best_a": -3,
+            "tot": 36.5,
+            "pin_sp": 3.5,
+            "pin_h": -120,
+            "pin_a": 108,
+            "pin_tot": 36.5,
+            "pin_ml": [
+              160,
+              -179
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "M8: Line Movement": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Los Angeles Chargers",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "New England Patriots",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Arizona Cardinals (H) vs Washington Commanders (A)",
+        "team_home": "Arizona Cardinals",
+        "team_away": "Washington Commanders",
+        "line": "WSH -6.5",
+        "favorite": "Washington Commanders -fav",
+        "final": "Arizona Cardinals 17, Washington Commanders 27",
+        "cover": "Washington Commanders",
+        "status": null,
+        "confidence": "79%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T16:00:21-05:00",
+        "score": {
+          "value": 23.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 79%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Sharps against consensus &middot; Confidence 65%+ &middot; Consensus on the favorite (13-16, 45%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.9667,
+            "agree": 0.75,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": 6.5,
+            "best_h": 6.5,
+            "best_a": -6.5,
+            "tot": 42
+          },
+          "close": {
+            "t": "2026-11-29T16:00:21-0500",
+            "n": 13,
+            "sp": 6.5,
+            "best_h": 7,
+            "best_a": -6,
+            "tot": 42,
+            "pin_sp": 6.5,
+            "pin_h": -113,
+            "pin_a": 102,
+            "pin_tot": 41.5,
+            "pin_ml": [
+              237,
+              -272
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Washington Commanders",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Washington Commanders",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Arizona Cardinals",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Washington Commanders",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Washington Commanders",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Washington Commanders",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Arizona Cardinals",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Arizona Cardinals",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "San Francisco 49ers (H) vs Seattle Seahawks (A)",
+        "team_home": "San Francisco 49ers",
+        "team_away": "Seattle Seahawks",
+        "line": "SEA -1.5",
+        "favorite": "Seattle Seahawks -fav",
+        "final": "San Francisco 49ers 20, Seattle Seahawks 17",
+        "cover": "San Francisco 49ers",
+        "status": null,
+        "confidence": "64%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-29T16:00:21-05:00",
+        "score": {
+          "value": -9.0,
+          "tier": "Conflicted",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 64%"
+            },
+            {
+              "t": "4 of 6 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Confidence 60%+ &middot; Consensus on the underdog (12-15, 44%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.4667,
+            "agree": 0.6667,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": -2.5,
+            "best_h": -2.5,
+            "best_a": 2.5,
+            "tot": 46.5
+          },
+          "close": {
+            "t": "2026-11-29T16:00:21-0500",
+            "n": 13,
+            "sp": 1,
+            "best_h": 1.5,
+            "best_a": -1,
+            "tot": 40.5,
+            "pin_sp": 1,
+            "pin_h": -108,
+            "pin_a": -102,
+            "pin_tot": 41,
+            "pin_ml": [
+              -101,
+              -109
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "San Francisco 49ers",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "San Francisco 49ers",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "San Francisco 49ers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "San Francisco 49ers",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Seattle Seahawks",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "Seattle Seahawks",
+            "result": "LOSS"
+          },
+          "M8: Line Movement": {
+            "pick": "Seattle Seahawks",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "San Francisco 49ers",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Seattle Seahawks",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Seattle Seahawks",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Cleveland Browns (H) vs Las Vegas Raiders (A)",
+        "team_home": "Cleveland Browns",
+        "team_away": "Las Vegas Raiders",
+        "line": "CLE -6",
+        "favorite": "Cleveland Browns -fav",
+        "final": "Cleveland Browns 13, Las Vegas Raiders 16",
+        "cover": "Las Vegas Raiders",
+        "status": null,
+        "confidence": "69%",
+        "sharp": {
+          "home_b": 32.22,
+          "home_m": 31.51,
+          "away_b": 67.78,
+          "away_m": 68.49
+        },
+        "graded_run": "2026-11-29T20:00:24-05:00",
+        "score": {
+          "value": 48.0,
+          "tier": "Good",
+          "star": true,
+          "why": [
+            {
+              "t": "Consensus confidence 69%"
+            },
+            {
+              "t": "4 of 6 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (extreme money gap, 55 pts)"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus &middot; Line move with consensus &middot; Confidence 65%+ (4-8, 33%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.6333,
+            "agree": 0.6667,
+            "sharp": 1.0,
+            "tier": 1.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-22T06:16:16-0500",
+            "n": 5,
+            "sp": -4.5,
+            "best_h": -4.5,
+            "best_a": 4.5,
+            "tot": 40.75
+          },
+          "close": {
+            "t": "2026-11-29T20:00:25-0500",
+            "n": 13,
+            "sp": -6.5,
+            "best_h": -6,
+            "best_a": 6.5,
+            "tot": 37,
+            "pin_sp": -6,
+            "pin_h": -110,
+            "pin_a": -101,
+            "pin_tot": 37,
+            "pin_ml": [
+              -290,
+              250
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Las Vegas Raiders",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "Las Vegas Raiders",
+            "result": "WIN"
+          },
+          "M7: QB Injury Edge": {
+            "pick": "Las Vegas Raiders",
+            "result": "WIN"
+          },
+          "M8: Line Movement": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Cleveland Browns",
+            "result": "LOSS"
+          }
+        }
+      }
+    ],
     "2026-11-28": [],
     "2026-11-27": [
       {
