@@ -343,19 +343,6 @@
   .tag.sharp-lean { background: transparent; color: #d6b45a; box-shadow: inset 0 0 0 1px #6b5a2a; }
   .tag.sharp-strong { background: #4a3810; color: #f5b43a; }
   .tag.sharp-extreme { background: #f59e0b; color: #1a1200; }
-  .detail-box { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
-  .detail-select {
-    width: 100%;
-    padding: 8px 10px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: var(--neutral-bg);
-    color: var(--text);
-    font-size: 0.85rem;
-    margin-bottom: 8px;
-  }
-  .detail-text { font-size: 0.88rem; color: var(--text); padding: 8px 2px; }
-  .detail-text .num { font-weight: 700; }
   .empty-state { color: var(--text-dim); text-align: center; padding: 48px 16px; font-size: 0.92rem; }
 
   .perf-card {
@@ -501,19 +488,7 @@
     #upcoming-list > .perf-sub { margin-top: 6px; }
   }
   /* Top picks tab: ranked list across all sports, each with the reasons behind its score. */
-  .top-item { display: flex; gap: 12px; padding: 12px 14px; margin-bottom: 10px; border: 1px solid var(--border); border-radius: 12px; background: var(--card, transparent); }
-  .top-rank { flex: 0 0 28px; text-align: center; color: var(--text-dim); font-weight: 700; font-size: 0.9rem; padding-top: 2px; }
-  .top-rank svg { display: block; margin: 0 auto 2px; color: #fbbf24; }
-  .top-rank.dim svg { color: var(--text-dim); opacity: 0.45; }
-  .top-main { flex: 1 1 auto; min-width: 0; }
-  .top-sport { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 1px 7px; margin-right: 6px; }
-  .top-pick { font-size: 1.02rem; font-weight: 700; margin: 4px 0 2px; }
-  .top-item { cursor: pointer; }
-  .top-why, .top-foot { display: none; }
-  .top-item.open .top-why { display: grid; }
-  .top-item.open .top-foot { display: block; }
-  .top-item .chevron { font-size: 0.7rem; color: var(--text-dim); transition: transform .15s; align-self: center; }
-  .top-item.open .chevron { transform: rotate(90deg); }
+  .top-why { display: none; }
   .top-why { list-style: none; margin: 8px 0 6px; padding: 0; gap: 3px; font-size: 0.8rem; }
   .top-why li::before { content: "+"; color: var(--win); font-weight: 700; margin-right: 6px; }
   .top-why li.warn { color: var(--loss); }
@@ -527,8 +502,6 @@
   .score-dd .top-why { display: grid; margin: 4px 0; }
   .score-dd .top-star { color: #fbbf24; margin-right: 6px; vertical-align: -3px; }
   .score-dd .top-star svg { width: 15px; height: 15px; }
-  .top-score { flex: 0 0 auto; text-align: right; font-size: 0.7rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em; }
-  .top-score b { display: block; font-size: 1.15rem; color: var(--text); letter-spacing: 0; }
   /* Manual refresh: button, allowance note and progress bar, under the status line. */
   .best-banner { display: flex; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; margin: 0 0 8px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--accent-soft); font-size: 0.84rem; }
   .best-label { color: var(--text-dim); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; white-space: nowrap; }
@@ -681,26 +654,17 @@ function fmtNum(v) {
   return isNaN(n) ? String(v) : (Number.isInteger(n) ? String(n) : n.toFixed(1));
 }
 
-// Tier the M6 pick by the gap between money% and bets% on the picked side:
-// under 10 pts LEAN, 10-20 STRONG, over 20 EXTREME. Null when there's no data or no gap.
-function sharpStrength(g) {
-  const st = splitStrength((g.detail || {})["M6: Sharp Money"], g);
-  return st && !st.thin ? st : null;
-}
-
-// Sharp-money sources. SBD lives in detail["M6: Sharp Money"]; Circa and DraftKings
-// (from Owls Insight) in g.sharp_books. All are info only, graded but never consensus votes.
+// Sharp-money sources: Circa and DraftKings (from Owls Insight), in g.sharp_books. Both are info only, graded but never consensus votes.
+// (SBD was dropped as a weak source; old saved games still carry its "M6: Sharp Money" read, which is hidden everywhere.)
 const SHARP_SOURCES = [
   { key: "circa", label: "Circa", pick: "Sharp: Circa" },
   { key: "dk", label: "DraftKings", pick: "Sharp: DraftKings" },
-  { key: "sbd", label: "SBD", pick: "M6: Sharp Money" },
 ];
 // M8 Line Movement is a market signal like the sharp sources: graded, shown as info, never a consensus vote.
 const LINE_MOVE_KEY = "M8: Line Movement";
-function isSharpKey(k) { return k === "M6: Sharp Money" || String(k).startsWith("Sharp:") || k === LINE_MOVE_KEY; }
+function isSharpKey(k) { return k === "M6: Sharp Money" /* legacy SBD read, hidden */ || String(k).startsWith("Sharp:") || k === LINE_MOVE_KEY; }
 
 function sourceSplit(g, key) {
-  if (key === "sbd") return (g.detail || {})["M6: Sharp Money"] || null;
   return (g.sharp_books || {})[key] || null;
 }
 
@@ -717,9 +681,9 @@ function splitStrength(sp, g) {
   return { label: "LEAN", cls: "sharp-lean", gap, team };
 }
 
-// The sharp read used by filters/sorts: one source, or "best" = Circa, then DraftKings, then SBD.
+// The sharp read used by filters/sorts: one source, or "best" = Circa, then DraftKings.
 function sharpFor(g, source = "best") {
-  const order = source === "best" ? ["circa", "dk", "sbd"] : [source];
+  const order = source === "best" ? ["circa", "dk"] : [source];
   for (const k of order) {
     const st = splitStrength(sourceSplit(g, k), g);
     if (st && !st.thin) return st;
@@ -730,7 +694,7 @@ function sharpFor(g, source = "best") {
 // The three signals a pick can be checked against, each as a team name (null = no read):
 //   cons  = the consensus pick
 //   sharp = the side most sharp sources lean to, only when at least 2 sources lean the same way and
-//           more than lean the other way (2 of 3, or 3 of 3; with only 2 sources posted, both must agree)
+//           more than lean the other way (with Circa and DraftKings, both must agree)
 //   line  = the side the line moved toward (M8). Only some games carry it (NFL games, all Upcoming).
 function signalFacts(g) {
   const picks = g.picks || {};
@@ -935,11 +899,9 @@ function favoriteName(g) {
 
 // Always-visible sharp money summary under the consensus box, so it doesn't need the dropdown.
 // Sharp money is an info point shown under the consensus, not one of the voting models.
-const SHARP_KEY = "M6: Sharp Money";
-
 // cover (History only): the team that covered, to grade the sharp side as info.
 function renderSharpRow(g, cover = null) {
-  if (!g.picks || !(SHARP_KEY in g.picks)) return "";
+  if (!g.picks || !g.sharp_books) return "";
   const lines = [];  // { st, html(extraClass) } per source that has splits
   for (const src of SHARP_SOURCES) {
     const sp = sourceSplit(g, src.key);
@@ -962,13 +924,13 @@ function renderSharpRow(g, cover = null) {
   const consensusTeam = c.startsWith("TAKE:") ? c.replace("TAKE:", "").trim() : null;
   let note = "";
   if (ag && ag.agree) {
-    note = `<span class="sharp-note">${ag.n === 3 ? "All 3" : "Both"} sharps on ${ag.team}</span>`;
+    note = `<span class="sharp-note">Both sharps on ${ag.team}</span>`;
     if (consensusTeam) note += ag.team === consensusTeam
       ? '<span class="tag agree">WITH CONSENSUS</span>' : '<span class="tag disagree">AGAINST CONSENSUS</span>';
   } else if (ag) {
     note = '<span class="sharp-note">Sharp sources disagree</span>';
   }
-  // Collapsed: just the best read (Circa, then DraftKings, then SBD). Expanded: every source.
+  // Collapsed: just the best read (Circa, then DraftKings). Expanded: every source.
   const many = lines.length > 1;
   const best = lines.find(l => l.st && !l.st.thin) || lines[0];
   return `<div class="sharp-block"><div class="sharp-head"><span class="consensus-label">Sharp money</span>${note}</div>`
@@ -1123,7 +1085,7 @@ function formatDetail(g, modelKey) {
   }
 
   const d = (g.detail || {})[modelKey];
-  if (!d) return "No underlying data available for this model.";
+  if (!d && !modelKey.includes("Sharp Money")) return "No underlying data available for this model.";  // the splits block below reads g.sharp_books, not detail
 
   if (modelKey.includes("Efficiency")) {
     const m = fmtNum(d.margin);
@@ -1239,16 +1201,11 @@ function renderGame(g, idx, grade = null, scope = "games", winMatches = null, sp
         : '<span class="tag disagree">DISAGREE</span>';
     }
     const label = pick ? pick.replace("TAKE: ", "") : "N/A";
-    let strengthTag = "";
-    if (key.includes("Sharp Money") && pick && pick.startsWith("TAKE:")) {
-      const s = sharpStrength(g);
-      if (s) strengthTag = `<span class="tag ${s.cls}">${s.label}</span>`;
-    }
-    return `<tr><td>${modelLabel(key)}</td><td>${label}${strengthTag}${tag}${det(key)}</td></tr>`;
+    return `<tr><td>${modelLabel(key)}</td><td>${label}${tag}${det(key)}</td></tr>`;
   }).join("");
   // Consensus vote and sharp money splits (info only) as extra rows, so no dropdown is needed.
   const infoRows = (picks.CONSENSUS ? `<tr class="info-row"><td>Consensus</td><td>${det("CONSENSUS")}</td></tr>` : "")
-    + (SHARP_KEY in picks ? `<tr class="info-row"><td>Sharp Money (info)</td><td>${det(SHARP_KEY)}</td></tr>` : "");
+    + (g.sharp_books ? `<tr class="info-row"><td>Sharp Money (info)</td><td>${det("Sharp Money")}</td></tr>` : "");
 
   const consensus = picks.CONSENSUS ? picks.CONSENSUS.replace("TAKE: ", "") : "N/A";
   const takeTeam = p => (p && p.startsWith("TAKE:")) ? p.replace("TAKE:", "").trim() : null;
@@ -1401,7 +1358,7 @@ const FILTER_DEFS = [
   { key: "sort", label: "Sort", def: "start",
     opts: [["start", "Start time"], ["consensus", "Consensus %"], ["sharp", "Sharp gap"]] },
   { key: "src", label: "Sharp source", def: "best",
-    opts: [["best", "Best available"], ["circa", "Circa"], ["dk", "DraftKings"], ["sbd", "SBD"]] },
+    opts: [["best", "Best available"], ["circa", "Circa"], ["dk", "DraftKings"]] },
   { key: "align", label: "Sharp source vs consensus", def: "all",
     opts: [["all", "All"], ["agree", "Agree"], ["disagree", "Disagree"]] },
   { key: "agree", label: "Sharp sources", def: "all",
@@ -1534,31 +1491,12 @@ function renderSnapshot(snap) {
     ? items.map(it => renderGame(it.g, it.idx, null, "games", it.fx.wins)).join("")
     : '<div class="empty-state">No games match these filters.</div>';
   filterGames();
-  showPendingCard();
-}
-
-// "Open full card" on the Top picks tab: after the sport's cards render, expand that game's card and scroll to it.
-let pendingCard = null;
-function openFullCard(sportKey, game) {
-  pendingCard = { sp: sportKey, game: String(game || "").toLowerCase() };
-  selectSport(sportKey);
-}
-function showPendingCard() {
-  if (!pendingCard || pendingCard.sp !== currentSport) return;
-  const card = [...document.querySelectorAll("#games .game-card")].find(c => c.dataset.search === pendingCard.game);
-  if (!card) return;
-  pendingCard = null;
-  card.classList.add("expanded");
-  const row = card.querySelector(".game-title-row");
-  if (row) row.setAttribute("aria-expanded", "true");
-  card.scrollIntoView({ block: "start", behavior: "smooth" });
 }
 
 const UTIL_ICONS = {
   upcoming: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
   history: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>',
   top: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
-  best: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>',
   performance: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>',
 };
 
@@ -2016,12 +1954,12 @@ function renderPerfPane() {
     models: since ? `Each model's graded record since ${fmtDate(since)}. Consensus is highlighted.` : "Each model's graded record since the last reset. Consensus is highlighted.",
     score: "How consensus picks did by the pick score they had before kickoff, and the stars.",
     patterns: "Pick signals to see how consensus has done when they line up, and the winning combinations.",
-    sharps: "How the sharp sources, head to head with consensus, and the closing line, have done.",
+    sharps: "How the sharp sources, head to head with consensus, the closing line, and money vs bets have done.",
   };
   const tabsEl = document.getElementById("perf-tabs");
   if (tabsEl) tabsEl.style.display = perfSport === "all" ? "none" : "";
   if (perfSport === "all") {
-    if (sub) sub.textContent = "Star picks across NFL, NBA, NCAAF and NCAAB.";
+    if (sub) sub.textContent = "Star picks and money vs bets across NFL, NBA, NCAAF and NCAAB.";
     body.innerHTML = SPORTS.every(sp => histGames[sp.key]) ? allSportsBodyHtml() : wait;
     return;
   }
@@ -2031,7 +1969,7 @@ function renderPerfPane() {
   else if (!games.length) body.innerHTML = none;
   else if (perfTab === "score") body.innerHTML = topPickRecordHtml(games, perfSport);
   else if (perfTab === "patterns") { body.innerHTML = '<div id="combo-body"></div>'; renderCombo(); }
-  else body.innerHTML = sourceQualityHtml(games) + headToHeadHtml(perfSport) + marketValueHtml(games);
+  else body.innerHTML = sourceQualityHtml(games) + headToHeadHtml(perfSport) + marketValueHtml(games) + moneyBetsHtml([perfSport]);
 }
 
 // ---- All sports: star picks by score slider, combined across the four sports (with a per-sport split).
@@ -2111,6 +2049,7 @@ function allSportsBodyHtml() {
       + `<div class="combo-dim"><span class="combo-dim-label">${tip("Min score", TIPS.score)}</span><input type="range" class="combo-slider" min="${lo}" max="${hi}" step="5" value="${cur}" aria-label="Minimum pick score, all sports" oninput="setAllScore(this.value)"><span class="combo-conf-val" id="all-score-val">${cur}+</span></div>`
       + `<div id="all-score-out">${allScoreOut(cur)}</div>`;
   }
+  out += moneyBetsHtml(SPORTS.map(sp => sp.key));
   return out;
 }
 
@@ -2132,6 +2071,96 @@ function perfCardHtml() {
 }
 
 
+// ---- Money vs bets: the consensus record by how much of the money, relative to bets, is on the team we picked at Circa. Circa is the
+// biggest book in the country, so the most volume flows through it. Uses the Circa bets % and money % each graded game had at its last
+// run before kickoff, from splits_history.json (rebuilt by the server from the daily run archives). Ratio = money % divided by bets % on the picked team, so 1.5x means that team has 1.5 times the share
+// of the money that it has of the bets.
+const MB_BUCKETS = [[0, 0.67, "Under 0.67x (bets-heavy)"], [0.67, 0.9, "0.67x to 0.9x"], [0.9, 1.1, "Even (0.9x to 1.1x)"],
+                    [1.1, 1.5, "1.1x to 1.5x"], [1.5, 2, "1.5x to 2x"], [2, Infinity, "2x or more"]];
+const MB_BOOK = "circa";
+let mbMin = 1.5, mbKeys = [];
+let splitsHist = null, splitsHistFailed = false;  // splits_history.json, loaded the first time the section is shown
+
+function loadSplitsHist() {
+  if (splitsHist || splitsHistFailed) return Promise.resolve();
+  return fetch("splits_history.json?_=" + Date.now()).then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)))
+    .then(j => { splitsHist = j; }).catch(() => { splitsHistFailed = true; });
+}
+
+// A graded game's Circa / DraftKings splits in the same shape as a live game's sharp_books (null when unknown).
+function booksFromHist(sportKey, day, game) {
+  const e = splitsHist && splitsHist[sportKey] && splitsHist[sportKey][day + "|" + game];
+  if (!e) return null;
+  const out = {};
+  for (const [book, a] of Object.entries(e)) out[book] = { home_b: a[0], home_m: a[1], away_b: a[2], away_m: a[3] };
+  return Object.keys(out).length ? out : null;
+}
+
+// [home bets, home money, away bets, away money] for the book -> money/bets on the team consensus picked (null when unknown).
+function moneyRatio(sportKey, x, book) {
+  const e = splitsHist && splitsHist[sportKey] && splitsHist[sportKey][x.day + "|" + x.game];
+  const a = e && e[book];
+  if (!a) return null;
+  const T = comboTeam((x.picks || {}).CONSENSUS);
+  const i = T && T === x.home ? 0 : T && T === x.away ? 2 : -1;
+  if (i < 0) return null;
+  const b = a[i], m = a[i + 1];
+  return b > 0 && m !== null && m !== undefined ? m / b : null;
+}
+function mbRec(sportKey, pred) {
+  let w = 0, l = 0;
+  for (const x of histGames[sportKey] || []) {
+    const r = moneyRatio(sportKey, x, MB_BOOK);
+    if (r === null || !pred(r)) continue;
+    if (x.result === "WIN") w++; else l++;
+  }
+  return [w, l];
+}
+const mbTxt = ([w, l]) => w + l ? `${w}-${l}` : "N/A";
+const mbPct = ([w, l]) => w + l ? Math.round(w / (w + l) * 100) + "%" : "N/A";
+const mbSum = list => list.reduce((a, r) => [a[0] + r[0], a[1] + r[1]], [0, 0]);
+
+function mbOutHtml() {
+  const cols = mbKeys.map(k => ({ key: k, label: SPORTS.find(s => s.key === k).label }));
+  const test = r => r >= mbMin;
+  const per = cols.map(c => ({ c, rec: mbRec(c.key, test), n: (histGames[c.key] || []).filter(x => moneyRatio(c.key, x, MB_BOOK) !== null).length }));
+  const tot = mbSum(per.map(p => p.rec));
+  const what = `Circa money at least ${mbMin.toFixed(2)}x bets`;
+  const rows = per.map(p => `<tr><td>${p.c.label}</td><td>${mbTxt(p.rec)}</td><td class="perf-pct">${mbPct(p.rec)}</td><td>${p.n}</td></tr>`).join("")
+    + (per.length > 1 ? `<tr><td><b>All</b></td><td><b>${mbTxt(tot)}</b></td><td class="perf-pct"><b>${mbPct(tot)}</b></td><td>${per.reduce((a, p) => a + p.n, 0)}</td></tr>` : "");
+  const bucketRows = MB_BUCKETS.map(([lo, hi, label]) => {
+    const recs = cols.map(c => mbRec(c.key, r => r >= lo && r < hi));
+    return `<tr><td>${label}</td>${recs.map(r => `<td>${mbTxt(r)} <span class="books-dim">${mbPct(r)}</span></td>`).join("")}`
+      + (cols.length > 1 ? `<td><b>${mbTxt(mbSum(recs))}</b> <span class="books-dim">${mbPct(mbSum(recs))}</span></td>` : "") + `</tr>`;
+  }).join("");
+  return `<div>${what} on the picked team: <b>${mbTxt(tot)}</b>${tot[0] + tot[1] ? ` (${mbPct(tot)})` : ""}</div>`
+    + `<table class="perf" style="margin-top:8px"><tr><th>${cols.length > 1 ? "League" : "Scope"}</th><th>Record</th><th>${tip("Win %", TIPS.winpct)}</th><th>${tip("Games with splits", "Graded games that have this book's bets and money percentages from before kickoff. Only these can be placed on the ratio scale.")}</th></tr>${rows}</table>`
+    + `<div class="perf-sub" style="margin-top:14px">By ratio range (Circa)</div>`
+    + `<table class="perf" style="margin-top:6px"><tr><th>Money to bets</th>${cols.map(c => `<th>${c.label}</th>`).join("")}${cols.length > 1 ? "<th>All</th>" : ""}</tr>${bucketRows}</table>`;
+}
+
+function mbInnerHtml() {
+  if (!splitsHist) return `<div class="win-combo-more">${splitsHistFailed ? "The splits history is not available yet. The server builds it each cycle, so check back shortly." : "Loading&hellip;"}</div>`;
+  return `<div class="combo-dim"><span class="combo-dim-label">${tip("Min ratio", "Circa's share of the money on the team we picked, divided by its share of the bets. At 1.5x or more, that team is getting 1.5 times as much of the money as of the bets.")}</span>`
+    + `<input type="range" class="combo-slider" min="1" max="3" step="0.05" value="${mbMin}" aria-label="Minimum ratio of money to bets" oninput="setMbMin(this.value)"><span class="combo-conf-val" id="mb-val">${mbMin.toFixed(2)}x</span></div>`
+    + `<div id="mb-out" style="margin-top:6px">${mbOutHtml()}</div>`;
+}
+function renderMb() { const el = document.getElementById("mb-wrap"); if (el) el.innerHTML = mbInnerHtml(); }
+function setMbMin(v) {
+  mbMin = Number(v);
+  const lab = document.getElementById("mb-val"), out = document.getElementById("mb-out");
+  if (lab) lab.textContent = mbMin.toFixed(2) + "x";
+  if (out) out.innerHTML = mbOutHtml();
+}
+function moneyBetsHtml(keys) {
+  mbKeys = keys;
+  if (!splitsHist && !splitsHistFailed) loadSplitsHist().then(renderMb);
+  return `<div class="perf-sub" style="margin-top:16px">Money vs bets</div>`
+    + `<div class="perf-note">Consensus record by how much of the money, compared with the bets, is on the team we picked, using Circa splits from the last run before kickoff. Circa is the biggest book in the country, so the most volume flows through it. `
+    + `High ratios are rare, so read small samples as leads, not conclusions.</div>`
+    + `<div id="mb-wrap">${mbInnerHtml()}</div>`;
+}
+
 // ---- Forward tests: the best leading combinations per league, tracked only on games graded from TRACK_START on.
 // Each was found on the first 60% of that league's graded games up to 2026-11-29 ("Found") and then checked on the remaining 40% it had
 // not seen ("Held-out"); both are fixed numbers from that analysis. "Forward" is live: the consensus record in games graded since TRACK_START
@@ -2139,25 +2168,25 @@ function perfCardHtml() {
 const TRACK_START = "2026-11-30";
 const TRACKER = {
   nfl: { held: true, rows: [
+    { c: [["Sharp: Circa", "against"], ["Sharp: DraftKings", "against"], ["model M4 ATS Trends", "agrees"]], found: [20, 8], test: [11, 5] },
     { c: [["Sharp: Circa", "against"], ["spread", "3-6.5"]], found: [18, 7], test: [12, 6] },
-    { c: [["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [23, 14], test: [18, 8] },
     { c: [["Sharp: Circa", "against"], ["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [17, 9], test: [13, 3] },
-    { c: [["Sharp: Circa", "against"], ["Sharp: DraftKings", "against"], ["model M4 ATS Trends", "agrees"]], found: [20, 8], test: [11, 5] } ] },
+    { c: [["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [23, 14], test: [18, 8] } ] },
   ncaaf: { held: false, rows: [
-    { c: [["models agreeing", "all"], ["side", "underdog"]], found: [31, 11], test: [6, 3] },
-    { c: [["model M8 Line Movement", "agrees"]], found: [45, 37], test: [51, 46] },
-    { c: [["conf", "80-89"]], found: [45, 30], test: [6, 6] },
-    { c: [["model M2 Relevance", "agrees"], ["model M4 ATS Trends", "agrees"], ["side", "underdog"]], found: [42, 19], test: [12, 14] } ] },
+    { c: [["models agreeing", "all"], ["side", "underdog"]], found: [44, 19], test: [11, 13] },
+    { c: [["model M1 Normal Score", "agrees"], ["model M2 Relevance", "agrees"], ["side", "underdog"]], found: [65, 39], test: [14, 18] },
+    { c: [["Sharp: Circa", "with"], ["Sharp: DraftKings", "against"], ["model M2 Relevance", "agrees"]], found: [26, 12], test: [16, 21] },
+    { c: [["conf", "90+"], ["side", "underdog"]], found: [21, 9], test: [7, 10] } ] },
   nba: { held: false, rows: [
-    { c: [["model M3 Efficiency", "agrees"]], found: [64, 49], test: [36, 29] },
-    { c: [["venue", "away"]], found: [60, 41], test: [37, 35] },
-    { c: [["model M8 Line Movement", "agrees"]], found: [38, 24], test: [25, 26] },
-    { c: [["Sharp: Circa", "with"], ["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [21, 7], test: [17, 16] } ] },
+    { c: [["model M2 Relevance", "agrees"], ["model M8 Line Movement", "agrees"], ["models agreeing", "all but one"]], found: [21, 4], test: [10, 11] },
+    { c: [["Sharp: Circa", "with"], ["model M4 ATS Trends", "agrees"], ["venue", "away"]], found: [21, 7], test: [17, 16] },
+    { c: [["Sharp: DraftKings", "against"], ["model M4 ATS Trends", "agrees"], ["side", "favorite"]], found: [26, 10], test: [13, 13] },
+    { c: [["Sharp: DraftKings", "against"], ["model M2 Relevance", "agrees"], ["models agreeing", "all but one"]], found: [20, 7], test: [10, 13] } ] },
   ncaa: { held: true, rows: [
-    { c: [["Sharp: DraftKings", "against"], ["model M8 Line Movement", "agrees"], ["spread", "12+"]], found: [27, 6], test: [6, 0] },
-    { c: [["Sharp: Circa", "against"], ["money vs bets on pick", "money>bets by 5+"], ["venue", "away"]], found: [22, 5], test: [10, 1] },
-    { c: [["model M6 Sharp Money", "agrees"], ["model M8 Line Movement", "agrees"], ["models agreeing", "split/minority"]], found: [26, 7], test: [7, 1] },
-    { c: [["Sharp: DraftKings", "against"], ["model M6 Sharp Money", "agrees"], ["side", "underdog"]], found: [26, 8], test: [9, 4] } ] },
+    { c: [["Sharp: Circa", "against"], ["model M1 Normal Score", "agrees"], ["side", "underdog"]], found: [22, 6], test: [9, 9] },
+    { c: [["model M8 Line Movement", "agrees"], ["models agreeing", "split/minority"]], found: [36, 15], test: [14, 5] },
+    { c: [["Sharp: DraftKings", "against"], ["model M8 Line Movement", "agrees"], ["side", "underdog"]], found: [25, 9], test: [10, 8] },
+    { c: [["Sharp: Circa", "against"], ["models agreeing", "all"]], found: [21, 7], test: [9, 8] } ] },
 };
 const TRACK_NOTES = {
   held: "Held up: the combinations found for this league as a group kept winning on games they were not found on. Still a small sample, so Forward is the real test.",
@@ -2166,7 +2195,6 @@ const TRACK_NOTES = {
 let trackSport = "nfl";
 
 function trackText([k, v]) {
-  if (k === "model M6 Sharp Money") return v === "agrees" ? "SBD picks the same team" : "SBD picks the other team";  // M6 is SBD, a sharp source
   const m = /^model (M\d+) (.+)$/.exec(k);
   if (m) return `${m[1]} ${m[2]} ${v} with consensus`;
   if (k.startsWith("Sharp: ")) return v === "against" ? `${k.slice(7)} picks the other team` : `${k.slice(7)} picks the same team`;
@@ -2174,9 +2202,7 @@ function trackText([k, v]) {
   if (k === "side") return v === "underdog" ? "Pick is the underdog" : "Pick is the favorite";
   if (k === "spread") return `Spread ${v} points`;
   if (k === "conf") return `Confidence ${v}%`;
-  // "models agreeing" counts every read on the card except Circa, DraftKings and M5 Luck: the models plus the SBD and line-movement reads.
-  if (k === "models agreeing") return v === "split/minority" ? "At least 2 of the models, SBD and line-movement reads disagree with consensus" : v === "all" ? "All of the models, SBD and line-movement reads agree with consensus" : "All but one of the models, SBD and line-movement reads agree";
-  if (k === "money vs bets on pick") return "Money beats bets by 5+ points on the pick";
+  if (k === "models agreeing") return v === "split/minority" ? "At least 2 of the models disagree with consensus" : v === "all" ? "All of the models agree with consensus" : "All but one of the models agree with consensus";
   return `${k}: ${v}`;
 }
 
@@ -2195,10 +2221,11 @@ function trackFacts(x) {
   if (sm) { const sz = parseFloat(sm[1]); f.spread = sz < 3 ? "<3" : sz < 7 ? "3-6.5" : sz < 12 ? "7-11.5" : "12+"; }
   let n = 0, a = 0;
   for (const [k, v] of Object.entries(picks)) {
-    if (k === "CONSENSUS" || k.startsWith("Sharp:") || k === "M5: Luck") continue;
+    if (k === "CONSENSUS" || k.startsWith("Sharp:") || k === "M5: Luck" || k === "M6: Sharp Money") continue;  // M6 is the dropped SBD read
     const mt = comboTeam(v);
     if (!mt) continue;
-    n++; if (mt === T) a++;
+    if (k !== LINE_MOVE_KEY) { n++; if (mt === T) a++; }  // M8 is a market read, not a consensus vote
+    
     f["model " + k.slice(0, k.indexOf(":")) + " " + k.slice(k.indexOf(": ") + 2)] = mt === T ? "agrees" : "disagrees";
   }
   if (n >= 3) f["models agreeing"] = a === n ? "all" : a === n - 1 ? "all but one" : "split/minority";
@@ -2206,11 +2233,6 @@ function trackFacts(x) {
     if (!k.startsWith("Sharp:")) continue;
     const mt = comboTeam(v);
     if (mt) f[k] = mt === T ? "with" : "against";
-  }
-  const sh = x.sharpPct;
-  if (sh && f.venue) {
-    const gap = sh[f.venue + "_m"] - sh[f.venue + "_b"];
-    if (!isNaN(gap)) f["money vs bets on pick"] = gap >= 5 ? "money>bets by 5+" : gap <= -5 ? "bets>money by 5+" : "even";
   }
   return f;
 }
@@ -2511,7 +2533,6 @@ function wilsonSliderHtml(sportKey) {
 
 // ---- Top picks: the strongest consensus picks across every sport from each sport's latest run, ranked by a score built from
 // signals the dashboard already tracks (confidence, model agreement, sharp money, line move, winning and losing patterns).
-const TOP_N = 10;
 // A pick earns a gold star at STAR_MIN or above, however many games that is on a given day (none is possible).
 const STAR_MIN = 45;
 const TOP_TIERS = [[55, "Strong"], [45, "Good"], [30, "Fair"], [0, "Weak"], [-999, "Conflicted"]];
@@ -2559,7 +2580,7 @@ function loadTop(silent) {
   ]).then(([d]) => [sp, d]))).then(rows => { topRows = rows; topRanks = {}; computeTop(null).items.filter(it => it.score >= STAR_MIN).forEach((it, i) => { topRanks[topKey(it.sp.key, it.g.game)] = i + 1; }); if (currentView === "top") renderTop(); });
 }
 
-// ---- Top picks: every pick with a pick score of TOP_MIN+ (the star level), shown as the same cards as the sport tabs.
+// ---- Top picks: every pick with a pick score of BEST_SCORE+ (the star level), shown as the same cards as the sport tabs.
 const BEST_SCORE = 45;  // the star level; Wilson is not a selection bar (it only feeds the pick score through its pattern points)
 
 // Score and reasons for one not-yet-started game, or null when it has no consensus pick to rate.
@@ -2622,22 +2643,6 @@ function scoreBlockHtml(sc) {
     + `<span class="win-combo-count">${topTier(sc.score)}</span></summary><div class="books-body"><ul class="top-why">${sc.why.map(w => `<li${w.warn ? ' class="warn"' : ""}>${w.t}</li>`).join("")}</ul></div></details>`;
 }
 
-function topItemHtml(it, rank) {
-  const g = it.g, lead = it.score >= STAR_MIN;
-  return `<div class="top-item" onclick="this.classList.toggle('open')">
-    <div class="top-rank${lead ? "" : " dim"}" title="${lead ? "Starred: score " + STAR_MIN + " or higher" : "Below the star line (" + STAR_MIN + ")"}">${STAR_SVG}${rank}</div>
-    <div class="top-main">
-      <div><span class="top-sport">${it.sp.label}</span><b>${g.game || ""}</b></div>
-      <div class="top-pick">${it.team}${pickLineHtml(g.spread, g.favorite, it.team, [g.team_home, g.team_away])}</div>
-      <div class="game-meta">${startTimeLabel(g, true)}Line: ${g.spread || "N/A"} &middot; ${g.locked_run ? `<span class="tag neutral">LOCKED</span> at the ${etClock(g.locked_run)} ET run` : `From the ${etClock(it.runAt)} ET run`}</div>
-      <ul class="top-why">${it.why.map(w => `<li${w.warn ? ' class="warn"' : ""}>${w.t}</li>`).join("")}</ul>
-      <div class="top-foot"><button type="button" class="filter-clear" data-game="${escAttr(g.game || "")}" onclick="event.stopPropagation(); openFullCard('${it.sp.key}', this.dataset.game)">Open full ${it.sp.label} card</button></div>
-    </div>
-    <div class="top-score"><b>${Math.round(it.score)}</b>${topTier(it.score)}</div>
-    <span class="chevron">&#9654;</span>
-  </div>`;
-}
-
 // Run slots: every sport's snapshot times, with runs less than 10 minutes apart (the sports run back to back) merged into one slot.
 function topSlots() {
   const times = [];
@@ -2667,7 +2672,7 @@ function computeTop(slot) {
     for (const g of snap.games || []) { const r = topPick(sp, g, ref, day); if (r) { r.runAt = snap.time; items.push(r); } }
   }
   items.sort((x, y) => y.score - x.score);
-  return { slots, at, items, shown: items.slice(0, TOP_N), asOf, stale };
+  return { slots, at, items, asOf, stale };
 }
 
 // Stars on the sport and Upcoming cards for picks in today's latest top list; filled in once the data is loaded.
@@ -3130,7 +3135,7 @@ function gradedGamesFrom(h, since) {
     for (const g of games || []) {
       const r = ((g.picks || {}).CONSENSUS || {}).result;
       if (r === "WIN") w++; else if (r === "LOSS") l++;
-      if (r === "WIN" || r === "LOSS") flat.push({ day, conf: comboConf(g.confidence), confRaw: parseFloat(g.confidence), sharpPct: g.sharp, result: r, picks: g.picks, fav: g.favorite, home: g.team_home, away: g.team_away, line: g.line, market: g.market, score: g.score });
+      if (r === "WIN" || r === "LOSS") flat.push({ day, game: g.game, conf: comboConf(g.confidence), confRaw: parseFloat(g.confidence), result: r, picks: g.picks, fav: g.favorite, home: g.team_home, away: g.team_away, line: g.line, market: g.market, score: g.score });
     }
     if (w || l) byDay[day] = { w, l };
   }
@@ -3713,6 +3718,8 @@ function selectHistoryDate(d) {
 }
 
 function loadHistoryRuns() {
+  // History's sharp rows and filters read Circa / DraftKings splits from splits_history.json; redraw once it has loaded.
+  if (!splitsHist && !splitsHistFailed) loadSplitsHist().then(() => { if (splitsHist && currentView === "history") renderHistory(); });
   historyRuns = [];
   historyRun = "graded";
   renderHistory();
@@ -3756,7 +3763,7 @@ function renderHistoryGame(g, date = null) {
   const agreement = agreementHtml(votes, c.pick);
   const consensusLine = pickLineHtml(g.line, g.favorite, c.pick, [g.team_home, g.team_away]);
   const statusTag = g.status ? `<span class="tag neutral">${g.status.split(" (")[0]}</span>` : resultTag(c.result);
-  const sharpGame = { ...g, detail: { "M6: Sharp Money": g.sharp || {} } };
+  const sharpGame = { ...g, sharp_books: booksFromHist(historySport, date || historyDate, g.game) };
   return `
     <div class="game-card" data-search="${(g.game || "").toLowerCase()}">
       <div class="game-header" onclick="toggleCard(this)">
@@ -3822,7 +3829,7 @@ function renderHistory() {
     for (const d of days) {
       for (const h of historyData.days[d] || []) {
         const res = ((h.picks || {}).CONSENSUS || {}).result || null;
-        items.push({ fx: historyEntryFacts(h, res), html: () => renderHistoryGame(h, d) });
+        items.push({ fx: historyEntryFacts(h, res, d), html: () => renderHistoryGame(h, d) });
         results.push(res);
       }
     }
@@ -3835,7 +3842,7 @@ function renderHistory() {
       const res = ((h.picks || {}).CONSENSUS || {}).result || null;
       const snap = h.graded_run && historyRuns.find(r => r.time === h.graded_run);
       const g = snap && (snap.games || []).find(x => x.team_home === h.team_home && x.team_away === h.team_away);
-      if (!g) return { fx: historyEntryFacts(h, res), html: () => renderHistoryGame(h) };
+      if (!g) return { fx: historyEntryFacts(h, res, historyDate), html: () => renderHistoryGame(h) };
       historyGames.push(g);
       const idx = historyGames.length - 1;
       return { fx: gameFacts(g, res), html: () => renderGame(g, idx,
@@ -3848,7 +3855,7 @@ function renderHistory() {
     historyGames = [];
     items = gradedGames.map(h => {
       const res = ((h.picks || {}).CONSENSUS || {}).result || null;
-      return { fx: historyEntryFacts(h, res), html: () => renderHistoryGame(h) };
+      return { fx: historyEntryFacts(h, res, historyDate), html: () => renderHistoryGame(h) };
     });
     results = gradedGames.map(g => (g.picks && g.picks.CONSENSUS || {}).result);
     note = "Run-by-run snapshots weren't saved for this day, so this shows the graded morning picks.";
@@ -3923,14 +3930,14 @@ function applyHistorySearch() {
   }
 }
 
-// Facts for a simple History entry (picks stored as { pick, result }, sharp as raw splits).
-function historyEntryFacts(h, result) {
+// Facts for a simple History entry (picks stored as { pick, result }; Circa / DraftKings splits come from splits_history.json).
+function historyEntryFacts(h, result, day) {
   const c = ((h.picks || {}).CONSENSUS || {}).pick;
   const lm = ((h.picks || {})[LINE_MOVE_KEY] || {}).pick;
   const g = { team_home: h.team_home, team_away: h.team_away, confidence: h.confidence,
               picks: { CONSENSUS: c && c !== "N/A" && c !== "SPLIT" && c !== "PUSH" ? "TAKE: " + c : "",
                        [LINE_MOVE_KEY]: lm && ![ "N/A", "SPLIT", "PUSH" ].includes(lm) ? "TAKE: " + lm : "" },
-              detail: { "M6: Sharp Money": h.sharp || {} } };
+              sharp_books: booksFromHist(historySport, day, h.game) };
   return gameFacts(g, result);
 }
 
