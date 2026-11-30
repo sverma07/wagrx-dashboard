@@ -418,12 +418,14 @@
   .net-head { margin-bottom: 14px; }
   .perf-tabs { flex-wrap: wrap; margin: 6px 0 4px; }
   .tip { position: relative; cursor: help; border-bottom: 1px dotted var(--text-dim); outline: none; }
-  .tip:hover::after, .tip:focus::after {
+  .tip:hover::after, .tip:focus::after, .tip.open::after {
     content: attr(data-tip); position: absolute; left: 0; top: calc(100% + 6px); z-index: 30; width: max-content; max-width: min(240px, 70vw);
     padding: 8px 10px; border-radius: 8px; background: var(--card-bg); color: var(--text); border: 1px solid var(--border);
     box-shadow: var(--shadow); font-size: 0.78rem; font-weight: 400; line-height: 1.35; text-transform: none; letter-spacing: 0; white-space: normal; text-align: left;
   }
-  table.perf th:last-child .tip:hover::after, table.perf th:last-child .tip:focus::after { left: auto; right: 0; }
+  table.perf th:last-child .tip:hover::after, table.perf th:last-child .tip:focus::after, table.perf th:last-child .tip.open::after { left: auto; right: 0; }
+  .trk-help { margin-top: 12px; }
+  .trk-help summary { cursor: pointer; color: var(--accent); font-size: 0.88rem; font-weight: 600; }
   .net-head h2 { font-size: 1.05rem; margin: 10px 0 2px; letter-spacing: 0.01em; }
   .net-sub { color: var(--text-dim); font-size: 0.86rem; line-height: 1.4; }
   .seg-label { align-self: center; padding: 0 8px 0 6px; font-size: 0.76rem; font-weight: 600; color: var(--text-dim); }
@@ -1982,6 +1984,13 @@ function renderPerfPane() {
 // ---- All sports: star picks by score slider, combined across the four sports (with a per-sport split).
 let allScoreMin = 45;
 // A dotted-underline label with an explanation on hover, keyboard focus or tap.
+// Phones have no hover: tapping a dotted label opens its explanation, tapping anywhere else closes it.
+document.addEventListener("click", e => {
+  if (!window.matchMedia("(hover: none)").matches) return;
+  const t = e.target.closest(".tip");
+  document.querySelectorAll(".tip.open").forEach(x => { if (x !== t) x.classList.remove("open"); });
+  if (t) t.classList.toggle("open");
+});
 const tip = (label, text) => `<span class="tip" tabindex="0" data-tip="${escAttr(text)}">${label}</span>`;
 const TIPS = {
   record: "Wins-losses against the spread for the picks counted here. A push is not counted.",
@@ -2194,19 +2203,20 @@ const TRACKER = {
     { c: [["model M8 Line Movement", "agrees"], ["models agreeing", "split/minority"]], found: [36, 15], test: [14, 5] },
     { c: [["Sharp: DraftKings", "against"], ["model M8 Line Movement", "agrees"], ["side", "underdog"]], found: [25, 9], test: [10, 8] },
     { c: [["Sharp: Circa", "against"], ["models agreeing", "all"]], found: [21, 7], test: [9, 8] },
-    { c: [["venue", "away"], ["models agreeing", "split/minority"]], all: [60, 29], note: "shuffle test p_adj 0.01, no held-out check" },
-    { c: [["Sharp: DraftKings", "against"], ["side", "underdog"]], all: [87, 49], note: "shuffle test p_adj 0.03, no held-out check" } ] },
+    { c: [["venue", "away"], ["models agreeing", "split/minority"]], all: [60, 29], note: "passed a luck test (0.01); found on all games, so no held-out check" },
+    { c: [["Sharp: DraftKings", "against"], ["side", "underdog"]], all: [87, 49], note: "passed a luck test (0.03); found on all games, so no held-out check" } ] },
 };
 const TRACK_NOTES = {
-  held: "Held up: the combinations found for this league as a group kept winning on games they were not found on. Still a small sample, so Forward is the real test.",
-  weak: "Weaker: the combinations found for this league as a group did NOT hold up on the games they were not found on. These are its best leads, not proven.",
+  held: "Held up: as a group, these kept winning on games they were not found on (still a small sample).",
+  weak: "Did not hold up: as a group, these did not keep winning on games they were not found on, so treat them as leads, not proven.",
 };
 let trackSport = "circa";  // the All leagues tab (key kept as "circa")
 
 function trackText([k, v]) {
+  if (k === "model M8 Line Movement") return v === "agrees" ? "Line moved toward the pick" : "Line moved away from the pick";
   const m = /^model (M\d+) (.+)$/.exec(k);
   if (m) return `${m[1]} ${m[2]} ${v} with consensus`;
-  if (k.startsWith("Sharp: ")) return v === "against" ? `${k.slice(7)} picks the other team` : `${k.slice(7)} picks the same team`;
+  if (k.startsWith("Sharp: ")) return v === "against" ? `${k.slice(7)} leans to the other team` : `${k.slice(7)} leans to the same team`;
   if (k === "venue") return v === "away" ? "Pick is the away team" : "Pick is the home team";
   if (k === "side") return v === "underdog" ? "Pick is the underdog" : "Pick is the favorite";
   if (k === "spread") return `Spread ${v} points`;
@@ -2259,6 +2269,17 @@ function trackForward(sportKey, combo) {
 
 const trkRec = ([w, l]) => w + l ? `${w}-${l} (${Math.round(w / (w + l) * 100)}%)` : "none yet";
 
+// "How to read this": the detail that used to sit in small grey paragraphs, folded away so the table leads.
+function trackHelpHtml(hasAll) {
+  return `<details class="trk-help"><summary>How to read this</summary><div class="tracker-note">`
+    + `<b>Found on early games</b> is each signal's record on the first 60% of this league's games (through Nov 29), where it was picked as a top performer, so it looks better than it is. `
+    + `<b>Checked on later games</b> is the same signal on the remaining 40%, which it had not seen. `
+    + `<b>Since ${shortDay(TRACK_START)} (live)</b> counts only games graded afterwards, the only record the search could not shape. `
+    + `Break-even against the spread is about 52.4%. A signal is only a candidate for the pick score after at least 100 live games with a 90% or better chance of beating break-even and a live win rate of 55% or more (the odds are on the All leagues tab). `
+    + (hasAll ? "Rows found on all games have no held-out record, only a luck test: how often shuffled results would look this good. " : "")
+    + `Games before ${fmtDate(TRACK_START)} are never counted as live.</div></details>`;
+}
+
 function selectTrackSport(key) {
   trackSport = key;
   document.querySelectorAll(".trk-sport-btn").forEach(b => b.classList.toggle("active", b.dataset.sport === key));
@@ -2299,12 +2320,12 @@ function renderTracker() {
     const found = r.all ? `${trkRec(r.all)}<br><span class="books-dim">all games</span>` : trkRec(r.found), held = r.all ? "none" : trkRec(r.test);
     return `<tr><td class="trk-combo">${r.c.map(trackText).join("<br>+ ")}${r.note ? ` <span class="books-dim">(${r.note})</span>` : ""}</td><td>${found}</td><td>${held}</td><td><b>${trkRec(fw)}</b></td></tr>`;
   }).join("");
-  body.innerHTML = `<div class="perf-note">${t.held ? TRACK_NOTES.held : TRACK_NOTES.weak}${t.rows.some(r => r.all) ? " Rows marked 'no held-out check' were found on all of the games, so they have no held-out record, only the shuffle-test result." : ""}</div>`
-    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>${sport.label} combination (consensus pick)</th>`
-    + `<th>${tip("Found", "Record on the first 60% of this league's graded games up to 2026-11-29, where the combination was picked as a top performer. Inflated by the search.")}</th>`
-    + `<th>${tip("Held-out", "Record on the later 40% of those games, which the search had not seen. A fairer check than Found.")}</th>`
-    + `<th>${tip("Forward", "Live record on games graded since " + TRACK_START + ". The only number here that is not affected by the search.")}</th></tr></thead><tbody>${rows}</tbody></table>`
-    + `<div class="tracker-note">Break-even against the spread is about 52.4%. A combination is only a candidate for the pick score after at least 100 forward games with a 90% or better Chance and a forward win rate of 55% or more (see the Chance column on the All leagues tab). Games from before ${fmtDate(TRACK_START)} are never counted in Forward.</div>`;
+  body.innerHTML = `<div class="perf-note"><b>${t.held ? TRACK_NOTES.held : TRACK_NOTES.weak}</b></div>`
+    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>${sport.label} signal (consensus pick)</th>`
+    + `<th>${tip("Found on early games", "Record on the first 60% of this league's graded games up to 2026-11-29, where the signal was picked as a top performer. Flattered by the search.")}</th>`
+    + `<th>${tip("Checked on later games", "Record on the remaining 40% of those games, which the search had not seen. A fairer check.")}</th>`
+    + `<th>${tip("Since " + shortDay(TRACK_START) + " (live)", "Live record on games graded since " + TRACK_START + ". The only record the search could not shape.")}</th></tr></thead><tbody>${rows}</tbody></table>`
+    + trackHelpHtml(t.rows.some(r => r.all));
 }
 
 
@@ -2313,9 +2334,9 @@ function renderTracker() {
 // season, no league with 10+ games under 45%, the same strength at the other Circa threshold, and enough new games to confirm it within
 // about 6 months (assuming its true edge is 25% smaller than what was observed). 1 of 91 candidates passed; its higher tier is shown too.
 const CIRCA_ROWS = [
-  { label: "Circa money 1.5x or more (any other factors)", control: true, test: (c, d) => c >= 1.5 },
-  { label: "Circa money 1.25x or more AND DraftKings bets-heavy (0.8x or less) on the same team", test: (c, d) => c >= 1.25 && d !== null && d <= 0.8 },
-  { label: "Circa money 1.5x or more AND DraftKings bets-heavy (0.8x or less) on the same team", tier: true, test: (c, d) => c >= 1.5 && d !== null && d <= 0.8 },
+  { label: "Circa money-heavy at 1.5x or more", control: true, test: (c, d) => c >= 1.5 },
+  { label: "Circa money-heavy at 1.25x or more AND DraftKings bets-heavy, on the same team", test: (c, d) => c >= 1.25 && d !== null && d <= 0.8 },
+  { label: "Circa money-heavy at 1.5x or more AND DraftKings bets-heavy, on the same team", tier: true, test: (c, d) => c >= 1.5 && d !== null && d <= 0.8 },
 ];
 const BREAK_EVEN = 0.524;
 function normCdf(z) {  // Abramowitz and Stegun erf approximation
@@ -2332,12 +2353,12 @@ function chanceBeatsBreakEven(fw, fl, w, l) {
 // Watch list (not screened in): single traits from the wins-vs-losses analysis that lean the same way across leagues. Their edge is small
 // (+3 to +6 points), so the screen's weeks-to-confirm test fails them, but they have plenty of games, so forward results build quickly.
 const LEAN_ROWS = [
-  { label: "M8 line movement agrees with the pick", test: g => g.f["model M8 Line Movement"] === "agrees" },
+  { label: "Line moved toward the pick", test: g => g.f["model M8 Line Movement"] === "agrees" },
   { label: "Pick is the underdog", test: g => g.f.side === "underdog" },
-  { label: "DraftKings bets-heavy (0.8x or less) on the picked team", test: g => g.d !== null && g.d <= 0.8 },
-  { label: "Circa money 1.25x or more (alone)", test: g => g.c !== null && g.c >= 1.25 },
-  { label: "M8 line movement agrees AND Circa money 1.25x or more", test: g => g.f["model M8 Line Movement"] === "agrees" && g.c !== null && g.c >= 1.25 },
-  { label: "M8 line movement agrees AND Circa money 1.5x or more", test: g => g.f["model M8 Line Movement"] === "agrees" && g.c !== null && g.c >= 1.5 },
+  { label: "DraftKings bets-heavy on the picked team", test: g => g.d !== null && g.d <= 0.8 },
+  { label: "Circa money-heavy at 1.25x or more", test: g => g.c !== null && g.c >= 1.25 },
+  { label: "Line moved toward the pick AND Circa money-heavy at 1.25x or more", test: g => g.f["model M8 Line Movement"] === "agrees" && g.c !== null && g.c >= 1.25 },
+  { label: "Line moved toward the pick AND Circa money-heavy at 1.5x or more", test: g => g.f["model M8 Line Movement"] === "agrees" && g.c !== null && g.c >= 1.5 },
 ];
 function leansTableHtml() {
   const games = [];
@@ -2354,9 +2375,18 @@ function leansTableHtml() {
       + `<td><b>${trkRec(fwd)}</b></td><td><b>${Math.round(chanceBeatsBreakEven(fw[0], fw[1], fwd[0], fwd[1]) * 100)}%</b></td></tr>`;
   }).join("");
   return `<div class="perf-sub" style="margin-top:16px">Watch list (not screened in)</div>`
-    + `<div class="perf-note">Traits and combinations that lean the same way across leagues. The single traits showed up in the wins-versus-losses analysis (raw p between 0.006 and 0.03) but none survived the correction for testing 48 traits; the Circa rows came from the combination analysis, and the two M8 + Circa rows were uneven between the first and second half of the season. Their edges are small, so confirming one would take months. `
-    + `They have a lot of games, though, so forward results build quickly. Same promotion bar as above.</div>`
-    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>Signal (consensus pick)</th><th>${tip("Found", "Record on games graded before " + TRACK_START + ", counted since each league's stats reset. The line under it is the first half / second half. Inflated by the search.")}</th><th>${tip("Forward", "Live record on games graded since " + TRACK_START + ".")}</th><th>${tip("Chance", "Chance the true win rate beats the 52.4% break-even, starting from a skeptical 50% prior worth 100 games, with the Found record counted at a quarter of its weight and every forward game at full weight.")}</th></tr></thead><tbody>${rows}</tbody></table>`;
+    + `<div class="perf-note"><b>Smaller leans that did not pass the screen</b> but have plenty of games, so live results build quickly. Same promotion bar.</div>`
+    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>Signal (consensus pick)</th><th>${tip("Before " + shortDay(TRACK_START), "Record on games graded before " + TRACK_START + ", counted since each league's stats reset. The small line is first half / second half. Flattered by the search.")}</th><th>${tip("Since " + shortDay(TRACK_START) + " (live)", "Live record on games graded since " + TRACK_START + ".")}</th><th>${tip("Odds it beats break-even", "Chance the true win rate beats the 52.4% break-even, starting from a skeptical 50% prior worth 100 games, with the past record at a quarter of its weight and every live game at full weight.")}</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+function circaHelpHtml() {
+  return `<details class="trk-help"><summary>How to read this</summary><div class="tracker-note">`
+    + `<b>Money-heavy</b> means a team's share of the money divided by its share of the bets at Circa: 1.5x means it has 1.5 times as much of the money as of the bets. <b>Bets-heavy</b> is the opposite (0.8x or less). `
+    + `<b>Before ${shortDay(TRACK_START)}</b> is each signal's record on past games, where it was found, so it is flattered by the search. <b>Since ${shortDay(TRACK_START)} (live)</b> counts only games graded afterwards. `
+    + `<b>Odds it beats break-even</b> starts from a skeptical 50% prior worth 100 games, counts the past record at a quarter of its weight, then adds every live game at full weight. Break-even against the spread is about 52.4%. `
+    + `A signal is only a candidate for the pick score after at least 100 live games with 90% or better odds and a live win rate of 55% or more. Until then it is a lead. `
+    + `<b>The screen:</b> 60+ games, 55%+ win rate, 55%+ in both halves of the season, no league under 45%, the same strength at both Circa thresholds, and enough new games to confirm it within about six months. 1 of 91 candidates passed. `
+    + `<b>Watch list:</b> single traits and combinations that lean the same way across leagues but did not pass. The single traits showed up in the wins-versus-losses analysis (raw p between 0.006 and 0.03) but none survived the correction for testing 48 traits; the two line-movement + Circa rows were uneven between the first and second half of the season. Their edges are small, so confirming one would take months.</div></details>`;
 }
 
 function circaTrackerHtml() {
@@ -2377,19 +2407,17 @@ function circaTrackerHtml() {
     const f = found.filter(g => r.test(g.c, g.d)), fw = rec(f), e = rec(f.filter(g => g.day < mid)), l = rec(f.filter(g => g.day >= mid));
     const fwd = rec(games.filter(g => g.day >= TRACK_START && r.test(g.c, g.d)));
     const chance = chanceBeatsBreakEven(fw[0], fw[1], fwd[0], fwd[1]);
-    return `<tr><td class="trk-combo">${r.label}${r.control ? ' <span class="books-dim">(control, not screened in)</span>' : r.tier ? ' <span class="books-dim">(higher tier of the signal above, a dose-response check)</span>' : ""}</td>`
+    return `<tr><td class="trk-combo">${r.label}${r.control ? ' <span class="books-dim">(comparison, not a signal)</span>' : r.tier ? ' <span class="books-dim">(a stronger version of the signal above)</span>' : ""}</td>`
       + `<td>${trkRec(fw)}<br><span class="books-dim">${e[0]}-${e[1]} / ${l[0]}-${l[1]}</span></td><td><b>${trkRec(fwd)}</b></td>`
       + `<td><b>${Math.round(chance * 100)}%</b></td></tr>`;
   }).join("");
-  return `<div class="perf-note">One signal passed the screen out of 91 candidates, across all four leagues together: Circa money-heavy while DraftKings is bets-heavy on the same team. `
-    + `Circa money 1.5x or more on its own is shown as a control, to see whether the DraftKings condition really adds anything.</div>`
+  return `<div class="perf-note"><b>One signal passed our screen:</b> Circa money-heavy while DraftKings is bets-heavy on the same team. Circa money-heavy on its own is shown only as a comparison.</div>`
     + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>Signal (consensus pick)</th>`
-    + `<th>${tip("Found", "Record on games graded before " + TRACK_START + ", where the signal was found and screened. The line under it is the first half / second half of that period. Inflated by the search.")}</th>`
-    + `<th>${tip("Forward", "Live record on games graded since " + TRACK_START + ". The only record here that the search could not have shaped.")}</th>`
-    + `<th>${tip("Chance", "Chance the true win rate beats the 52.4% break-even. It starts from a skeptical 50% prior worth 100 games, counts the Found record at a quarter of its weight, then adds every forward game at full weight.")}</th></tr></thead><tbody>${rows}</tbody></table>`
-    + `<div class="tracker-note">A signal is only a candidate for the pick score after at least 100 forward games with a 90% or better Chance and a forward win rate of 55% or more. Until then it is a lead. `
-    + `The screen: 60+ games, 55%+ win rate, 55%+ in both halves, no league under 45%, the same strength at both Circa thresholds, and enough new games to confirm it within about 6 months.</div>`
-    + leansTableHtml();
+    + `<th>${tip("Before " + shortDay(TRACK_START), "Record on games graded before " + TRACK_START + ", where the signal was found and screened. The small line is first half / second half of that period. Flattered by the search.")}</th>`
+    + `<th>${tip("Since " + shortDay(TRACK_START) + " (live)", "Live record on games graded since " + TRACK_START + ". The only record the search could not have shaped.")}</th>`
+    + `<th>${tip("Odds it beats break-even", "Chance the true win rate beats the 52.4% break-even. It starts from a skeptical 50% prior worth 100 games, counts the past record at a quarter of its weight, then adds every live game at full weight.")}</th></tr></thead><tbody>${rows}</tbody></table>`
+    + leansTableHtml()
+    + circaHelpHtml();
 }
 
 // ---- Performance: combination explorer. Consensus record for games matching a mix of signals, using the
