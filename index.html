@@ -125,6 +125,13 @@
     .util-tabs { flex: 1 1 100%; }
     .util-btn { flex: 1; justify-content: center; padding: 10px 14px; }
   }
+  /* Phones: wide tables scroll sideways with the first column pinned, and numbers never wrap mid-value. */
+  @media (max-width: 600px) {
+    table.perf { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table.perf td, table.perf th { white-space: nowrap; }
+    table.perf td.trk-combo { white-space: normal; min-width: 210px; }
+    table.perf th:first-child, table.perf td:first-child { position: sticky; left: 0; background: var(--card-bg); z-index: 1; }
+  }
   @media (max-width: 600px) {
     .util-btn { padding: 0 11px; }
     .util-btn .util-label { display: none; }
@@ -311,7 +318,7 @@
   .agree-count { font-size: 0.76rem; color: var(--text-dim); }
   .pick-line { font-weight: 600; color: var(--text-dim); margin-left: 6px; }
   .line-move { color: var(--accent); }
-  .perf-note { color: var(--text-dim); font-size: 0.8rem; margin: 0 0 10px; }
+  .perf-note { color: var(--text-dim); font-size: 0.86rem; line-height: 1.45; margin: 0 0 10px; }
   .perf-sub { font-size: 0.76rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; margin: 18px 0 6px; }
   .perf-form { font-size: 0.88rem; margin-bottom: 4px; }
   .perf-form b { font-weight: 700; }
@@ -418,9 +425,9 @@
   }
   table.perf th:last-child .tip:hover::after, table.perf th:last-child .tip:focus::after { left: auto; right: 0; }
   .net-head h2 { font-size: 1.05rem; margin: 10px 0 2px; letter-spacing: 0.01em; }
-  .net-sub { color: var(--text-dim); font-size: 0.8rem; }
+  .net-sub { color: var(--text-dim); font-size: 0.86rem; line-height: 1.4; }
   .seg-label { align-self: center; padding: 0 8px 0 6px; font-size: 0.76rem; font-weight: 600; color: var(--text-dim); }
-  .tracker-note { margin: 10px 0 0; font-size: 0.78rem; color: var(--text-dim); line-height: 1.45; }
+  .tracker-note { margin: 10px 0 0; font-size: 0.84rem; color: var(--text-dim); line-height: 1.5; }
   table.tracker td.trk-combo { white-space: normal; }
   .seg { display: inline-flex; padding: 3px; gap: 2px; background: var(--neutral-bg); border: 1px solid var(--border); border-radius: 10px; }
   .range-btn {
@@ -526,7 +533,7 @@
   .wilson-metric { margin: 6px 0 0; font-size: 0.8rem; display: flex; gap: 8px; align-items: baseline; }
   .wilson-metric b.ok, .wilson-ok { color: var(--win); }
   .wilson-low { color: var(--text-dim); }
-  .win-combo-more { color: var(--text-dim); margin-top: 3px; font-size: 0.74rem; }
+  .win-combo-more { color: var(--text-dim); margin-top: 3px; font-size: 0.82rem; line-height: 1.4; }
   .refresh-row { display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; margin: 0 0 12px; }
   .refresh-btn { display: flex; align-items: center; gap: 6px; padding: 7px 14px; border: 1px solid var(--border); border-radius: 12px; background: transparent; color: var(--text); font-size: 0.84rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
   .refresh-btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
@@ -1227,7 +1234,7 @@ function renderGame(g, idx, grade = null, scope = "games", winMatches = null, sp
       <div class="game-header" onclick="toggleCard(this)">
         <div class="game-title-row" role="button" tabindex="0" aria-expanded="false">
           <div>
-            <div class="game-title">${sc && sc.score >= STAR_MIN ? `<span class="top-star" title="Top pick: score ${STAR_MIN} or more">${STAR_SVG}</span>` : ""}${g.game || ""}</div>
+            <div class="game-title">${sc && sc.score >= STAR_MIN && scope !== "best" ? `<span class="top-star" title="Top pick: score ${STAR_MIN} or more">${STAR_SVG}</span>` : ""}${g.game || ""}</div>
             <div class="game-meta">${startTimeLabel(g, scope === "upcoming" && upcomingFilters.sort !== "start")}Line: ${g.spread || "N/A"}${scope === "games" ? lineMoveHtml(g) : ""} &middot; Favorite: ${favoriteName(g)}${finalMeta}</div>
           </div>
           <span class="chevron">&#9654;</span>
@@ -2029,7 +2036,7 @@ function allScoreOut(min) {
   const per = SPORTS.map(sp => { const have = scoreGames(sp.key); return { sp, at: scoreRec(have.filter(x => x.score.value >= min)), below: scoreRec(have.filter(x => x.score.value < min)) }; });
   const tot = sumRec(per.map(p => p.at)), totB = sumRec(per.map(p => p.below));
   const rows = per.map(p => `<tr><td>${p.sp.label}</td><td>${p.at.n ? p.at.text : "N/A"}</td><td class="perf-pct">${p.at.n ? p.at.pct : "N/A"}</td><td>${p.below.n ? p.below.text : "N/A"}</td></tr>`).join("")
-    + `<tr><td><b>All sports</b></td><td><b>${tot.n ? tot.w + "-" + tot.l : "N/A"}</b></td><td class="perf-pct"><b>${tot.n ? Math.round(tot.w / tot.n * 100) + "%" : "N/A"}</b></td><td><b>${totB.n ? totB.w + "-" + totB.l : "N/A"}</b></td></tr>`;
+    + `<tr><td><b>All leagues</b></td><td><b>${tot.n ? tot.w + "-" + tot.l : "N/A"}</b></td><td class="perf-pct"><b>${tot.n ? Math.round(tot.w / tot.n * 100) + "%" : "N/A"}</b></td><td><b>${totB.n ? totB.w + "-" + totB.l : "N/A"}</b></td></tr>`;
   return `<div class="score-star-line"><span class="top-star">${STAR_SVG}</span> Score ${min}+: <b>${recTxt(tot)}</b> &middot; Below ${min}: <b>${recTxt(totB)}</b></div>`
     + `<table class="perf" style="margin-top:8px"><tr><th>Sport</th><th>${tip('Score ' + min + '+', TIPS.score)}</th><th>${tip('Win %', TIPS.winpct)}</th><th>${tip('Below ' + min, TIPS.scorebelow)}</th></tr>${rows}</table>`;
 }
@@ -2057,7 +2064,7 @@ function perfCardHtml() {
   return `
     <div class="perf-card">
       <div class="net-head">
-        <div class="seg" role="group" aria-label="Sport">${[{ key: "all", label: "All" }, ...SPORTS].map(sp =>
+        <div class="seg" role="group" aria-label="Sport">${[{ key: "all", label: "All leagues" }, ...SPORTS].map(sp =>
           `<button class="range-btn perf-sport-btn${sp.key === perfSport ? " active" : ""}" data-sport="${sp.key}" onclick="selectPerfSport('${sp.key}')">${sp.label}</button>`).join("")}
         </div>
         <h2>Performance Detail</h2>
@@ -2127,7 +2134,7 @@ function mbOutHtml() {
   const tot = mbSum(per.map(p => p.rec));
   const what = `Circa money at least ${mbMin.toFixed(2)}x bets`;
   const rows = per.map(p => `<tr><td>${p.c.label}</td><td>${mbTxt(p.rec)}</td><td class="perf-pct">${mbPct(p.rec)}</td><td>${p.n}</td></tr>`).join("")
-    + (per.length > 1 ? `<tr><td><b>All</b></td><td><b>${mbTxt(tot)}</b></td><td class="perf-pct"><b>${mbPct(tot)}</b></td><td>${per.reduce((a, p) => a + p.n, 0)}</td></tr>` : "");
+    + (per.length > 1 ? `<tr><td><b>All leagues</b></td><td><b>${mbTxt(tot)}</b></td><td class="perf-pct"><b>${mbPct(tot)}</b></td><td>${per.reduce((a, p) => a + p.n, 0)}</td></tr>` : "");
   const bucketRows = MB_BUCKETS.map(([lo, hi, label]) => {
     const recs = cols.map(c => mbRec(c.key, r => r >= lo && r < hi));
     return `<tr><td>${label}</td>${recs.map(r => `<td>${mbTxt(r)} <span class="books-dim">${mbPct(r)}</span></td>`).join("")}`
@@ -2136,7 +2143,7 @@ function mbOutHtml() {
   return `<div>${what} on the picked team: <b>${mbTxt(tot)}</b>${tot[0] + tot[1] ? ` (${mbPct(tot)})` : ""}</div>`
     + `<table class="perf" style="margin-top:8px"><tr><th>${cols.length > 1 ? "League" : "Scope"}</th><th>Record</th><th>${tip("Win %", TIPS.winpct)}</th><th>${tip("Games with splits", "Graded games that have this book's bets and money percentages from before kickoff. Only these can be placed on the ratio scale.")}</th></tr>${rows}</table>`
     + `<div class="perf-sub" style="margin-top:14px">By ratio range (Circa)</div>`
-    + `<table class="perf" style="margin-top:6px"><tr><th>Money to bets</th>${cols.map(c => `<th>${c.label}</th>`).join("")}${cols.length > 1 ? "<th>All</th>" : ""}</tr>${bucketRows}</table>`;
+    + `<table class="perf" style="margin-top:6px"><tr><th>Money to bets</th>${cols.map(c => `<th>${c.label}</th>`).join("")}${cols.length > 1 ? "<th>All leagues</th>" : ""}</tr>${bucketRows}</table>`;
 }
 
 function mbInnerHtml() {
@@ -2194,7 +2201,7 @@ const TRACK_NOTES = {
   held: "Held up: the combinations found for this league as a group kept winning on games they were not found on. Still a small sample, so Forward is the real test.",
   weak: "Weaker: the combinations found for this league as a group did NOT hold up on the games they were not found on. These are its best leads, not proven.",
 };
-let trackSport = "nfl";
+let trackSport = "circa";  // the All leagues tab (key kept as "circa")
 
 function trackText([k, v]) {
   const m = /^model (M\d+) (.+)$/.exec(k);
@@ -2270,7 +2277,7 @@ function trackerCardHtml() {
   return `
     <div class="perf-card" id="tracker-card">
       <div class="net-head">
-        <div class="seg" role="group" aria-label="League">${[...SPORTS, { key: "circa", label: "All leagues" }].map(sp =>
+        <div class="seg" role="group" aria-label="League">${[{ key: "circa", label: "All leagues" }, ...SPORTS].map(sp =>
           `<button class="range-btn trk-sport-btn${sp.key === trackSport ? " active" : ""}" data-sport="${sp.key}" onclick="selectTrackSport('${sp.key}')">${sp.label}</button>`).join("")}
         </div>
         <h2>Forward Tests</h2>
@@ -3169,8 +3176,8 @@ function winCombosHtml(m) {
   if (!m) return "";
   const part = (label, list, cls) => `<div class="win-combos-label">${label}</div>`
     + (list.length ? winComboRows(list, cls) : `<div class="win-combo-more">None</div>`);
-  const expansion = !m.expand ? "" : `<details class="win-combos"><summary>Combinations this game is in <span class="win-combo-count">${m.wins.length} winning, ${m.losses.length} losing</span></summary>`
-    + part("Top winning", m.wins, "") + part("Top losing", m.losses, "lose") + `</details>`;
+  const expansion = !m.expand ? "" : `<details class="win-combos"><summary title="These patterns were found on past games, so they are leads, not guarantees.">Past patterns this game fits <span class="win-combo-count">${m.wins.length} that won before, ${m.losses.length} that lost before</span></summary>`
+    + part("Strongest winning patterns", m.wins, "") + part("Strongest losing patterns", m.losses, "lose") + `</details>`;
   if (m.hideWilson) return expansion;  // Top picks cards leave the Wilson line off
   return expansion
     + `<div class="wilson-metric" title="Best Wilson lower bound (95%) on the win rate among the winning combinations this game fits. The combinations were found on past games, so it can overstate the edge.">`
@@ -3208,7 +3215,7 @@ function toggleWin(scope) {
 // ---- Performance: net wins (consensus W minus L, against the spread) over time ----
 const NET_RANGES = [{ key: "1w", label: "1W", days: 7 }, { key: "1m", label: "1M", days: 30 },
                     { key: "1y", label: "1Y", days: 365 }, { key: "all", label: "All", days: null }];
-let netRange = "1m";
+let netRange = "all";
 let histGames = {};   // sportKey -> [{ day, conf, result }] graded consensus picks since the reset
 let netData = null;   // { sportKey: { "YYYY-MM-DD": { w, l } } }
 let netFocus = null;  // sport key emphasized from a tile/legend hover
