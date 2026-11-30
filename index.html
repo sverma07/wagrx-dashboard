@@ -2450,8 +2450,8 @@ function loadTop(silent) {
   ]).then(([d]) => [sp, d]))).then(rows => { topRows = rows; topRanks = {}; computeTop(null).items.filter(it => it.score >= STAR_MIN).forEach((it, i) => { topRanks[topKey(it.sp.key, it.g.game)] = i + 1; }); if (currentView === "top") renderTop(); });
 }
 
-// ---- Best bets: today's picks with a pick score of BEST_SCORE+ and a Wilson score of BEST_WILSON+, shown as the same cards as the sport tabs.
-const BEST_SCORE = 55, BEST_WILSON = 52;
+// ---- Best bets: today's picks with a pick score of BEST_SCORE+, shown as the same cards as the sport tabs.
+const BEST_SCORE = 45;  // the star level; Wilson is no longer a selection bar (it only feeds the pick score through its pattern points)
 function selectBest() {
   currentView = "best";
   renderTabs();
@@ -2474,26 +2474,20 @@ function renderBest() {
   const { items, asOf, stale } = computeTop(null);  // today's games only, each from its sport's latest run (locked once started)
   const picks = [];
   for (const it of items) {
-    // The Wilson score is the one printed on the card: the best winning combination the game fits, from today's graded history.
+    if (it.score < BEST_SCORE) continue;
     const m = winMatchesFor(it.sp.key, comboFactsLive(it.g));
-    const wilson = m.wilson === null ? 0 : Math.round(m.wilson * 100);
-    const byScore = it.score >= BEST_SCORE, byWilson = wilson >= BEST_WILSON;
-    if (!byScore && !byWilson) continue;
-    const c = m.wins.find(x => x.score === m.wilson);
-    picks.push({ it, m, wilson, byScore, byWilson, combo: c ? `${comboPhrase(c.sel)} (${c.w}-${c.l}, ${Math.round(c.w / c.n * 100)}%)` : "" });
+    picks.push({ it, m });
   }
   const startMs = x => { const t = Date.parse(x.it.g.start); return isNaN(t) ? Infinity : t; };
   picks.sort((a, b) => startMs(a) - startMs(b) || b.it.score - a.it.score);  // earliest game first
-  const head = `<div class="perf-updated">Today's picks with a pick score of ${BEST_SCORE}+ or a Wilson score of ${BEST_WILSON}%+ (or both), earliest game first (${asOf.join(", ") || "no runs yet"}). `
+  const head = `<div class="perf-updated">Today's picks with a pick score of ${BEST_SCORE}+, earliest game first (${asOf.join(", ") || "no runs yet"}). `
     + `Once a game starts, its card is locked at the last run before kickoff.</div>`;
-  const cards = picks.map(({ it, m, wilson, byScore, byWilson, combo }) => {
+  const cards = picks.map(({ it, m }) => {
     it.g._runAt = it.runAt;
-    const why = [byScore ? `pick score <b>${Math.round(it.score)}</b> (${topTier(it.score)}, ${BEST_SCORE}+ needed)` : "", byWilson ? `Wilson score <b>${wilson}%</b> (${BEST_WILSON}%+ needed)` : ""].filter(Boolean).join(" and ");
-    const other = (byScore ? `Wilson ${wilson}%` : `pick score ${Math.round(it.score)}`) + (byScore && byWilson ? "" : " (below its bar)");
-    return `<div class="best-wrap"><div class="best-why"><span class="best-sport">${it.sp.label}</span>Selected on ${why}${byScore && byWilson ? "" : `. ${other}`}.`
-      + `${byWilson && combo ? ` Best winning combination: ${combo}.` : ""}</div>${renderGame(it.g, 0, null, "best", { ...m, expand: true }, it.sp.key)}</div>`;
+    return `<div class="best-wrap"><div class="best-why"><span class="best-sport">${it.sp.label}</span>Pick score <b>${Math.round(it.score)}</b> (${topTier(it.score)}, ${BEST_SCORE}+ needed).</div>`
+      + `${renderGame(it.g, 0, null, "best", { ...m, expand: true }, it.sp.key)}</div>`;
   }).join("");
-  el.innerHTML = head + `<div id="best-list">` + (cards || `<div class="empty-state">No picks meet either bar yet today.${stale.length ? ` No data yet for ${stale.join(", ")}.` : ""}</div>`) + `</div>`;
+  el.innerHTML = head + `<div id="best-list">` + (cards || `<div class="empty-state">No picks have a pick score of ${BEST_SCORE}+ yet today.${stale.length ? ` No data yet for ${stale.join(", ")}.` : ""}</div>`) + `</div>`;
 }
 
 // Score and reasons for one not-yet-started game, or null when it has no consensus pick to rate.
