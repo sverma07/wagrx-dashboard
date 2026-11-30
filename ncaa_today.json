@@ -30807,6 +30807,1109 @@
           }
         }
       ]
+    },
+    {
+      "time": "2026-11-30T15:45:11-05:00",
+      "games": [
+        {
+          "game": "Connecticut Huskies (H) vs Rider Broncs (A)",
+          "spread": "CONN -45.5",
+          "favorite": "Connecticut Huskies -fav",
+          "confidence": "80%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Connecticut Huskies",
+            "M2: Relevance": "TAKE: Connecticut Huskies",
+            "M3: Efficiency": "TAKE: Rider Broncs",
+            "M4: ATS Trends": "TAKE: Connecticut Huskies",
+            "M5: Rest": "TAKE: Connecticut Huskies",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Connecticut Huskies",
+            "CONSENSUS": "TAKE: Connecticut Huskies",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "N/A"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 67,
+              "away": 28
+            },
+            "M2: Relevance": {
+              "home": 39.7315,
+              "away": 11.3771
+            },
+            "M3: Efficiency": {
+              "margin": 15.1
+            },
+            "M4: ATS Trends": {
+              "home": 8,
+              "away": 2
+            },
+            "M5: Rest": {
+              "home": 5,
+              "away": 2,
+              "home_last3": 0,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -43.5,
+              "current_home": -44.5,
+              "delta": -1.0,
+              "crosses_key": false,
+              "size": 1.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": null
+            }
+          },
+          "team_home": "Connecticut Huskies",
+          "team_away": "Rider Broncs",
+          "start": "2026-11-30T23:30Z",
+          "sharp_books": {},
+          "event_id": "401920687",
+          "espn_home": "UConn Huskies",
+          "espn_away": "Rider Broncs",
+          "score": {
+            "value": 40.85,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 80%"
+              },
+              {
+                "t": "4 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a winning pattern: Line move with consensus (184-143, 56%, Wilson 51%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (130-179, 42%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 0.8,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.034,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Kennesaw State Owls (H) vs Florida A&M Rattlers (A)",
+          "spread": "KENN -26.5",
+          "favorite": "Kennesaw State Owls -fav",
+          "confidence": "75%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Kennesaw State Owls",
+            "M2: Relevance": "TAKE: Kennesaw State Owls",
+            "M3: Efficiency": "TAKE: Florida A&M Rattlers",
+            "M4: ATS Trends": "TAKE: Kennesaw State Owls",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Florida A&M Rattlers",
+            "CONSENSUS": "TAKE: Kennesaw State Owls",
+            "Sharp: Circa": "TAKE: Florida A&M Rattlers",
+            "Sharp: DraftKings": "TAKE: Kennesaw State Owls"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 80,
+              "away": 13
+            },
+            "M2: Relevance": {
+              "home": 45.2544,
+              "away": 5.0649
+            },
+            "M3: Efficiency": {
+              "margin": 10.2
+            },
+            "M4: ATS Trends": {
+              "home": 9,
+              "away": 0
+            },
+            "M5: Rest": {
+              "home": 5,
+              "away": 6,
+              "home_last3": 0,
+              "away_last3": 0
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -24.5,
+              "current_home": -24.5,
+              "delta": 0.0,
+              "crosses_key": false,
+              "size": 2.0,
+              "sources": [
+                "circa"
+              ],
+              "circa": {
+                "first": -26.0,
+                "last": -24.0,
+                "delta": 2.0
+              }
+            }
+          },
+          "team_home": "Kennesaw State Owls",
+          "team_away": "Florida A&M Rattlers",
+          "start": "2026-12-01T00:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 25.0,
+              "home_m": 2.0,
+              "away_b": 75.0,
+              "away_m": 98.0,
+              "line": "-24",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 43.0,
+              "home_m": 91.0,
+              "away_b": 57.0,
+              "away_m": 9.0,
+              "line": "-24.5",
+              "thin": false
+            }
+          },
+          "event_id": "401926789",
+          "espn_home": "Kennesaw State Owls",
+          "espn_away": "Florida A&M Rattlers",
+          "score": {
+            "value": 18.25,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 75%"
+              },
+              {
+                "t": "3 of 4 models back it"
+              },
+              {
+                "t": "The line has moved against it",
+                "warn": true
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (53-81, 40%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 0.8333,
+              "agree": 0.75,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": -1.0,
+              "pattern": 0.0,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Fairleigh Dickinson Knights (H) vs Binghamton Bearcats (A)",
+          "spread": "FDU -3.5",
+          "favorite": "Fairleigh Dickinson Knights -fav",
+          "confidence": "100%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Binghamton Bearcats",
+            "M2: Relevance": "TAKE: Binghamton Bearcats",
+            "M3: Efficiency": "TAKE: Binghamton Bearcats",
+            "M4: ATS Trends": "TAKE: Binghamton Bearcats",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Fairleigh Dickinson Knights",
+            "CONSENSUS": "TAKE: Binghamton Bearcats",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "N/A"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 30,
+              "away": 61
+            },
+            "M2: Relevance": {
+              "home": 17.2258,
+              "away": 31.5776
+            },
+            "M3: Efficiency": {
+              "margin": -3.2
+            },
+            "M4: ATS Trends": {
+              "home": 3,
+              "away": 5
+            },
+            "M5: Rest": {
+              "home": 5,
+              "away": 6,
+              "home_last3": 0,
+              "away_last3": 0
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -1.5,
+              "current_home": -3.5,
+              "delta": -2.0,
+              "crosses_key": false,
+              "size": 2.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": null
+            }
+          },
+          "team_home": "Fairleigh Dickinson Knights",
+          "team_away": "Binghamton Bearcats",
+          "start": "2026-12-01T00:00Z",
+          "sharp_books": {},
+          "event_id": "401911280",
+          "espn_home": "Fairleigh Dickinson Knights",
+          "espn_away": "Binghamton Bearcats",
+          "score": {
+            "value": 27.36,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 100%"
+              },
+              {
+                "t": "4 of 4 models back it"
+              },
+              {
+                "t": "The line has moved against it",
+                "warn": true
+              },
+              {
+                "t": "Fits a winning pattern: Consensus on the underdog (184-146, 56%, Wilson 50%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 100%+ (19-27, 41%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 1.0,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": -1.0,
+              "pattern": 0.0145,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Wichita State Shockers (H) vs Southeast Missouri State Redhawks (A)",
+          "spread": "WICH -19.5",
+          "favorite": "Wichita State Shockers -fav",
+          "confidence": "75%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Wichita State Shockers",
+            "M2: Relevance": "TAKE: Wichita State Shockers",
+            "M3: Efficiency": "TAKE: Southeast Missouri State Redhawks",
+            "M4: ATS Trends": "TAKE: Wichita State Shockers",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Wichita State Shockers",
+            "CONSENSUS": "TAKE: Wichita State Shockers",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "N/A"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 72,
+              "away": 20
+            },
+            "M2: Relevance": {
+              "home": 37.1951,
+              "away": 13.615
+            },
+            "M3: Efficiency": {
+              "margin": 10.5
+            },
+            "M4: ATS Trends": {
+              "home": 7,
+              "away": 1
+            },
+            "M5: Rest": {
+              "home": 3,
+              "away": 2,
+              "home_last3": 1,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -19.5,
+              "current_home": -20.5,
+              "delta": -1.0,
+              "crosses_key": false,
+              "size": 1.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": null
+            }
+          },
+          "team_home": "Wichita State Shockers",
+          "team_away": "Southeast Missouri State Redhawks",
+          "start": "2026-12-01T00:30Z",
+          "sharp_books": {},
+          "event_id": "401919034",
+          "espn_home": "Wichita State Shockers",
+          "espn_away": "Southeast Missouri State Redhawks",
+          "score": {
+            "value": 35.1,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 75%"
+              },
+              {
+                "t": "3 of 4 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a winning pattern: Line move with consensus (184-143, 56%, Wilson 51%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (130-179, 42%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 0.8333,
+              "agree": 0.75,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.034,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Missouri State Bears (H) vs Lindenwood Lions (A)",
+          "spread": "MOST -7.5",
+          "favorite": "Missouri State Bears -fav",
+          "confidence": "60%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Missouri State Bears",
+            "M2: Relevance": "TAKE: Lindenwood Lions",
+            "M3: Efficiency": "TAKE: Lindenwood Lions",
+            "M4: ATS Trends": "TAKE: Missouri State Bears",
+            "M5: Rest": "TAKE: Lindenwood Lions",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Lindenwood Lions",
+            "CONSENSUS": "TAKE: Lindenwood Lions",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "TAKE: Missouri State Bears"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 70,
+              "away": 23
+            },
+            "M2: Relevance": {
+              "home": 24.5994,
+              "away": 26.1753
+            },
+            "M3: Efficiency": {
+              "margin": 3.5
+            },
+            "M4: ATS Trends": {
+              "home": 7,
+              "away": 1
+            },
+            "M5: Rest": {
+              "home": 3,
+              "away": 5,
+              "home_last3": 1,
+              "away_last3": 0
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -9.5,
+              "current_home": -8.5,
+              "delta": 1.0,
+              "crosses_key": false,
+              "size": 1.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": -8.0,
+                "last": -8.0,
+                "delta": 0.0
+              }
+            }
+          },
+          "team_home": "Missouri State Bears",
+          "team_away": "Lindenwood Lions",
+          "start": "2026-12-01T01:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 0.0,
+              "home_m": 0.0,
+              "away_b": 100.0,
+              "away_m": 100.0,
+              "line": "-8",
+              "thin": true
+            },
+            "dk": {
+              "home_b": 89.0,
+              "home_m": 99.0,
+              "away_b": 11.0,
+              "away_m": 1.0,
+              "line": "-8.5",
+              "thin": false
+            }
+          },
+          "event_id": "401928625",
+          "espn_home": "Missouri State Bears",
+          "espn_away": "Lindenwood Lions",
+          "score": {
+            "value": 18.06,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 60%"
+              },
+              {
+                "t": "3 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a winning pattern: Line move with consensus &middot; Consensus on the underdog (72-48, 60%, Wilson 51%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus (372-395, 49%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 0.3333,
+              "agree": 0.6,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.0422,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Murray State Racers (H) vs Washington State Cougars (A)",
+          "spread": "MUR -10.5",
+          "favorite": "Murray State Racers -fav",
+          "confidence": "60%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Murray State Racers",
+            "M2: Relevance": "TAKE: Murray State Racers",
+            "M3: Efficiency": "TAKE: Washington State Cougars",
+            "M4: ATS Trends": "TAKE: Washington State Cougars",
+            "M5: Rest": "TAKE: Murray State Racers",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Murray State Racers",
+            "CONSENSUS": "TAKE: Murray State Racers",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "TAKE: Washington State Cougars"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 69,
+              "away": 23
+            },
+            "M2: Relevance": {
+              "home": 39.681,
+              "away": 12.0241
+            },
+            "M3: Efficiency": {
+              "margin": 4.1
+            },
+            "M4: ATS Trends": {
+              "home": 1,
+              "away": 10
+            },
+            "M5: Rest": {
+              "home": 7,
+              "away": 3,
+              "home_last3": 0,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -9.5,
+              "current_home": -11.5,
+              "delta": -2.0,
+              "crosses_key": false,
+              "size": 2.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": -10.5,
+                "last": -11.0,
+                "delta": -0.5
+              }
+            }
+          },
+          "team_home": "Murray State Racers",
+          "team_away": "Washington State Cougars",
+          "start": "2026-12-01T01:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 0.0,
+              "home_m": 0.0,
+              "away_b": 100.0,
+              "away_m": 100.0,
+              "line": "-11",
+              "thin": true
+            },
+            "dk": {
+              "home_b": 41.0,
+              "home_m": 28.0,
+              "away_b": 59.0,
+              "away_m": 72.0,
+              "line": "-11.5",
+              "thin": false
+            }
+          },
+          "event_id": "401927383",
+          "espn_home": "Murray State Racers",
+          "espn_away": "Washington State Cougars",
+          "score": {
+            "value": 17.85,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 60%"
+              },
+              {
+                "t": "3 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a winning pattern: Line move with consensus (184-143, 56%, Wilson 51%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Consensus on the favorite (224-273, 45%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 0.3333,
+              "agree": 0.6,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.034,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "South Dakota Coyotes (H) vs Montana State Bobcats (A)",
+          "spread": "MTST -4.5",
+          "favorite": "Montana State Bobcats -fav",
+          "confidence": "80%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Montana State Bobcats",
+            "M2: Relevance": "TAKE: South Dakota Coyotes",
+            "M3: Efficiency": "TAKE: Montana State Bobcats",
+            "M4: ATS Trends": "TAKE: Montana State Bobcats",
+            "M5: Rest": "TAKE: Montana State Bobcats",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Montana State Bobcats",
+            "CONSENSUS": "TAKE: Montana State Bobcats",
+            "Sharp: Circa": "TAKE: Montana State Bobcats",
+            "Sharp: DraftKings": "PUSH"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 44,
+              "away": 49
+            },
+            "M2: Relevance": {
+              "home": 32.6842,
+              "away": 18.2567
+            },
+            "M3: Efficiency": {
+              "margin": -6.3
+            },
+            "M4: ATS Trends": {
+              "home": 0,
+              "away": 9
+            },
+            "M5: Rest": {
+              "home": 3,
+              "away": 5,
+              "home_last3": 1,
+              "away_last3": 0
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": 4.5,
+              "current_home": 5.5,
+              "delta": 1.0,
+              "crosses_key": false,
+              "size": 1.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": 5.0,
+                "last": 5.0,
+                "delta": 0.0
+              }
+            }
+          },
+          "team_home": "South Dakota Coyotes",
+          "team_away": "Montana State Bobcats",
+          "start": "2026-12-01T01:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 50.0,
+              "home_m": 45.0,
+              "away_b": 50.0,
+              "away_m": 55.0,
+              "line": "+5",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 30.0,
+              "home_m": 30.0,
+              "away_b": 70.0,
+              "away_m": 70.0,
+              "line": "+5.5",
+              "thin": false
+            }
+          },
+          "event_id": "401925881",
+          "espn_home": "South Dakota Coyotes",
+          "espn_away": "Montana State Bobcats",
+          "score": {
+            "value": 40.85,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 80%"
+              },
+              {
+                "t": "4 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a winning pattern: Line move with consensus (184-143, 56%, Wilson 51%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (130-179, 42%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 0.8,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.034,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Houston Christian Huskies (H) vs Western Illinois Leathernecks (A)",
+          "spread": "HCU -13.5",
+          "favorite": "Houston Christian Huskies -fav",
+          "confidence": "80%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Western Illinois Leathernecks",
+            "M2: Relevance": "TAKE: Western Illinois Leathernecks",
+            "M3: Efficiency": "TAKE: Western Illinois Leathernecks",
+            "M4: ATS Trends": "TAKE: Western Illinois Leathernecks",
+            "M5: Rest": "TAKE: Houston Christian Huskies",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Western Illinois Leathernecks",
+            "CONSENSUS": "TAKE: Western Illinois Leathernecks",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "N/A"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 5,
+              "away": 10
+            },
+            "M2: Relevance": {
+              "home": 0.6579,
+              "away": 4.2232
+            },
+            "M3: Efficiency": {
+              "margin": 6.2
+            },
+            "M4: ATS Trends": {
+              "home": 2,
+              "away": 10
+            },
+            "M5: Rest": {
+              "home": 6,
+              "away": 2,
+              "home_last3": 0,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -14.5,
+              "current_home": -13.5,
+              "delta": 1.0,
+              "crosses_key": false,
+              "size": 1.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": null
+            }
+          },
+          "team_home": "Houston Christian Huskies",
+          "team_away": "Western Illinois Leathernecks",
+          "start": "2026-12-01T01:00Z",
+          "sharp_books": {},
+          "event_id": "401924954",
+          "espn_home": "Houston Christian Huskies",
+          "espn_away": "Western Illinois Leathernecks",
+          "score": {
+            "value": 41.06,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 80%"
+              },
+              {
+                "t": "4 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a winning pattern: Line move with consensus &middot; Consensus on the underdog (72-48, 60%, Wilson 51%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ (222-269, 45%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 0.8,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.0422,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Evansville Purple Aces (H) vs Chicago State Cougars (A)",
+          "spread": "EVAN -8.5",
+          "favorite": "Evansville Purple Aces -fav",
+          "confidence": "80%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Evansville Purple Aces",
+            "M2: Relevance": "TAKE: Evansville Purple Aces",
+            "M3: Efficiency": "TAKE: Chicago State Cougars",
+            "M4: ATS Trends": "TAKE: Evansville Purple Aces",
+            "M5: Rest": "TAKE: Evansville Purple Aces",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "PUSH",
+            "CONSENSUS": "TAKE: Evansville Purple Aces",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "TAKE: Chicago State Cougars"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 67,
+              "away": 24
+            },
+            "M2: Relevance": {
+              "home": 36.0361,
+              "away": 13.5711
+            },
+            "M3: Efficiency": {
+              "margin": 5.0
+            },
+            "M4: ATS Trends": {
+              "home": 9,
+              "away": 0
+            },
+            "M5: Rest": {
+              "home": 6,
+              "away": 2,
+              "home_last3": 0,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -7.5,
+              "current_home": -7.5,
+              "delta": 0.0,
+              "crosses_key": false,
+              "size": 0.5,
+              "sources": [],
+              "circa": {
+                "first": -8.5,
+                "last": -8.0,
+                "delta": 0.5
+              }
+            }
+          },
+          "team_home": "Evansville Purple Aces",
+          "team_away": "Chicago State Cougars",
+          "start": "2026-12-01T01:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 50.0,
+              "home_m": 50.0,
+              "away_b": 50.0,
+              "away_m": 50.0,
+              "line": "-8",
+              "thin": true
+            },
+            "dk": {
+              "home_b": 73.0,
+              "home_m": 23.0,
+              "away_b": 27.0,
+              "away_m": 77.0,
+              "line": "-7.5",
+              "thin": false
+            }
+          },
+          "event_id": "401919737",
+          "espn_home": "Evansville Purple Aces",
+          "espn_away": "Chicago State Cougars",
+          "score": {
+            "value": 32.0,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 80%"
+              },
+              {
+                "t": "4 of 5 models back it"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 80%+ &middot; Consensus on the favorite (14-26, 35%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 0.8,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 0.0,
+              "pattern": 0.0,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        },
+        {
+          "game": "Arizona State Sun Devils (H) vs Montana Grizzlies (A)",
+          "spread": "ASU -23.5",
+          "favorite": "Arizona State Sun Devils -fav",
+          "confidence": "60%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Arizona State Sun Devils",
+            "M2: Relevance": "TAKE: Arizona State Sun Devils",
+            "M3: Efficiency": "TAKE: Montana Grizzlies",
+            "M4: ATS Trends": "TAKE: Montana Grizzlies",
+            "M5: Rest": "TAKE: Montana Grizzlies",
+            "M6: Sharp Money": "N/A",
+            "M8: Line Movement": "TAKE: Montana Grizzlies",
+            "CONSENSUS": "TAKE: Montana Grizzlies",
+            "Sharp: Circa": "N/A",
+            "Sharp: DraftKings": "TAKE: Montana Grizzlies"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 68,
+              "away": 28
+            },
+            "M2: Relevance": {
+              "home": 34.7128,
+              "away": 17.046
+            },
+            "M3: Efficiency": {
+              "margin": 5.5
+            },
+            "M4: ATS Trends": {
+              "home": 2,
+              "away": 9
+            },
+            "M5: Rest": {
+              "home": 4,
+              "away": 7,
+              "home_last3": 0,
+              "away_last3": 0
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M8: Line Movement": {
+              "open_home": -23.5,
+              "current_home": -22.5,
+              "delta": 1.0,
+              "crosses_key": false,
+              "size": 1.5,
+              "sources": [
+                "circa",
+                "dk"
+              ],
+              "circa": {
+                "first": -23.5,
+                "last": -22.0,
+                "delta": 1.5
+              }
+            }
+          },
+          "team_home": "Arizona State Sun Devils",
+          "team_away": "Montana Grizzlies",
+          "start": "2026-12-01T02:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 50.0,
+              "home_m": 100.0,
+              "away_b": 50.0,
+              "away_m": 0.0,
+              "line": "-22",
+              "thin": true
+            },
+            "dk": {
+              "home_b": 15.0,
+              "home_m": 0.0,
+              "away_b": 85.0,
+              "away_m": 100.0,
+              "line": "-22.5",
+              "thin": false
+            }
+          },
+          "event_id": "401921735",
+          "espn_home": "Arizona State Sun Devils",
+          "espn_away": "Montana Grizzlies",
+          "score": {
+            "value": 18.06,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 60%"
+              },
+              {
+                "t": "3 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a winning pattern: Line move with consensus &middot; Consensus on the underdog (72-48, 60%, Wilson 51%)"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus (372-395, 49%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 0.3333,
+              "agree": 0.6,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.0422,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        }
+      ]
     }
   ]
 }
