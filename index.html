@@ -2261,7 +2261,7 @@ function selectTrackSport(key) {
 // The subtitle follows the selected tab: league tabs are per league, the Circa tab pools all four leagues.
 function trackSubText(key) {
   const since = `tracked only on games graded from ${fmtDate(TRACK_START)} on.`;
-  if (key === "circa") return `Circa money-heavy signals, all four leagues together, ${since}`;
+  if (key === "circa") return `Signals across all four leagues together, ${since}`;
   const sport = SPORTS.find(s => s.key === key);
   return `The best leading combinations for ${sport ? sport.label : "this league"}, ${since}`;
 }
@@ -2270,7 +2270,7 @@ function trackerCardHtml() {
   return `
     <div class="perf-card" id="tracker-card">
       <div class="net-head">
-        <div class="seg" role="group" aria-label="League">${[...SPORTS, { key: "circa", label: "Circa" }].map(sp =>
+        <div class="seg" role="group" aria-label="League">${[...SPORTS, { key: "circa", label: "All leagues" }].map(sp =>
           `<button class="range-btn trk-sport-btn${sp.key === trackSport ? " active" : ""}" data-sport="${sp.key}" onclick="selectTrackSport('${sp.key}')">${sp.label}</button>`).join("")}
         </div>
         <h2>Forward Tests</h2>
@@ -2302,7 +2302,7 @@ function renderTracker() {
 
 
 // ---- Forward Tests, Circa tab: the one signal family that passed the screen (see CIRCA_SCREEN_NOTE), tracked across all four leagues.
-// A candidate was screened in only if, over the games through TRACK_START: n >= 60, win rate >= 58%, at least 55% in both halves of the
+// A candidate was screened in only if, over the games through TRACK_START: n >= 60, win rate >= 55%, at least 55% in both halves of the
 // season, no league with 10+ games under 45%, the same strength at the other Circa threshold, and enough new games to confirm it within
 // about 6 months (assuming its true edge is 25% smaller than what was observed). 1 of 91 candidates passed; its higher tier is shown too.
 const CIRCA_ROWS = [
@@ -2322,6 +2322,33 @@ function chanceBeatsBreakEven(fw, fl, w, l) {
   const mean = a / n, sd = Math.sqrt(a * b / (n * n * (n + 1)));
   return 1 - normCdf((BREAK_EVEN - mean) / sd);
 }
+// Watch list (not screened in): single traits from the wins-vs-losses analysis that lean the same way across leagues. Their edge is small
+// (+3 to +6 points), so the screen's weeks-to-confirm test fails them, but they have plenty of games, so forward results build quickly.
+const LEAN_ROWS = [
+  { label: "M8 line movement agrees with the pick", test: g => g.f["model M8 Line Movement"] === "agrees" },
+  { label: "Pick is the underdog", test: g => g.f.side === "underdog" },
+  { label: "DraftKings bets-heavy (0.8x or less) on the picked team", test: g => g.d !== null && g.d <= 0.8 },
+];
+function leansTableHtml() {
+  const games = [];
+  for (const sp of SPORTS) for (const x of histGames[sp.key] || []) {
+    if (!x._tf) x._tf = trackFacts(x) || {};
+    games.push({ day: x.day, win: x.result === "WIN", f: x._tf, d: moneyRatio(sp.key, x, "dk") });
+  }
+  const found = games.filter(g => g.day < TRACK_START), days = found.map(g => g.day).sort(), mid = days[Math.floor(days.length / 2)];
+  const rec = list => { const w = list.filter(g => g.win).length; return [w, list.length - w]; };
+  const rows = LEAN_ROWS.map(r => {
+    const f = found.filter(r.test), fw = rec(f), e = rec(f.filter(g => g.day < mid)), l = rec(f.filter(g => g.day >= mid));
+    const fwd = rec(games.filter(g => g.day >= TRACK_START && r.test(g)));
+    return `<tr><td class="trk-combo">${r.label}</td><td>${trkRec(fw)}<br><span class="books-dim">${e[0]}-${e[1]} / ${l[0]}-${l[1]}</span></td>`
+      + `<td><b>${trkRec(fwd)}</b></td><td><b>${Math.round(chanceBeatsBreakEven(fw[0], fw[1], fwd[0], fwd[1]) * 100)}%</b></td></tr>`;
+  }).join("");
+  return `<div class="perf-sub" style="margin-top:16px">Watch list (not screened in)</div>`
+    + `<div class="perf-note">Single traits that lean the same way across leagues. Each showed up in the wins-versus-losses analysis (raw p between 0.006 and 0.03) but none survived the correction for testing 48 traits, and their edge is small, so confirming one would take months. `
+    + `They have a lot of games, though, so forward results build quickly. Same promotion bar as above.</div>`
+    + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>Trait (consensus pick)</th><th>Found</th><th>Forward</th><th>Chance</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
 function circaTrackerHtml() {
   if (!SPORTS.every(s => histGames[s.key])) return '<div class="empty-state">Loading&hellip;</div>';
   if (!splitsHist) {
@@ -2351,7 +2378,8 @@ function circaTrackerHtml() {
     + `<th>${tip("Forward", "Live record on games graded since " + TRACK_START + ". The only record here that the search could not have shaped.")}</th>`
     + `<th>${tip("Chance", "Chance the true win rate beats the 52.4% break-even. It starts from a skeptical 50% prior worth 100 games, counts the Found record at a quarter of its weight, then adds every forward game at full weight.")}</th></tr></thead><tbody>${rows}</tbody></table>`
     + `<div class="tracker-note">A signal is only a candidate for the pick score after at least 100 forward games with a 90% or better Chance and a forward win rate of 56% or more. Until then it is a lead. `
-    + `The screen: 60+ games, 58%+ win rate, 55%+ in both halves, no league under 45%, the same strength at both Circa thresholds, and enough new games to confirm it within about 6 months.</div>`;
+    + `The screen: 60+ games, 55%+ win rate, 55%+ in both halves, no league under 45%, the same strength at both Circa thresholds, and enough new games to confirm it within about 6 months.</div>`
+    + leansTableHtml();
 }
 
 // ---- Performance: combination explorer. Consensus record for games matching a mix of signals, using the
