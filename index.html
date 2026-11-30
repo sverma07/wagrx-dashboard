@@ -2186,7 +2186,9 @@ const TRACKER = {
     { c: [["Sharp: Circa", "against"], ["model M1 Normal Score", "agrees"], ["side", "underdog"]], found: [22, 6], test: [9, 9] },
     { c: [["model M8 Line Movement", "agrees"], ["models agreeing", "split/minority"]], found: [36, 15], test: [14, 5] },
     { c: [["Sharp: DraftKings", "against"], ["model M8 Line Movement", "agrees"], ["side", "underdog"]], found: [25, 9], test: [10, 8] },
-    { c: [["Sharp: Circa", "against"], ["models agreeing", "all"]], found: [21, 7], test: [9, 8] } ] },
+    { c: [["Sharp: Circa", "against"], ["models agreeing", "all"]], found: [21, 7], test: [9, 8] },
+    { c: [["venue", "away"], ["models agreeing", "split/minority"]], all: [60, 29], note: "shuffle test p_adj 0.01, no held-out check" },
+    { c: [["Sharp: DraftKings", "against"], ["side", "underdog"]], all: [87, 49], note: "shuffle test p_adj 0.03, no held-out check" } ] },
 };
 const TRACK_NOTES = {
   held: "Held up: the combinations found for this league as a group kept winning on games they were not found on. Still a small sample, so Forward is the real test.",
@@ -2287,7 +2289,8 @@ function renderTracker() {
   if (!histGames[trackSport]) { body.innerHTML = '<div class="empty-state">Loading&hellip;</div>'; return; }
   const rows = t.rows.map(r => {
     const fw = trackForward(trackSport, r.c);
-    return `<tr><td class="trk-combo">${r.c.map(trackText).join("<br>+ ")}</td><td>${trkRec(r.found)}</td><td>${trkRec(r.test)}</td><td><b>${trkRec(fw)}</b></td></tr>`;
+    const found = r.all ? `${trkRec(r.all)}<br><span class="books-dim">all games</span>` : trkRec(r.found), held = r.all ? "none" : trkRec(r.test);
+    return `<tr><td class="trk-combo">${r.c.map(trackText).join("<br>+ ")}${r.note ? ` <span class="books-dim">(${r.note})</span>` : ""}</td><td>${found}</td><td>${held}</td><td><b>${trkRec(fw)}</b></td></tr>`;
   }).join("");
   body.innerHTML = `<div class="perf-note">${t.held ? TRACK_NOTES.held : TRACK_NOTES.weak}</div>`
     + `<table class="perf tracker" style="margin-top:8px"><thead><tr><th>${sport.label} combination (consensus pick)</th>`
