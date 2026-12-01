@@ -1,7 +1,134 @@
 {
   "sport": "NFL",
-  "updated": "2026-11-30T06:15:02-05:00",
+  "updated": "2026-12-01T06:15:02-05:00",
   "days": {
+    "2026-11-30": [
+      {
+        "game": "Tampa Bay Buccaneers (H) vs Carolina Panthers (A)",
+        "team_home": "Tampa Bay Buccaneers",
+        "team_away": "Carolina Panthers",
+        "line": "TB -3.5",
+        "favorite": "Tampa Bay Buccaneers -fav",
+        "final": "Tampa Bay Buccaneers 20, Carolina Panthers 38",
+        "cover": "Carolina Panthers",
+        "status": null,
+        "confidence": "84%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-11-30T20:00:09-05:00",
+        "score": {
+          "value": 32.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 84%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 60%+ (4-12, 25%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-23T06:17:12-0500",
+            "n": 12,
+            "sp": -3.0,
+            "best_h": -2.5,
+            "best_a": 3,
+            "tot": 43.5,
+            "pin_sp": -2.5,
+            "pin_h": -124,
+            "pin_a": 110,
+            "pin_tot": 43.5,
+            "pin_ml": [
+              -158,
+              139
+            ]
+          },
+          "close": {
+            "t": "2026-11-30T20:00:10-0500",
+            "n": 13,
+            "sp": -3.5,
+            "best_h": -3.5,
+            "best_a": 3.5,
+            "tot": 43.5,
+            "pin_sp": -3.5,
+            "pin_h": -102,
+            "pin_a": -108,
+            "pin_tot": 43.5,
+            "pin_ml": [
+              -187,
+              167
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Tampa Bay Buccaneers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Tampa Bay Buccaneers",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Carolina Panthers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Tampa Bay Buccaneers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: QB Injury Edge": {
+            "pick": "Tampa Bay Buccaneers",
+            "result": "LOSS"
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Tampa Bay Buccaneers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Carolina Panthers",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Tampa Bay Buccaneers",
+            "result": "LOSS"
+          }
+        }
+      }
+    ],
     "2026-11-29": [
       {
         "game": "Cincinnati Bengals (H) vs New Orleans Saints (A)",
