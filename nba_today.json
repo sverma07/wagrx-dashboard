@@ -51709,6 +51709,1189 @@
           }
         }
       ]
+    },
+    {
+      "time": "2026-11-30T20:00:12-05:00",
+      "games": [
+        {
+          "game": "Charlotte Hornets (H) vs Washington Wizards (A)",
+          "spread": "CHA -3.5",
+          "favorite": "Charlotte Hornets -fav",
+          "confidence": "100%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Washington Wizards",
+            "M2: Relevance": "TAKE: Washington Wizards",
+            "M3: Efficiency": "TAKE: Washington Wizards",
+            "M4: ATS Trends": "TAKE: Washington Wizards",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "PUSH",
+            "M8: Line Movement": "TAKE: Charlotte Hornets",
+            "CONSENSUS": "TAKE: Washington Wizards",
+            "Sharp: Circa": "TAKE: Charlotte Hornets",
+            "Sharp: DraftKings": "TAKE: Washington Wizards"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 44,
+              "away": 64
+            },
+            "M2: Relevance": {
+              "home": 53.3579,
+              "away": 86.1485
+            },
+            "M3: Efficiency": {
+              "margin": -1.6
+            },
+            "M4: ATS Trends": {
+              "home": 2,
+              "away": 12
+            },
+            "M5: Rest": {
+              "home": 2,
+              "away": 2,
+              "home_last3": 1,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [],
+              "away_out": [],
+              "home_repl": [],
+              "away_repl": [],
+              "home_impact": 0.0,
+              "away_impact": 0.0,
+              "home_other": [
+                {
+                  "name": "Dennis Schroder",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Kon Knueppel",
+                  "status": "Out",
+                  "kind": "long"
+                }
+              ],
+              "away_other": [
+                {
+                  "name": "Jamir Watkins",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Justin Champagnie",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Tristan Vukcevic",
+                  "status": "Out",
+                  "kind": "long"
+                }
+              ]
+            },
+            "M8: Line Movement": {
+              "open_home": -2.5,
+              "current_home": -3.5,
+              "delta": -1.0,
+              "crosses_key": false,
+              "size": 1.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": -3.0,
+                "last": -3.5,
+                "delta": -0.5
+              }
+            }
+          },
+          "team_home": "Charlotte Hornets",
+          "team_away": "Washington Wizards",
+          "start": "2026-12-01T00:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 67.0,
+              "home_m": 100.0,
+              "away_b": 33.0,
+              "away_m": 0.0,
+              "line": "-3.5",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 34.0,
+              "home_m": 31.0,
+              "away_b": 66.0,
+              "away_m": 69.0,
+              "line": "-3.5",
+              "thin": false
+            }
+          },
+          "event_id": "401910061",
+          "espn_home": "Charlotte Hornets",
+          "espn_away": "Washington Wizards",
+          "score": {
+            "value": 37.97,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 100%"
+              },
+              {
+                "t": "4 of 4 models back it"
+              },
+              {
+                "t": "The line has moved against it",
+                "warn": true
+              },
+              {
+                "t": "Fits a winning pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 100%+ &middot; Consensus on the underdog (6-0, 100%, Wilson 61%)"
+              },
+              {
+                "t": "Fits a losing pattern: Confidence 80%+ &middot; Consensus on the underdog (30-31, 49%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 1.0,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": -1.0,
+              "pattern": 0.4386,
+              "loss": 1.0
+            },
+            "wv": 0
+          },
+          "locked_run": "2026-11-30T18:45:08-05:00"
+        },
+        {
+          "game": "Detroit Pistons (H) vs Denver Nuggets (A)",
+          "spread": "DET -1.5",
+          "favorite": "Detroit Pistons -fav",
+          "confidence": "100%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Detroit Pistons",
+            "M2: Relevance": "TAKE: Detroit Pistons",
+            "M3: Efficiency": "TAKE: Detroit Pistons",
+            "M4: ATS Trends": "TAKE: Detroit Pistons",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "TAKE: Detroit Pistons",
+            "M8: Line Movement": "TAKE: Detroit Pistons",
+            "CONSENSUS": "TAKE: Detroit Pistons",
+            "Sharp: Circa": "TAKE: Denver Nuggets",
+            "Sharp: DraftKings": "TAKE: Detroit Pistons"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 57,
+              "away": 50
+            },
+            "M2: Relevance": {
+              "home": 76.9948,
+              "away": 61.2809
+            },
+            "M3: Efficiency": {
+              "margin": 2.5
+            },
+            "M4: ATS Trends": {
+              "home": 11,
+              "away": 2
+            },
+            "M5: Rest": {
+              "home": 1,
+              "away": 1,
+              "home_last3": 2,
+              "away_last3": 2
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [
+                {
+                  "name": "Cade Cunningham",
+                  "status": "Out",
+                  "min": 33.0
+                },
+                {
+                  "name": "Kevin Huerter",
+                  "status": "Day to day",
+                  "min": 28.2
+                }
+              ],
+              "away_out": [
+                {
+                  "name": "Jamal Murray",
+                  "status": "Out",
+                  "min": 37.5
+                },
+                {
+                  "name": "Christian Braun",
+                  "status": "Out",
+                  "min": 32.5
+                },
+                {
+                  "name": "Aaron Gordon",
+                  "status": "Out",
+                  "min": 29.0
+                }
+              ],
+              "home_repl": [
+                "John Collins",
+                "Javonte Green"
+              ],
+              "away_repl": [
+                "Julian Strawther",
+                "Marvin Bagley III",
+                "Ryan Nembhard"
+              ],
+              "home_impact": 4.4,
+              "away_impact": 9.9,
+              "home_other": [
+                {
+                  "name": "Duncan Robinson",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Ebuka Okorie",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Jalen Duren",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Taurean Prince",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Paul Reed",
+                  "status": "Day to day",
+                  "kind": "bench"
+                }
+              ],
+              "away_other": [
+                {
+                  "name": "DeMar DeRozan",
+                  "status": "Out",
+                  "kind": "bench"
+                },
+                {
+                  "name": "Spencer Jones",
+                  "status": "Out",
+                  "kind": "bench"
+                }
+              ]
+            },
+            "M8: Line Movement": {
+              "open_home": -1.5,
+              "current_home": -4.5,
+              "delta": -3.0,
+              "crosses_key": false,
+              "size": 3.0,
+              "sources": [
+                "circa",
+                "dk"
+              ],
+              "circa": {
+                "first": -1.5,
+                "last": -4.0,
+                "delta": -2.5
+              }
+            }
+          },
+          "team_home": "Detroit Pistons",
+          "team_away": "Denver Nuggets",
+          "start": "2026-12-01T00:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 50.0,
+              "home_m": 48.0,
+              "away_b": 50.0,
+              "away_m": 52.0,
+              "line": "-4",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 35.0,
+              "home_m": 39.0,
+              "away_b": 65.0,
+              "away_m": 61.0,
+              "line": "-4.5",
+              "thin": false
+            }
+          },
+          "event_id": "401910062",
+          "espn_home": "Detroit Pistons",
+          "espn_away": "Denver Nuggets",
+          "score": {
+            "value": 43.0,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 100%"
+              },
+              {
+                "t": "5 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a losing pattern: No sharp consensus &middot; Line move with consensus &middot; Confidence 100%+ &middot; Consensus on the favorite (2-3, 40%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 1.0,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.0,
+              "loss": 1.0
+            },
+            "wv": 0
+          },
+          "locked_run": "2026-11-30T18:45:08-05:00"
+        },
+        {
+          "game": "Brooklyn Nets (H) vs Oklahoma City Thunder (A)",
+          "spread": "OKC -8.5",
+          "favorite": "Oklahoma City Thunder -fav",
+          "confidence": "75%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Oklahoma City Thunder",
+            "M2: Relevance": "TAKE: Brooklyn Nets",
+            "M3: Efficiency": "TAKE: Brooklyn Nets",
+            "M4: ATS Trends": "TAKE: Brooklyn Nets",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "PUSH",
+            "M8: Line Movement": "TAKE: Oklahoma City Thunder",
+            "CONSENSUS": "TAKE: Brooklyn Nets",
+            "Sharp: Circa": "TAKE: Oklahoma City Thunder",
+            "Sharp: DraftKings": "TAKE: Oklahoma City Thunder"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 48,
+              "away": 58
+            },
+            "M2: Relevance": {
+              "home": 83.0251,
+              "away": 55.999
+            },
+            "M3: Efficiency": {
+              "margin": -5.1
+            },
+            "M4: ATS Trends": {
+              "home": 9,
+              "away": 4
+            },
+            "M5: Rest": {
+              "home": 2,
+              "away": 2,
+              "home_last3": 2,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [],
+              "away_out": [],
+              "home_repl": [],
+              "away_repl": [],
+              "home_impact": 0.0,
+              "away_impact": 0.0,
+              "home_other": [
+                {
+                  "name": "Nolan Traore",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Moritz Wagner",
+                  "status": "Out",
+                  "kind": "bench"
+                }
+              ],
+              "away_other": [
+                {
+                  "name": "Aday Mara",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Cason Wallace",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Chet Holmgren",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Jalen Williams",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Jaylin Williams",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Nikola Topic",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Thomas Sorber",
+                  "status": "Out",
+                  "kind": "long"
+                }
+              ]
+            },
+            "M8: Line Movement": {
+              "open_home": 7.5,
+              "current_home": 9.5,
+              "delta": 2.0,
+              "crosses_key": false,
+              "size": 2.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": 8.5,
+                "last": 9.0,
+                "delta": 0.5
+              }
+            }
+          },
+          "team_home": "Brooklyn Nets",
+          "team_away": "Oklahoma City Thunder",
+          "start": "2026-12-01T00:30Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 60.0,
+              "home_m": 1.0,
+              "away_b": 40.0,
+              "away_m": 99.0,
+              "line": "+9",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 42.0,
+              "home_m": 13.0,
+              "away_b": 58.0,
+              "away_m": 87.0,
+              "line": "+9.5",
+              "thin": false
+            }
+          },
+          "event_id": "401910063",
+          "espn_home": "Brooklyn Nets",
+          "espn_away": "Oklahoma City Thunder",
+          "score": {
+            "value": 3.25,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 75%"
+              },
+              {
+                "t": "3 of 4 models back it"
+              },
+              {
+                "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+                "warn": true
+              },
+              {
+                "t": "The line has moved against it",
+                "warn": true
+              },
+              {
+                "t": "Fits a losing pattern: Sharps against consensus &middot; Line move against consensus &middot; Consensus on the underdog (4-6, 40%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 0.8333,
+              "agree": 0.75,
+              "sharp": -1.0,
+              "tier": 0.0,
+              "line": -1.0,
+              "pattern": 0.0,
+              "loss": 1.0
+            },
+            "wv": 0
+          },
+          "locked_run": "2026-11-30T19:15:09-05:00"
+        },
+        {
+          "game": "Houston Rockets (H) vs Los Angeles Lakers (A)",
+          "spread": "HOU -6.5",
+          "favorite": "Houston Rockets -fav",
+          "confidence": "60%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Houston Rockets",
+            "M2: Relevance": "TAKE: Los Angeles Lakers",
+            "M3: Efficiency": "TAKE: Los Angeles Lakers",
+            "M4: ATS Trends": "TAKE: Los Angeles Lakers",
+            "M5: Rest": "TAKE: Houston Rockets",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "PUSH",
+            "M8: Line Movement": "TAKE: Los Angeles Lakers",
+            "CONSENSUS": "TAKE: Los Angeles Lakers",
+            "Sharp: Circa": "TAKE: Los Angeles Lakers",
+            "Sharp: DraftKings": "TAKE: Houston Rockets"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 54,
+              "away": 48
+            },
+            "M2: Relevance": {
+              "home": 62.8222,
+              "away": 69.9308
+            },
+            "M3: Efficiency": {
+              "margin": 1.7
+            },
+            "M4: ATS Trends": {
+              "home": 4,
+              "away": 7
+            },
+            "M5: Rest": {
+              "home": 2,
+              "away": 1,
+              "home_last3": 1,
+              "away_last3": 2
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [],
+              "away_out": [],
+              "home_repl": [],
+              "away_repl": [],
+              "home_impact": 0.0,
+              "away_impact": 0.0,
+              "home_other": [
+                {
+                  "name": "Isaiah Crawford",
+                  "status": "Out",
+                  "kind": "bench"
+                }
+              ],
+              "away_other": []
+            },
+            "M8: Line Movement": {
+              "open_home": -7.5,
+              "current_home": -5.5,
+              "delta": 2.0,
+              "crosses_key": false,
+              "size": 2.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": -6.5,
+                "last": -6.0,
+                "delta": 0.5
+              }
+            }
+          },
+          "team_home": "Houston Rockets",
+          "team_away": "Los Angeles Lakers",
+          "start": "2026-12-01T00:30Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 50.0,
+              "home_m": 40.0,
+              "away_b": 50.0,
+              "away_m": 60.0,
+              "line": "-6",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 41.0,
+              "home_m": 62.0,
+              "away_b": 59.0,
+              "away_m": 38.0,
+              "line": "-5.5",
+              "thin": false
+            }
+          },
+          "event_id": "401910064",
+          "espn_home": "Houston Rockets",
+          "espn_away": "Los Angeles Lakers",
+          "score": {
+            "value": 27.0,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 60%"
+              },
+              {
+                "t": "3 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              }
+            ],
+            "x": {
+              "conf": 0.3333,
+              "agree": 0.6,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.0,
+              "loss": 0.0
+            },
+            "wv": 0
+          },
+          "locked_run": "2026-11-30T19:15:09-05:00"
+        },
+        {
+          "game": "Dallas Mavericks (H) vs Boston Celtics (A)",
+          "spread": "BOS -3.5",
+          "favorite": "Boston Celtics -fav",
+          "confidence": "100%",
+          "picks": {
+            "M1: Normal Score": "PUSH",
+            "M2: Relevance": "TAKE: Dallas Mavericks",
+            "M3: Efficiency": "TAKE: Dallas Mavericks",
+            "M4: ATS Trends": "TAKE: Dallas Mavericks",
+            "M5: Rest": "TAKE: Dallas Mavericks",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "TAKE: Dallas Mavericks",
+            "M8: Line Movement": "TAKE: Dallas Mavericks",
+            "CONSENSUS": "TAKE: Dallas Mavericks",
+            "Sharp: Circa": "TAKE: Dallas Mavericks",
+            "Sharp: DraftKings": "TAKE: Dallas Mavericks"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 53,
+              "away": 53
+            },
+            "M2: Relevance": {
+              "home": 76.6082,
+              "away": 59.9248
+            },
+            "M3: Efficiency": {
+              "margin": -3.1
+            },
+            "M4: ATS Trends": {
+              "home": 11,
+              "away": 3
+            },
+            "M5: Rest": {
+              "home": 3,
+              "away": 1,
+              "home_last3": 1,
+              "away_last3": 2
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [],
+              "away_out": [
+                {
+                  "name": "Paul George",
+                  "status": "Out",
+                  "min": 29.3
+                }
+              ],
+              "home_repl": [],
+              "away_repl": [
+                "Sam Hauser"
+              ],
+              "home_impact": 0.0,
+              "away_impact": 2.9,
+              "home_other": [
+                {
+                  "name": "Dereck Lively II",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Sergio de Larrea",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Tarik Biberovic",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Tobi Lawal",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Caleb Martin",
+                  "status": "Out",
+                  "kind": "bench"
+                }
+              ],
+              "away_other": []
+            },
+            "M8: Line Movement": {
+              "open_home": 4.5,
+              "current_home": 2.5,
+              "delta": -2.0,
+              "crosses_key": false,
+              "size": 2.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": 3.0,
+                "last": 2.5,
+                "delta": -0.5
+              }
+            }
+          },
+          "team_home": "Dallas Mavericks",
+          "team_away": "Boston Celtics",
+          "start": "2026-12-01T01:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 71.0,
+              "home_m": 78.0,
+              "away_b": 29.0,
+              "away_m": 22.0,
+              "line": "+2.5",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 31.0,
+              "home_m": 39.0,
+              "away_b": 69.0,
+              "away_m": 61.0,
+              "line": "+2.5",
+              "thin": false
+            }
+          },
+          "event_id": "401910065",
+          "espn_home": "Dallas Mavericks",
+          "espn_away": "Boston Celtics",
+          "score": {
+            "value": 58.0,
+            "tier": "Strong",
+            "star": true,
+            "why": [
+              {
+                "t": "Consensus confidence 100%"
+              },
+              {
+                "t": "5 of 5 models back it"
+              },
+              {
+                "t": "Sharp sources side with it (lean money gap, 7 pts)"
+              },
+              {
+                "t": "The line has moved toward it"
+              },
+              {
+                "t": "Fits a losing pattern: Sharps with consensus &middot; Confidence 75%+ &middot; Consensus on the underdog (3-7, 30%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 1.0,
+              "sharp": 1.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.0,
+              "loss": 1.0
+            },
+            "wv": 0
+          },
+          "locked_run": "2026-11-30T19:45:10-05:00"
+        },
+        {
+          "game": "Milwaukee Bucks (H) vs San Antonio Spurs (A)",
+          "spread": "SA -13.5",
+          "favorite": "San Antonio Spurs -fav",
+          "confidence": "60%",
+          "picks": {
+            "M1: Normal Score": "TAKE: San Antonio Spurs",
+            "M2: Relevance": "TAKE: San Antonio Spurs",
+            "M3: Efficiency": "TAKE: Milwaukee Bucks",
+            "M4: ATS Trends": "TAKE: Milwaukee Bucks",
+            "M5: Rest": "TAKE: Milwaukee Bucks",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "PUSH",
+            "M8: Line Movement": "TAKE: Milwaukee Bucks",
+            "CONSENSUS": "TAKE: Milwaukee Bucks",
+            "Sharp: Circa": "TAKE: San Antonio Spurs",
+            "Sharp: DraftKings": "TAKE: Milwaukee Bucks"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 23,
+              "away": 84
+            },
+            "M2: Relevance": {
+              "home": 33.351,
+              "away": 104.6994
+            },
+            "M3: Efficiency": {
+              "margin": -10.7
+            },
+            "M4: ATS Trends": {
+              "home": 9,
+              "away": 4
+            },
+            "M5: Rest": {
+              "home": 2,
+              "away": 1,
+              "home_last3": 2,
+              "away_last3": 2
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [
+                {
+                  "name": "Jaime Jaquez Jr.",
+                  "status": "Out",
+                  "min": 31.7
+                }
+              ],
+              "away_out": [
+                {
+                  "name": "Victor Wembanyama",
+                  "status": "Out",
+                  "min": 33.7
+                }
+              ],
+              "home_repl": [
+                "Ryan Rollins"
+              ],
+              "away_repl": [
+                "Keldon Johnson"
+              ],
+              "home_impact": 3.2,
+              "away_impact": 3.4,
+              "home_other": [
+                {
+                  "name": "Kasparas Jakucionis",
+                  "status": "Out",
+                  "kind": "bench"
+                },
+                {
+                  "name": "Myles Turner",
+                  "status": "Out",
+                  "kind": "bench"
+                }
+              ],
+              "away_other": [
+                {
+                  "name": "Jayden Quaintance",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Tobias Harris",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Dylan Harper",
+                  "status": "Out",
+                  "kind": "bench"
+                }
+              ]
+            },
+            "M8: Line Movement": {
+              "open_home": 14.5,
+              "current_home": 8.5,
+              "delta": -6.0,
+              "crosses_key": false,
+              "size": 6.0,
+              "sources": [
+                "circa",
+                "dk"
+              ],
+              "circa": {
+                "first": 13.5,
+                "last": 8.0,
+                "delta": -5.5
+              }
+            }
+          },
+          "team_home": "Milwaukee Bucks",
+          "team_away": "San Antonio Spurs",
+          "start": "2026-12-01T01:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 83.0,
+              "home_m": 49.0,
+              "away_b": 17.0,
+              "away_m": 51.0,
+              "line": "+8",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 32.0,
+              "home_m": 35.0,
+              "away_b": 68.0,
+              "away_m": 65.0,
+              "line": "+8.5",
+              "thin": false
+            }
+          },
+          "event_id": "401910066",
+          "espn_home": "Milwaukee Bucks",
+          "espn_away": "San Antonio Spurs",
+          "score": {
+            "value": 27.0,
+            "tier": "Weak",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 60%"
+              },
+              {
+                "t": "3 of 5 models back it"
+              },
+              {
+                "t": "The line has moved toward it"
+              }
+            ],
+            "x": {
+              "conf": 0.3333,
+              "agree": 0.6,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 1.0,
+              "pattern": 0.0,
+              "loss": 0.0
+            },
+            "wv": 0
+          },
+          "locked_run": "2026-11-30T19:45:10-05:00"
+        },
+        {
+          "game": "Sacramento Kings (H) vs New Orleans Pelicans (A)",
+          "spread": "NO -2.5",
+          "favorite": "New Orleans Pelicans -fav",
+          "confidence": "80%",
+          "picks": {
+            "M1: Normal Score": "TAKE: New Orleans Pelicans",
+            "M2: Relevance": "TAKE: New Orleans Pelicans",
+            "M3: Efficiency": "TAKE: New Orleans Pelicans",
+            "M4: ATS Trends": "TAKE: New Orleans Pelicans",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "TAKE: Sacramento Kings",
+            "M8: Line Movement": "PUSH",
+            "CONSENSUS": "TAKE: New Orleans Pelicans",
+            "Sharp: Circa": "TAKE: Sacramento Kings",
+            "Sharp: DraftKings": "TAKE: New Orleans Pelicans"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 35,
+              "away": 71
+            },
+            "M2: Relevance": {
+              "home": 32.3933,
+              "away": 104.1611
+            },
+            "M3: Efficiency": {
+              "margin": -2.9
+            },
+            "M4: ATS Trends": {
+              "home": 3,
+              "away": 11
+            },
+            "M5: Rest": {
+              "home": 1,
+              "away": 1,
+              "home_last3": 1,
+              "away_last3": 2
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [
+                {
+                  "name": "Zach LaVine",
+                  "status": "Out",
+                  "min": 30.0
+                }
+              ],
+              "away_out": [
+                {
+                  "name": "Trey Murphy III",
+                  "status": "Out",
+                  "min": 34.7
+                },
+                {
+                  "name": "Herbert Jones",
+                  "status": "Out",
+                  "min": 28.0
+                }
+              ],
+              "home_repl": [
+                "Emanuel Sharp"
+              ],
+              "away_repl": [
+                "Jordan Poole",
+                "Derik Queen"
+              ],
+              "home_impact": 3.0,
+              "away_impact": 6.3,
+              "home_other": [
+                {
+                  "name": "Ben Simmons",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Maxime Raynaud",
+                  "status": "Out",
+                  "kind": "long"
+                }
+              ],
+              "away_other": [
+                {
+                  "name": "Bennedict Mathurin",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Dejounte Murray",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Julian Reese",
+                  "status": "Day to day",
+                  "kind": "long"
+                },
+                {
+                  "name": "Yves Missi",
+                  "status": "Out",
+                  "kind": "bench"
+                }
+              ]
+            },
+            "M8: Line Movement": {
+              "open_home": 1.5,
+              "current_home": 1.5,
+              "delta": 0.0,
+              "crosses_key": false,
+              "size": 0.5,
+              "sources": [],
+              "circa": {
+                "first": 2.5,
+                "last": 2.0,
+                "delta": -0.5
+              }
+            }
+          },
+          "team_home": "Sacramento Kings",
+          "team_away": "New Orleans Pelicans",
+          "start": "2026-12-01T03:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 33.0,
+              "home_m": 95.0,
+              "away_b": 67.0,
+              "away_m": 5.0,
+              "line": "+2",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 31.0,
+              "home_m": 12.0,
+              "away_b": 69.0,
+              "away_m": 88.0,
+              "line": "+1.5",
+              "thin": false
+            }
+          },
+          "event_id": "401910067",
+          "espn_home": "Sacramento Kings",
+          "espn_away": "New Orleans Pelicans",
+          "score": {
+            "value": 32.0,
+            "tier": "Fair",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 80%"
+              },
+              {
+                "t": "4 of 5 models back it"
+              },
+              {
+                "t": "Fits a losing pattern: No line move yet &middot; Confidence 75%+ &middot; Consensus on the favorite (10-15, 40%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 1.0,
+              "agree": 0.8,
+              "sharp": 0.0,
+              "tier": 0.0,
+              "line": 0.0,
+              "pattern": 0.0,
+              "loss": 1.0
+            },
+            "wv": 0
+          }
+        }
+      ]
     }
   ]
 }
