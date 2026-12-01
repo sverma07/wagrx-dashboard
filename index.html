@@ -437,7 +437,17 @@
   .trk-help { margin-top: 12px; }
   .perf-view-bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 12px; }
   .perf-view-note { color: var(--text-dim); font-size: 0.86rem; }
-  #perf-results[hidden], #perf-signals[hidden] { display: none; }
+  #perf-results[hidden], #perf-signals[hidden], #perf-consistency[hidden] { display: none; }
+  .cons-ctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .cons-low { color: var(--loss); font-weight: 600; } .cons-hi { color: var(--win); font-weight: 600; } .cons-ok { color: var(--win); } .cons-dim { color: var(--text-dim); }
+  .cons-sum td:first-child { color: var(--text-dim); }
+  table.perf.cons-sum { display: table; width: 100%; }
+  table.perf.cons-sum td { white-space: normal; }
+  .cons-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; font-size: 0.8rem; color: var(--text-dim); }
+  .cons-legend i { display: inline-block; width: 14px; height: 8px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+  tr.cons-grp td { background: var(--neutral-bg); }
+  table.tracker td.cons-wide { min-width: 0; }
+  @media (max-width: 600px) { table.tracker td.cons-wide { grid-column: 1 / -1; } }
   .trk-help summary { cursor: pointer; color: var(--accent); font-size: 0.88rem; font-weight: 600; }
   .net-head h2 { font-size: 1.05rem; margin: 10px 0 2px; letter-spacing: 0.01em; }
   .net-sub { color: var(--text-dim); font-size: 0.86rem; line-height: 1.4; }
@@ -2289,7 +2299,7 @@ function trackHelpHtml(hasAll) {
     + `<b>Found on early games</b> is each signal's record on the first 60% of this league's games (through Nov 29), where it was picked as a top performer, so it looks better than it is. `
     + `<b>Checked on later games</b> is the same signal on the remaining 40%, which it had not seen. `
     + `<b>Since ${shortDay(TRACK_START)} (live)</b> counts only games graded afterwards, the only record the search could not shape. `
-    + `Break-even against the spread is about 52.4%. A signal is only a candidate for the pick score after at least 100 live games with a 90% or better chance of beating break-even and a live win rate of 55% or more (the odds are on the All leagues tab). `
+    + `Break-even against the spread is about 52.4%. A signal is only a candidate for the pick score after at least 200 live games with a 90% or better chance of beating break-even, a live win rate of 55% or more, and steady results week to week (checked on the Consistency view). `
     + (hasAll ? "Rows found on all games have no held-out record, only a luck test: how often shuffled results would look this good. " : "")
     + `Games before ${fmtDate(TRACK_START)} are never counted as live.</div></details>`;
 }
@@ -2398,7 +2408,7 @@ function circaHelpHtml() {
     + `<b>Money-heavy</b> means a team's share of the money divided by its share of the bets at Circa: 1.5x means it has 1.5 times as much of the money as of the bets. <b>Bets-heavy</b> is the opposite (0.8x or less). `
     + `<b>Before ${shortDay(TRACK_START)}</b> is each signal's record on past games, where it was found, so it is flattered by the search. <b>Since ${shortDay(TRACK_START)} (live)</b> counts only games graded afterwards. `
     + `<b>Odds it beats break-even</b> starts from a skeptical 50% prior worth 100 games, counts the past record at a quarter of its weight, then adds every live game at full weight. Break-even against the spread is about 52.4%. `
-    + `A signal is only a candidate for the pick score after at least 100 live games with 90% or better odds and a live win rate of 55% or more. Until then it is a lead. `
+    + `A signal is only a candidate for the pick score after at least 200 live games with 90% or better odds, a live win rate of 55% or more, and steady results week to week (no 4-week stretch below the luck range, and weekly swings no bigger than luck explains; see the Consistency view). Until then it is a lead. `
     + `<b>The screen:</b> 60+ games, 55%+ win rate, 55%+ in both halves of the season, no league under 45%, the same strength at both Circa thresholds, and enough new games to confirm it within about six months. 1 of 91 candidates passed. `
     + `<b>Watch list:</b> single traits and combinations that lean the same way across leagues but did not pass. The single traits showed up in the wins-versus-losses analysis (raw p between 0.006 and 0.03) but none survived the correction for testing 48 traits; the two line-movement + Circa rows were uneven between the first and second half of the season. Their edges are small, so confirming one would take months.</div></details>`;
 }
@@ -3520,20 +3530,220 @@ function netCardHtml() {
 
 window.addEventListener("resize", () => { if (currentView === "performance" && perfView === "results") renderNetChart(false); });
 
-// Performance has two views so each one has a single level of tabs: Results (chart, star picks, model records) and Signals (Forward Tests, Money vs bets).
+// Performance has three views so each one has a single level of tabs: Results (chart, star picks, model records),
+// Consistency (how steady the win rate is, week by week and month by month) and Signals (Forward Tests, Money vs bets).
 let perfView = "results";
+const PERF_VIEWS = [["results", "Results", "How our picks have done."], ["consistency", "Consistency", "How steady the win rate is, with luck allowed for."], ["signals", "Signals", "The signals we are testing on new games."]];
 function perfViewSwitchHtml() {
   return `<div class="perf-view-bar"><div class="seg" role="group" aria-label="Performance view">`
-    + [["results", "Results"], ["signals", "Signals"]].map(([k, t]) => `<button type="button" class="range-btn perf-view-btn${perfView === k ? " active" : ""}" data-view="${k}" onclick="selectPerfView('${k}')">${t}</button>`).join("")
-    + `</div><span class="perf-view-note" id="perf-view-note">${perfView === "results" ? "How our picks have done." : "The signals we are testing on new games."}</span></div>`;
+    + PERF_VIEWS.map(([k, t]) => `<button type="button" class="range-btn perf-view-btn${perfView === k ? " active" : ""}" data-view="${k}" onclick="selectPerfView('${k}')">${t}</button>`).join("")
+    + `</div><span class="perf-view-note" id="perf-view-note">${PERF_VIEWS.find(v => v[0] === perfView)[2]}</span></div>`;
 }
 function selectPerfView(v) {
   perfView = v;
   document.querySelectorAll(".perf-view-btn").forEach(b => b.classList.toggle("active", b.dataset.view === v));
-  const note = document.getElementById("perf-view-note"); if (note) note.textContent = v === "results" ? "How our picks have done." : "The signals we are testing on new games.";
-  const r = document.getElementById("perf-results"), g = document.getElementById("perf-signals");
-  if (r) r.hidden = v !== "results"; if (g) g.hidden = v !== "signals";
-  if (v === "results") renderNetChart(false); else { renderTracker(); renderMb(); }
+  const note = document.getElementById("perf-view-note"); if (note) note.textContent = PERF_VIEWS.find(x => x[0] === v)[2];
+  for (const [k] of PERF_VIEWS) { const el = document.getElementById("perf-" + k); if (el) el.hidden = k !== v; }
+  if (v === "results") renderNetChart(false); else if (v === "consistency") renderConsistency(); else { renderTracker(); renderMb(); }
+}
+
+// ---- Consistency: is the win rate steady, or does it swing more than luck alone would? ----
+// A true 55% rate over a few dozen picks still swings a lot (one week of 25 picks has a standard deviation of 10 points), so every week,
+// month and 4-week stretch is shown next to the range luck alone would produce around 55%. Only results outside that range are a warning.
+const CONS_TARGET = 0.55;
+let consSet = "top", consLeague = "all";
+const consLo = n => CONS_TARGET - 1.96 * Math.sqrt(CONS_TARGET * (1 - CONS_TARGET) / n);
+const consHi = n => CONS_TARGET + 1.96 * Math.sqrt(CONS_TARGET * (1 - CONS_TARGET) / n);
+const pctTxt = v => Math.round(v * 100) + "%";
+function weekStartOf(day) { const d = parseDay(day); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return isoDay(d); }
+function groupRecs(list, keyFn) {
+  const g = {};
+  for (const x of list) { const k = keyFn(x), r = g[k] || (g[k] = { w: 0, l: 0 }); if (x.win !== undefined ? x.win : x.result === "WIN") r.w++; else r.l++; }
+  return g;
+}
+// Do the groups swing more than a single steady rate would? Chi-square dispersion test, p-value by the Wilson-Hilferty normal approximation.
+function dispersionTest(groups) {
+  const gs = Object.values(groups).filter(r => r.w + r.l >= 8);
+  if (gs.length < 3) return null;
+  const W = gs.reduce((a, r) => a + r.w, 0), N = gs.reduce((a, r) => a + r.w + r.l, 0), p = W / N;
+  if (p <= 0 || p >= 1) return null;
+  const chi = gs.reduce((a, r) => a + Math.pow(r.w - (r.w + r.l) * p, 2) / ((r.w + r.l) * p * (1 - p)), 0), df = gs.length - 1;
+  const z = (Math.pow(chi / df, 1 / 3) - (1 - 2 / (9 * df))) / Math.sqrt(2 / (9 * df));
+  return { p: 1 - normCdf(z), groups: gs.length };
+}
+function steadyVerdict(t) {
+  if (!t) return { txt: "Too early to tell (needs 3 or more weeks with 8 or more picks each)", cls: "" };
+  return t.p < 0.05 ? { txt: "Swings more than luck explains", cls: "cons-low" } : { txt: "Swings are about what luck alone produces", cls: "cons-ok" };
+}
+function periodRows(groups, labelFn) {
+  return Object.keys(groups).sort().map(k => {
+    const r = groups[k], n = r.w + r.l, p = r.w / n, lo = consLo(n), hi = consHi(n);
+    const st = p < lo ? ["Below range", "cons-low"] : p > hi ? ["Above range", "cons-hi"] : ["In range", "cons-dim"];
+    return `<tr><td>${labelFn(k)}</td><td data-l="Record">${r.w}-${r.l}</td><td data-l="Win %" class="perf-pct">${pctTxt(p)}</td>`
+      + `<td data-l="Luck range">${pctTxt(Math.max(0, lo))} to ${pctTxt(Math.min(1, hi))}</td><td data-l="Status" class="${st[1]}">${st[0]}</td></tr>`;
+  }).reverse().join("");
+}
+function periodTableHtml(first, groups, labelFn) {
+  const rows = periodRows(groups, labelFn);
+  return `<table class="perf"><thead><tr><th>${first}</th><th>Record</th><th>${tip("Win %", TIPS.winpct)}</th>`
+    + `<th>${tip("Luck range", "If the true win rate were 55%, about 19 of 20 periods with this many picks would land in this range. A result inside it is normal swing.")}</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+// Rolling 28-day win rate with the luck band around 55% and the 52.4% break-even line.
+function consChartHtml(list) {
+  const byDay = {};
+  for (const x of list) { const r = byDay[x.day] || (byDay[x.day] = { w: 0, l: 0 }); if (x.result === "WIN") r.w++; else r.l++; }
+  const days = Object.keys(byDay).sort();
+  if (!days.length) return "";
+  const first = parseDay(days[0]), last = parseDay(days[days.length - 1]), pts = [];
+  for (const d = new Date(first); d <= last; d.setDate(d.getDate() + 1)) {
+    let w = 0, l = 0;
+    for (let k = 0; k < 28; k++) { const e = new Date(d); e.setDate(e.getDate() - k); const r = byDay[isoDay(e)]; if (r) { w += r.w; l += r.l; } }
+    if (w + l >= 20) pts.push({ day: isoDay(d), n: w + l, p: w / (w + l) });
+  }
+  if (pts.length < 2) return `<div class="win-combo-more">The 4-week line appears once a 4-week window holds about 20 graded picks and there are at least two days of it.</div>`;
+  const W = 600, H = 220, L = 38, R = 10, T = 10, B = 26;
+  const ymin = Math.min(0.35, ...pts.map(q => q.p - 0.03)), ymax = Math.max(0.75, ...pts.map(q => q.p + 0.03));
+  const X = i => L + (W - L - R) * i / (pts.length - 1), Y = v => T + (H - T - B) * (1 - (v - ymin) / (ymax - ymin));
+  const clampY = v => Math.min(ymax, Math.max(ymin, v));
+  const band = pts.map((q, i) => `${X(i).toFixed(1)},${Y(clampY(consHi(q.n))).toFixed(1)}`).join(" ") + " "
+    + pts.map((q, i) => i).reverse().map(i => `${X(i).toFixed(1)},${Y(clampY(consLo(pts[i].n))).toFixed(1)}`).join(" ");
+  const line = pts.map((q, i) => `${X(i).toFixed(1)},${Y(q.p).toFixed(1)}`).join(" ");
+  const grid = [0.4, 0.5, 0.6, 0.7].filter(v => v > ymin && v < ymax).map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--border)" stroke-width="1"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="11" style="fill:var(--text-dim)">${Math.round(v * 100)}%</text>`).join("");
+  const lastPt = pts[pts.length - 1];
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Rolling 28 day win rate against the 55 percent luck band" style="display:block;max-width:100%">`
+    + grid
+    + `<polygon points="${band}" style="fill:var(--accent);opacity:0.16"/>`
+    + `<line x1="${L}" x2="${W - R}" y1="${Y(CONS_TARGET)}" y2="${Y(CONS_TARGET)}" style="stroke:var(--accent)" stroke-width="1" stroke-dasharray="5 4"/>`
+    + `<line x1="${L}" x2="${W - R}" y1="${Y(BREAK_EVEN)}" y2="${Y(BREAK_EVEN)}" style="stroke:var(--loss)" stroke-width="1" stroke-dasharray="2 3"/>`
+    + `<polyline points="${line}" fill="none" style="stroke:var(--text)" stroke-width="2" stroke-linejoin="round"/>`
+    + `<circle cx="${X(pts.length - 1)}" cy="${Y(lastPt.p)}" r="3.5" style="fill:var(--text)"/>`
+    + `<text x="${L}" y="${H - 8}" font-size="11" style="fill:var(--text-dim)">${shortDay(pts[0].day)}</text>`
+    + `<text x="${W - R}" y="${H - 8}" text-anchor="end" font-size="11" style="fill:var(--text-dim)">${shortDay(lastPt.day)}: ${pctTxt(lastPt.p)} on ${lastPt.n}</text></svg>`
+    + `<div class="cons-legend"><span><i style="background:var(--text)"></i>Win rate, last 28 days</span><span><i style="background:var(--accent);opacity:.4"></i>Luck range around 55%</span><span><i style="border-top:2px dotted var(--loss);height:0;background:none"></i>Break-even 52.4%</span></div>`;
+}
+function consGames() {
+  const keys = consLeague === "all" ? SPORTS.map(sp => sp.key) : [consLeague];
+  const out = [];
+  for (const k of keys) for (const x of histGames[k] || []) {
+    if (consSet === "top" && !(x.score && typeof x.score.value === "number" && x.score.value >= BEST_SCORE)) continue;
+    out.push(x);
+  }
+  return out.sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);
+}
+function consSummaryHtml(list) {
+  const wk = groupRecs(list.map(x => ({ win: x.result === "WIN", k: weekStartOf(x.day) })), x => x.k);
+  const wkKeys = Object.keys(wk).sort();
+  const W = list.filter(x => x.result === "WIN").length, N = list.length;
+  const rate = r => r.w / (r.w + r.l);
+  const big = wkKeys.filter(k => wk[k].w + wk[k].l >= 8);
+  const best = big.length ? big.reduce((a, k) => rate(wk[k]) > rate(wk[a]) ? k : a) : null, worst = big.length ? big.reduce((a, k) => rate(wk[k]) < rate(wk[a]) ? k : a) : null;
+  const atBE = big.filter(k => rate(wk[k]) >= BREAK_EVEN).length, below = big.filter(k => rate(wk[k]) < consLo(wk[k].w + wk[k].l)).length;
+  // worst 4-week stretch: every 28-day window that holds at least 20 picks
+  const byDay = {}; for (const x of list) { const r = byDay[x.day] || (byDay[x.day] = { w: 0, l: 0 }); if (x.result === "WIN") r.w++; else r.l++; }
+  let worst4 = null;
+  if (list.length) for (const d = parseDay(list[0].day), end = parseDay(list[list.length - 1].day); d <= end; d.setDate(d.getDate() + 1)) {
+    let w = 0, l = 0; for (let k = 0; k < 28; k++) { const e = new Date(d); e.setDate(e.getDate() - k); const r = byDay[isoDay(e)]; if (r) { w += r.w; l += r.l; } }
+    if (w + l >= 20 && (!worst4 || w / (w + l) < worst4.p)) worst4 = { p: w / (w + l), w, l, end: isoDay(d) };
+  }
+  const v = steadyVerdict(dispersionTest(wk));
+  const row = (a, b) => `<tr><td>${a}</td><td>${b}</td></tr>`;
+  return `<table class="perf cons-sum"><tbody>`
+    + row("Graded picks", N ? `${W}-${N - W} (${pctTxt(W / N)})` : "none yet")
+    + row("Weeks with 8 or more picks", String(big.length))
+    + row("Weeks at or above break-even (52.4%)", big.length ? `${atBE} of ${big.length}` : "N/A")
+    + row("Weeks below the luck range", big.length ? `${below} of ${big.length}` : "N/A")
+    + row("Best week", best ? `${pctTxt(rate(wk[best]))} (${wk[best].w}-${wk[best].l}), week of ${shortDay(best)}` : "N/A")
+    + row("Worst week", worst ? `${pctTxt(rate(wk[worst]))} (${wk[worst].w}-${wk[worst].l}), week of ${shortDay(worst)}` : "N/A")
+    + row("Worst 4 weeks (20+ picks)", worst4 ? `${pctTxt(worst4.p)} (${worst4.w}-${worst4.l}), ending ${shortDay(worst4.end)}` : "N/A")
+    + row(tip("Steadiness test", "Compares how much the weekly win rates actually vary with how much they would vary if one steady rate produced every week. Needs 3 or more weeks with 8 or more picks."), `<span class="${v.cls}">${v.txt}</span>`)
+    + `</tbody></table>`;
+}
+function consistencyCardHtml() {
+  const seg = (aria, items, cur, fn) => `<div class="seg" role="group" aria-label="${aria}">${items.map(([k, t]) => `<button type="button" class="range-btn${k === cur ? " active" : ""}" onclick="${fn}('${k}')">${t}</button>`).join("")}</div>`;
+  return `<div class="perf-card" id="cons-card"><div class="net-head"><div class="cons-ctl">`
+    + seg("Which picks", [["top", "Pick score 45+"], ["all", "All consensus picks"]], consSet, "selectConsSet")
+    + seg("League", [["all", "All leagues"], ...SPORTS.map(sp => [sp.key, sp.label])], consLeague, "selectConsLeague")
+    + `</div><h2>Consistency</h2><div class="net-sub">Win rate by week and by month, each next to the range luck alone would produce around 55%.</div></div><div id="cons-body"></div></div>`;
+}
+function selectConsSet(k) { consSet = k; const c = document.getElementById("cons-card"); if (c) c.outerHTML = consistencyCardHtml(); renderConsistency(); }
+function selectConsLeague(k) { consLeague = k; const c = document.getElementById("cons-card"); if (c) c.outerHTML = consistencyCardHtml(); renderConsistency(); }
+
+// Every tracked signal, live games only, week by week.
+function liveSignalGames() {
+  const games = [];
+  for (const sp of SPORTS) for (const x of histGames[sp.key] || []) {
+    if (x.day < TRACK_START) continue;
+    if (!x._tf) x._tf = trackFacts(x) || {};
+    games.push({ sp: sp.key, day: x.day, win: x.result === "WIN", f: x._tf, c: moneyRatio(sp.key, x, "circa"), d: moneyRatio(sp.key, x, "dk") });
+  }
+  return games;
+}
+function signalList() {
+  const out = [];
+  for (const r of CIRCA_ROWS) out.push({ group: "All leagues", label: r.label, test: g => g.c !== null && r.test(g.c, g.d) });
+  for (const r of LEAN_ROWS) out.push({ group: "All leagues", label: r.label, test: r.test });
+  for (const sp of SPORTS) for (const r of TRACKER[sp.key].rows) out.push({ group: sp.label, label: r.c.map(trackText).join(" + "), test: g => g.sp === sp.key && r.c.every(([k, v]) => g.f[k] === v) });
+  return out;
+}
+// Is any 28-day stretch (20+ games) below the luck range around 55%? null when there is no such stretch yet.
+function stretchCheck(hit) {
+  if (!hit.length) return null;
+  const byDay = groupRecs(hit, g => g.day), days = Object.keys(byDay).sort();
+  let seen = false, bad = null;
+  for (const d = parseDay(days[0]), end = parseDay(days[days.length - 1]); d <= end; d.setDate(d.getDate() + 1)) {
+    let w = 0, l = 0;
+    for (let k = 0; k < 28; k++) { const e = new Date(d); e.setDate(e.getDate() - k); const r = byDay[isoDay(e)]; if (r) { w += r.w; l += r.l; } }
+    if (w + l < 20) continue;
+    seen = true;
+    if (w / (w + l) < consLo(w + l) && !bad) bad = { w, l, end: isoDay(d) };
+  }
+  return seen ? { bad } : null;
+}
+const PROMOTE_GAMES = 200;
+function signalsConsistencyHtml() {
+  if (!SPORTS.every(s => histGames[s.key]) || !splitsHist) return '<div class="empty-state">Loading&hellip;</div>';
+  const games = liveSignalGames();
+  let lastGroup = "", rows = "";
+  for (const sg of signalList()) {
+    const hit = games.filter(sg.test), wk = groupRecs(hit, g => weekStartOf(g.day)), keys = Object.keys(wk).sort();
+    const w = hit.filter(g => g.win).length, n = hit.length;
+    const big = keys.filter(k => wk[k].w + wk[k].l >= 8), at = big.filter(k => wk[k].w / (wk[k].w + wk[k].l) >= BREAK_EVEN).length;
+    const worst = keys.length ? keys.reduce((a, k) => wk[k].w / (wk[k].w + wk[k].l) < wk[a].w / (wk[a].w + wk[a].l) ? k : a) : null;
+    const dt = dispersionTest(wk), v = steadyVerdict(dt), st = stretchCheck(hit);
+    const checks = [`Games: ${n} of ${PROMOTE_GAMES}`,
+      dt ? (dt.p < 0.05 ? `<span class="cons-low">Weekly swings: too big</span>` : `<span class="cons-ok">Weekly swings: ok</span>`) : "Weekly swings: too early",
+      st ? (st.bad ? `<span class="cons-low">4-week stretch below range (${st.w}-${st.l})</span>` : `<span class="cons-ok">4-week stretches: ok</span>`) : "4-week stretches: too early"].join("<br>");
+    if (sg.group !== lastGroup) { rows += `<tr class="cons-grp"><td colspan="6"><b>${sg.group}</b></td></tr>`; lastGroup = sg.group; }
+    rows += `<tr><td class="trk-combo">${sg.label}</td><td data-l="Live record">${n ? `<b>${w}-${n - w}</b> (${pctTxt(w / n)})` : "none yet"}</td>`
+      + `<td data-l="Weeks at or above break-even">${big.length ? `${at} of ${big.length}` : "N/A"}</td>`
+      + `<td data-l="Worst week">${worst ? `${pctTxt(wk[worst].w / (wk[worst].w + wk[worst].l))} (${wk[worst].w}-${wk[worst].l})` : "N/A"}</td>`
+      + `<td data-l="Week by week" class="cons-wide">${keys.length ? keys.map(k => `${shortDay(k)}: ${wk[k].w}-${wk[k].l}`).join("<br>") : "none yet"}<br><span class="${v.cls}">${big.length < 3 ? "Too early to tell" : v.txt}</span></td><td data-l="Consistency checks" class="cons-wide">${checks}</td></tr>`;
+  }
+  return `<table class="perf tracker"><thead><tr><th>Signal (consensus pick)</th><th>${tip("Live record", "Games graded since " + TRACK_START + " that fit the signal.")}</th>`
+    + `<th>${tip("Weeks at or above 52.4%", "Of the weeks with 8 or more live games, how many finished at or above break-even.")}</th><th>Worst week</th>`
+    + `<th>${tip("Week by week", "Live record for each week (weeks start on Monday), then whether the weekly results swing more than luck alone explains. That test needs 3 or more weeks with 8 or more games each.")}</th><th>${tip("Consistency checks", "Part of the bar for promotion: 200 live games, weekly swings no bigger than luck explains, and no 4-week stretch (20+ games) below the luck range around 55%.")}</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+function renderConsistency() {
+  const body = document.getElementById("cons-body"), sig = document.getElementById("cons-signals");
+  if (sig && SPORTS.every(s => histGames[s.key])) {
+    if (!splitsHist && !splitsHistFailed) loadSplitsHist().then(renderConsistency);
+    sig.innerHTML = signalsConsistencyHtml();
+  }
+  if (!body) return;
+  if (!SPORTS.every(s => histGames[s.key])) { body.innerHTML = '<div class="empty-state">Loading&hellip;</div>'; return; }
+  const list = consGames();
+  if (!list.length) { body.innerHTML = '<div class="empty-state">No graded picks in this selection yet.</div>'; return; }
+  const wk = groupRecs(list.map(x => ({ win: x.result === "WIN", k: weekStartOf(x.day) })), x => x.k);
+  const mo = groupRecs(list.map(x => ({ win: x.result === "WIN", k: x.day.slice(0, 7) })), x => x.k);
+  body.innerHTML = consSummaryHtml(list)
+    + `<div class="perf-sub" style="margin-top:16px">Rolling 4 weeks</div>` + consChartHtml(list)
+    + `<div class="perf-sub" style="margin-top:16px">By month</div>` + periodTableHtml("Month", mo, k => parseDay(k + "-01").toLocaleDateString(undefined, { month: "long", year: "numeric" }))
+    + `<div class="perf-sub" style="margin-top:16px">By week (starting Monday)</div>` + periodTableHtml("Week of", wk, k => shortDay(k))
+    + `<details class="trk-help"><summary>How to read this</summary><div class="tracker-note">`
+    + `The <b>luck range</b> is what a steady 55% win rate would produce by chance for that many picks: about 19 of 20 periods land inside it. With 25 picks in a week it runs from about 35% to 75%, so a 48% week followed by a 60% week is normal and not a sign the edge is gone. `
+    + `Only <b>below the luck range</b> is a real warning, and one such week in twenty is expected by chance alone. The <b>steadiness test</b> asks the bigger question, whether all the weeks together vary more than one steady rate would. It needs 3 or more weeks with 8 or more picks each. `
+    + `Results before Nov 17 have no saved pick score, so the 45+ set starts then. Break-even against the spread is about 52.4%.</div></details>`;
 }
 
 function loadPerformance() {
@@ -3549,6 +3759,7 @@ function loadPerformance() {
     if (!perfSport) perfSport = "all";
     container.innerHTML = perfViewSwitchHtml()
       + `<div id="perf-results"${perfView === "results" ? "" : " hidden"}>${netCardHtml() + perfCardHtml()}</div>`
+      + `<div id="perf-consistency"${perfView === "consistency" ? "" : " hidden"}>${consistencyCardHtml()}<div class="perf-card" id="cons-signals-card"><div class="net-head"><h2>Signals by week</h2><div class="net-sub">Each tracked signal on games graded since ${fmtDate(TRACK_START)}, week by week.</div></div><div id="cons-signals"></div></div></div>`
       + `<div id="perf-signals"${perfView === "signals" ? "" : " hidden"}>${trackerCardHtml() + moneyBetsCardHtml()}</div>`;
     selectPerfSport(perfSport);
     // One load of the graded history feeds the chart, the All Sports card and every pane; no second fetch.
@@ -3557,6 +3768,7 @@ function loadPerformance() {
       renderPerfPane();
       renderTracker();
       renderMb();
+      renderConsistency();
     });
   });
 }
