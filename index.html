@@ -444,7 +444,7 @@
   .seg-label { align-self: center; padding: 0 8px 0 6px; font-size: 0.76rem; font-weight: 600; color: var(--text-dim); }
   .tracker-note { margin: 10px 0 0; font-size: 0.84rem; color: var(--text-dim); line-height: 1.5; }
   table.tracker td.trk-combo { white-space: normal; }
-  .seg { display: inline-flex; padding: 3px; gap: 2px; background: var(--neutral-bg); border: 1px solid var(--border); border-radius: 10px; }
+  .seg { display: inline-flex; flex-wrap: wrap; max-width: 100%; padding: 3px; gap: 2px; background: var(--neutral-bg); border: 1px solid var(--border); border-radius: 10px; }
   .range-btn {
     padding: 5px 14px; border: none; border-radius: 7px; background: transparent;
     color: var(--text-dim); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; cursor: pointer;
@@ -526,8 +526,8 @@
   .score-dd .top-star svg { width: 15px; height: 15px; }
   /* Manual refresh: button, allowance note and progress bar, under the status line. */
   .best-banner { display: flex; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; margin: 0 0 8px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--accent-soft); font-size: 0.84rem; }
-  .best-label { color: var(--text-dim); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; white-space: nowrap; }
-  .best-phrase { font-weight: 700; flex: 1 1 auto; }
+  .best-label { color: var(--text-dim); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; flex: 1 1 100%; min-width: 0; overflow-wrap: anywhere; }
+  .best-phrase { font-weight: 700; flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
   .best-none { color: var(--text-dim); }
   .best-rec { font-weight: 700; white-space: nowrap; }
   .best-rec.up { color: var(--win); }
