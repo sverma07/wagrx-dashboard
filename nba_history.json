@@ -1,7 +1,1249 @@
 {
   "sport": "NBA",
-  "updated": "2026-12-02T06:55:02-05:00",
+  "updated": "2026-12-03T06:55:03-05:00",
   "days": {
+    "2026-12-02": [
+      {
+        "game": "Detroit Pistons (H) vs Memphis Grizzlies (A)",
+        "team_home": "Detroit Pistons",
+        "team_away": "Memphis Grizzlies",
+        "line": "DET -7.5",
+        "favorite": "Detroit Pistons -fav",
+        "final": "Detroit Pistons 97, Memphis Grizzlies 89",
+        "cover": "Detroit Pistons",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:07-05:00",
+        "score": {
+          "value": 61.0,
+          "tier": "Strong",
+          "star": true,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (extreme money gap, 23 pts)"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus &middot; Confidence 75%+ &middot; Consensus on the underdog (3-8, 27%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 1.0,
+            "tier": 1.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:25-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:07-0500",
+            "n": 13,
+            "sp": -3.5,
+            "best_h": -3.5,
+            "best_a": 6.5,
+            "tot": 215.5,
+            "pin_sp": -3.5,
+            "pin_h": -107,
+            "pin_a": -103,
+            "pin_tot": 215,
+            "pin_ml": [
+              -152,
+              140
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Detroit Pistons",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Memphis Grizzlies",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Philadelphia 76ers (H) vs Denver Nuggets (A)",
+        "team_home": "Philadelphia 76ers",
+        "team_away": "Denver Nuggets",
+        "line": "DEN -6.5",
+        "favorite": "Denver Nuggets -fav",
+        "final": "Philadelphia 76ers 119, Denver Nuggets 103",
+        "cover": "Philadelphia 76ers",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:07-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:25-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:07-0500",
+            "n": 13,
+            "sp": 8,
+            "best_h": 8.5,
+            "best_a": -6.5,
+            "tot": 228.5,
+            "pin_sp": 8,
+            "pin_h": -101,
+            "pin_a": -109,
+            "pin_tot": 228.5,
+            "pin_ml": [
+              242,
+              -271
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Philadelphia 76ers",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Denver Nuggets",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Philadelphia 76ers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Philadelphia 76ers",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Denver Nuggets",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "Denver Nuggets",
+            "result": "LOSS"
+          },
+          "M8: Line Movement": {
+            "pick": "Denver Nuggets",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "Denver Nuggets",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Philadelphia 76ers",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Boston Celtics (H) vs Charlotte Hornets (A)",
+        "team_home": "Boston Celtics",
+        "team_away": "Charlotte Hornets",
+        "line": "BOS -11.5",
+        "favorite": "Boston Celtics -fav",
+        "final": "Boston Celtics 105, Charlotte Hornets 99",
+        "cover": "Charlotte Hornets",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:15:08-05:00",
+        "score": {
+          "value": 28.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:00:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:15:09-0500",
+            "n": 13,
+            "sp": -12.5,
+            "best_h": -11.5,
+            "best_a": 12.5,
+            "tot": 205,
+            "pin_sp": -12.5,
+            "pin_h": -103,
+            "pin_a": -107,
+            "pin_tot": 205,
+            "pin_ml": [
+              -543,
+              453
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Boston Celtics",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Boston Celtics",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Charlotte Hornets",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Boston Celtics",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Charlotte Hornets",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Boston Celtics",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Charlotte Hornets",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Boston Celtics",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Dallas Mavericks (H) vs Orlando Magic (A)",
+        "team_home": "Dallas Mavericks",
+        "team_away": "Orlando Magic",
+        "line": "DAL -1.5",
+        "favorite": "Dallas Mavericks -fav",
+        "final": "Dallas Mavericks 96, Orlando Magic 104",
+        "cover": "Orlando Magic",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:06-05:00",
+        "score": {
+          "value": 44.25,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:27-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:07-0500",
+            "n": 13,
+            "sp": -1.0,
+            "best_h": -1,
+            "best_a": 1.5,
+            "tot": 218,
+            "pin_sp": -1,
+            "pin_h": -101,
+            "pin_a": -109,
+            "pin_tot": 218,
+            "pin_ml": [
+              -106,
+              -102
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Dallas Mavericks",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Dallas Mavericks",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Orlando Magic",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Dallas Mavericks",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Dallas Mavericks",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Dallas Mavericks",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Orlando Magic",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Dallas Mavericks",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Milwaukee Bucks (H) vs New York Knicks (A)",
+        "team_home": "Milwaukee Bucks",
+        "team_away": "New York Knicks",
+        "line": "NY -8.5",
+        "favorite": "New York Knicks -fav",
+        "final": "Milwaukee Bucks 114, New York Knicks 103",
+        "cover": "Milwaukee Bucks",
+        "status": null,
+        "confidence": "67%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:06-05:00",
+        "score": {
+          "value": 35.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 67%"
+            },
+            {
+              "t": "4 of 6 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            }
+          ],
+          "x": {
+            "conf": 0.5667,
+            "agree": 0.6667,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:27-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:07-0500",
+            "n": 13,
+            "sp": 5.5,
+            "best_h": 7.5,
+            "best_a": -5,
+            "tot": 220.5,
+            "pin_sp": 5,
+            "pin_h": -104,
+            "pin_a": -106,
+            "pin_tot": 221,
+            "pin_ml": [
+              175,
+              -197
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "New York Knicks",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "New York Knicks",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Milwaukee Bucks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Milwaukee Bucks",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Milwaukee Bucks",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "Milwaukee Bucks",
+            "result": "WIN"
+          },
+          "M8: Line Movement": {
+            "pick": "Milwaukee Bucks",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Milwaukee Bucks",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Milwaukee Bucks",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "New York Knicks",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "New Orleans Pelicans (H) vs Los Angeles Lakers (A)",
+        "team_home": "New Orleans Pelicans",
+        "team_away": "Los Angeles Lakers",
+        "line": "LAL -8.5",
+        "favorite": "Los Angeles Lakers -fav",
+        "final": "New Orleans Pelicans 123, Los Angeles Lakers 129",
+        "cover": "New Orleans Pelicans",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:06-05:00",
+        "score": {
+          "value": 45.0,
+          "tier": "Good",
+          "star": true,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (extreme money gap, 22 pts)"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus (23-31, 43%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 1.0,
+            "tier": 1.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:27-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:07-0500",
+            "n": 13,
+            "sp": 8.5,
+            "best_h": 8.5,
+            "best_a": -8,
+            "tot": 230.5,
+            "pin_sp": 8,
+            "pin_h": -102,
+            "pin_a": -108,
+            "pin_tot": 229.5,
+            "pin_ml": [
+              279,
+              -316
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Los Angeles Lakers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Los Angeles Lakers",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "New Orleans Pelicans",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Los Angeles Lakers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "Los Angeles Lakers",
+            "result": "LOSS"
+          },
+          "M8: Line Movement": {
+            "pick": "New Orleans Pelicans",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Los Angeles Lakers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Los Angeles Lakers",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Los Angeles Lakers",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Oklahoma City Thunder (H) vs Brooklyn Nets (A)",
+        "team_home": "Oklahoma City Thunder",
+        "team_away": "Brooklyn Nets",
+        "line": "OKC -11.5",
+        "favorite": "Oklahoma City Thunder -fav",
+        "final": "Oklahoma City Thunder 111, Brooklyn Nets 119",
+        "cover": "Brooklyn Nets",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:06-05:00",
+        "score": {
+          "value": 28.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:27-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:07-0500",
+            "n": 13,
+            "sp": -12,
+            "best_h": -11.5,
+            "best_a": 12.5,
+            "tot": 223.5,
+            "pin_sp": -12,
+            "pin_h": -106,
+            "pin_a": -104,
+            "pin_tot": 223,
+            "pin_ml": [
+              -503,
+              423
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Oklahoma City Thunder",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Brooklyn Nets",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Brooklyn Nets",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Brooklyn Nets",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Oklahoma City Thunder",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Brooklyn Nets",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Brooklyn Nets",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Oklahoma City Thunder",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Atlanta Hawks (H) vs Indiana Pacers (A)",
+        "team_home": "Atlanta Hawks",
+        "team_away": "Indiana Pacers",
+        "line": "ATL -6.5",
+        "favorite": "Atlanta Hawks -fav",
+        "final": "Atlanta Hawks 119, Indiana Pacers 127",
+        "cover": "Indiana Pacers",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:06-05:00",
+        "score": {
+          "value": 47.25,
+          "tier": "Good",
+          "star": true,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (extreme money gap, 32 pts)"
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus &middot; No line move yet &middot; Confidence 75%+ (1-5, 17%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 1.0,
+            "tier": 1.0,
+            "line": 0.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T22:00:26-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:07-0500",
+            "n": 13,
+            "sp": -6.5,
+            "best_h": -5.5,
+            "best_a": 6.5,
+            "tot": 227.5,
+            "pin_sp": -6,
+            "pin_h": -105,
+            "pin_a": -105,
+            "pin_tot": 227,
+            "pin_ml": [
+              -225,
+              203
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Indiana Pacers",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Atlanta Hawks",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Indiana Pacers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Indiana Pacers",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Indiana Pacers",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Indiana Pacers",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Indiana Pacers",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "San Antonio Spurs (H) vs Toronto Raptors (A)",
+        "team_home": "San Antonio Spurs",
+        "team_away": "Toronto Raptors",
+        "line": "SA -13.5",
+        "favorite": "San Antonio Spurs -fav",
+        "final": "San Antonio Spurs 120, Toronto Raptors 109",
+        "cover": "Toronto Raptors",
+        "status": null,
+        "confidence": "67%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:06-05:00",
+        "score": {
+          "value": 35.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 67%"
+            },
+            {
+              "t": "4 of 6 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            }
+          ],
+          "x": {
+            "conf": 0.5667,
+            "agree": 0.6667,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:27-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:07-0500",
+            "n": 13,
+            "sp": -16,
+            "best_h": -15,
+            "best_a": 16.5,
+            "tot": 213.5,
+            "pin_sp": -16,
+            "pin_h": -105,
+            "pin_a": -105,
+            "pin_tot": 212.5,
+            "pin_ml": [
+              -936,
+              725
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Toronto Raptors",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Toronto Raptors",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "M8: Line Movement": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Toronto Raptors",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Phoenix Suns (H) vs Sacramento Kings (A)",
+        "team_home": "Phoenix Suns",
+        "team_away": "Sacramento Kings",
+        "line": "PHX -10.5",
+        "favorite": "Phoenix Suns -fav",
+        "final": "Phoenix Suns 116, Sacramento Kings 101",
+        "cover": "Phoenix Suns",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T20:45:07-05:00",
+        "score": {
+          "value": 19.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (strong money gap, 19 pts)"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus (23-31, 43%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 1.0,
+            "tier": 0.5,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:30:29-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T20:45:08-0500",
+            "n": 13,
+            "sp": -9,
+            "best_h": -8.5,
+            "best_a": 9.5,
+            "tot": 221.5,
+            "pin_sp": -9,
+            "pin_h": -110,
+            "pin_a": -101,
+            "pin_tot": 221.5,
+            "pin_ml": [
+              -328,
+              279
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Phoenix Suns",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Phoenix Suns",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Sacramento Kings",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Phoenix Suns",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Sacramento Kings",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Sacramento Kings",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Phoenix Suns",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Phoenix Suns",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Phoenix Suns",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Los Angeles Clippers (H) vs Minnesota Timberwolves (A)",
+        "team_home": "Los Angeles Clippers",
+        "team_away": "Minnesota Timberwolves",
+        "line": "MIN -5.5",
+        "favorite": "Minnesota Timberwolves -fav",
+        "final": "Los Angeles Clippers 122, Minnesota Timberwolves 124",
+        "cover": "Los Angeles Clippers",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T22:15:07-05:00",
+        "score": {
+          "value": 42.2,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 100%+ (10-2, 83%, Wilson 55%)"
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.2079,
+            "loss": 0.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T23:00:27-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T22:15:07-0500",
+            "n": 13,
+            "sp": 4,
+            "best_h": 4.5,
+            "best_a": -3.5,
+            "tot": 220.5,
+            "pin_sp": 4,
+            "pin_h": -108,
+            "pin_a": -102,
+            "pin_tot": 221,
+            "pin_ml": [
+              145,
+              -161
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Minnesota Timberwolves",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Minnesota Timberwolves",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Minnesota Timberwolves",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Minnesota Timberwolves",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Los Angeles Clippers",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Minnesota Timberwolves",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Los Angeles Clippers",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Minnesota Timberwolves",
+            "result": "LOSS"
+          }
+        }
+      }
+    ],
     "2026-12-01": [
       {
         "game": "Cleveland Cavaliers (H) vs Indiana Pacers (A)",
