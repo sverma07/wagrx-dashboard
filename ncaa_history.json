@@ -1,7 +1,6618 @@
 {
   "sport": "NCAAB",
-  "updated": "2026-12-02T07:20:08-05:00",
+  "updated": "2026-12-03T07:20:09-05:00",
   "days": {
+    "2026-12-02": [
+      {
+        "game": "Army Black Knights (H) vs UMBC Retrievers (A)",
+        "team_home": "Army Black Knights",
+        "team_away": "UMBC Retrievers",
+        "line": "ARMY -2.5",
+        "favorite": "Army Black Knights -fav",
+        "final": "Army Black Knights 58, UMBC Retrievers 72",
+        "cover": "UMBC Retrievers",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T10:45:10-05:00",
+        "score": {
+          "value": 35.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 75%+ &middot; Consensus on the favorite (37-57, 39%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T11:30:28-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T10:45:11-0500",
+            "n": 8,
+            "sp": -2.0,
+            "best_h": -1.5,
+            "best_a": 2.5,
+            "tot": 146.0,
+            "pin_sp": -2,
+            "pin_h": -106,
+            "pin_a": -110,
+            "pin_tot": 146,
+            "pin_ml": [
+              -127,
+              109
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Army Black Knights",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Army Black Knights",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Army Black Knights",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Army Black Knights",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Army Black Knights",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Army Black Knights",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Memphis Tigers (H) vs Jackson State Tigers (A)",
+        "team_home": "Memphis Tigers",
+        "team_away": "Jackson State Tigers",
+        "line": "MEM -27.5",
+        "favorite": "Memphis Tigers -fav",
+        "final": "Memphis Tigers 83, Jackson State Tigers 57",
+        "cover": "Jackson State Tigers",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T11:45:10-05:00",
+        "score": {
+          "value": 16.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (lean money gap, 2 pts)"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Consensus on the favorite (117-167, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T13:30:42-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T11:45:11-0500",
+            "n": 8,
+            "sp": -25.5,
+            "best_h": -25,
+            "best_a": 26,
+            "tot": 160.75
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Memphis Tigers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Memphis Tigers",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Jackson State Tigers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Memphis Tigers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Jackson State Tigers",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Jackson State Tigers",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Memphis Tigers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Memphis Tigers",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Memphis Tigers",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "New Hampshire Wildcats (H) vs Harvard Crimson (A)",
+        "team_home": "New Hampshire Wildcats",
+        "team_away": "Harvard Crimson",
+        "line": "HARV -3.5",
+        "favorite": "Harvard Crimson -fav",
+        "final": "New Hampshire Wildcats 55, Harvard Crimson 48",
+        "cover": "New Hampshire Wildcats",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T17:45:09-05:00",
+        "score": {
+          "value": 27.31,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 100%+ (20-29, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T18:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T17:45:10-0500",
+            "n": 7,
+            "sp": 5.5,
+            "best_h": 6,
+            "best_a": -5.5,
+            "tot": 131.5
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "New Hampshire Wildcats",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "New Hampshire Wildcats",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "New Hampshire Wildcats",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "New Hampshire Wildcats",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Harvard Crimson",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "New Hampshire Wildcats",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "New Hampshire Wildcats",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Michigan State Spartans (H) vs Minnesota Golden Gophers (A)",
+        "team_home": "Michigan State Spartans",
+        "team_away": "Minnesota Golden Gophers",
+        "line": "MSU -8.5",
+        "favorite": "Michigan State Spartans -fav",
+        "final": "Michigan State Spartans 81, Minnesota Golden Gophers 67",
+        "cover": "Michigan State Spartans",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:15:08-05:00",
+        "score": {
+          "value": 61.31,
+          "tier": "Strong",
+          "star": true,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (extreme money gap, 44 pts)"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus (45-53, 46%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 1.0,
+            "tier": 1.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:00:31-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:15:09-0500",
+            "n": 13,
+            "sp": -7.5,
+            "best_h": -7.5,
+            "best_a": 8.5,
+            "tot": 137.5,
+            "pin_sp": -8,
+            "pin_h": -111,
+            "pin_a": -105,
+            "pin_tot": 137.5,
+            "pin_ml": [
+              -388,
+              311
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Michigan State Spartans",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Minnesota Golden Gophers",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Stony Brook Seawolves (H) vs Maryland Eastern Shore Hawks (A)",
+        "team_home": "Stony Brook Seawolves",
+        "team_away": "Maryland Eastern Shore Hawks",
+        "line": "STBK -18.5",
+        "favorite": "Stony Brook Seawolves -fav",
+        "final": "Stony Brook Seawolves 62, Maryland Eastern Shore Hawks 47",
+        "cover": "Maryland Eastern Shore Hawks",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:15:08-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:15:09-0500",
+            "n": 9,
+            "sp": -16.5,
+            "best_h": -16.5,
+            "best_a": 17.5,
+            "tot": 131.5,
+            "pin_sp": -16.5,
+            "pin_h": -111,
+            "pin_a": -105,
+            "pin_tot": 131.5,
+            "pin_ml": [
+              -1970,
+              1052
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Stony Brook Seawolves",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Stony Brook Seawolves",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Maryland Eastern Shore Hawks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Maryland Eastern Shore Hawks",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Maryland Eastern Shore Hawks",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "IU Indy Jaguars (H) vs Robert Morris Colonials (A)",
+        "team_home": "IU Indy Jaguars",
+        "team_away": "Robert Morris Colonials",
+        "line": "IUIN -3.5",
+        "favorite": "IU Indy Jaguars -fav",
+        "final": "IU Indy Jaguars 70, Robert Morris Colonials 67",
+        "cover": "Robert Morris Colonials",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:15:08-05:00",
+        "score": {
+          "value": 27.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 100%+ &middot; Consensus on the favorite (6-11, 35%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": null,
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "IU Indy Jaguars",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "IU Indy Jaguars",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "IU Indy Jaguars",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "IU Indy Jaguars",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Robert Morris Colonials",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "IU Indy Jaguars",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "IU Indy Jaguars",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Eastern Michigan Eagles (H) vs Massachusetts Minutemen (A)",
+        "team_home": "Eastern Michigan Eagles",
+        "team_away": "Massachusetts Minutemen",
+        "line": "EMU -2.5",
+        "favorite": "Eastern Michigan Eagles -fav",
+        "final": "Eastern Michigan Eagles 68, Massachusetts Minutemen 64",
+        "cover": "Eastern Michigan Eagles",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:15:08-05:00",
+        "score": {
+          "value": 40.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ (234-288, 45%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:15:09-0500",
+            "n": 13,
+            "sp": -2,
+            "best_h": -1.5,
+            "best_a": 2.5,
+            "tot": 135,
+            "pin_sp": -2,
+            "pin_h": -104,
+            "pin_a": -112,
+            "pin_tot": 135,
+            "pin_ml": [
+              -126,
+              108
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Massachusetts Minutemen",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Massachusetts Minutemen",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Massachusetts Minutemen",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Massachusetts Minutemen",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Eastern Michigan Eagles",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Massachusetts Minutemen",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Massachusetts Minutemen",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Georgetown Hoyas (H) vs UMass Lowell River Hawks (A)",
+        "team_home": "Georgetown Hoyas",
+        "team_away": "UMass Lowell River Hawks",
+        "line": "GTWN -19.5",
+        "favorite": "Georgetown Hoyas -fav",
+        "final": "Georgetown Hoyas 93, UMass Lowell River Hawks 82",
+        "cover": "UMass Lowell River Hawks",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:15:08-05:00",
+        "score": {
+          "value": 17.31,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus (393-419, 48%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:30:39-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:15:09-0500",
+            "n": 9,
+            "sp": -19,
+            "best_h": -18.5,
+            "best_a": 19.5,
+            "tot": 148.5,
+            "pin_sp": -19,
+            "pin_h": -110,
+            "pin_a": -106,
+            "pin_tot": 148.5
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Georgetown Hoyas",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "UMass Lowell River Hawks",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "UMass Lowell River Hawks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "UMass Lowell River Hawks",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Georgetown Hoyas",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "UMass Lowell River Hawks",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "UMass Lowell River Hawks",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "UMass Lowell River Hawks",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Eastern Kentucky Colonels (H) vs UT Martin Skyhawks (A)",
+        "team_home": "Eastern Kentucky Colonels",
+        "team_away": "UT Martin Skyhawks",
+        "line": "UTM -3.5",
+        "favorite": "UT Martin Skyhawks -fav",
+        "final": "Eastern Kentucky Colonels 67, UT Martin Skyhawks 72",
+        "cover": "UT Martin Skyhawks",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 27.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 100%+ &middot; Consensus on the favorite (6-11, 35%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 12,
+            "sp": 4.0,
+            "best_h": 4,
+            "best_a": -3.5,
+            "tot": 147.5,
+            "pin_sp": 4,
+            "pin_h": -106,
+            "pin_a": -110,
+            "pin_tot": 147,
+            "pin_ml": [
+              157,
+              -186
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "UT Martin Skyhawks",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "UT Martin Skyhawks",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "UT Martin Skyhawks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "UT Martin Skyhawks",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Eastern Kentucky Colonels",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "UT Martin Skyhawks",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Eastern Kentucky Colonels",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "UT Martin Skyhawks",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Indiana State Sycamores (H) vs SIU Edwardsville Cougars (A)",
+        "team_home": "Indiana State Sycamores",
+        "team_away": "SIU Edwardsville Cougars",
+        "line": "INST -4.5",
+        "favorite": "Indiana State Sycamores -fav",
+        "final": "Indiana State Sycamores 69, SIU Edwardsville Cougars 55",
+        "cover": "Indiana State Sycamores",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 34.35,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Line move with consensus (190-153, 55%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (138-189, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0041,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 7,
+            "sp": -4.5,
+            "best_h": -4.5,
+            "best_a": 5.5,
+            "tot": 137.5,
+            "pin_sp": -5,
+            "pin_h": -100,
+            "pin_a": -117,
+            "pin_tot": 137.5,
+            "pin_ml": [
+              -191,
+              161
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Indiana State Sycamores",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Indiana State Sycamores",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "SIU Edwardsville Cougars",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Indiana State Sycamores",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Indiana State Sycamores",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Indiana State Sycamores",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "SIU Edwardsville Cougars",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "South Carolina State Bulldogs (H) vs Winthrop Eagles (A)",
+        "team_home": "South Carolina State Bulldogs",
+        "team_away": "Winthrop Eagles",
+        "line": "WIN -1.5",
+        "favorite": "Winthrop Eagles -fav",
+        "final": "South Carolina State Bulldogs 80, Winthrop Eagles 81",
+        "cover": "South Carolina State Bulldogs",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 43.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "3 of 3 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move with consensus &middot; Confidence 100%+ &middot; Consensus on the underdog (14-19, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": 1.5,
+            "best_h": 1.5,
+            "best_a": 0,
+            "tot": 158.5,
+            "pin_sp": 1,
+            "pin_h": -105,
+            "pin_a": -111,
+            "pin_tot": 158.5,
+            "pin_ml": [
+              101,
+              -117
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "South Carolina State Bulldogs",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "South Carolina State Bulldogs",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "South Carolina State Bulldogs",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "South Carolina State Bulldogs",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "South Carolina State Bulldogs",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Manhattan Jaspers (H) vs Saint Peter's Peacocks (A)",
+        "team_home": "Manhattan Jaspers",
+        "team_away": "Saint Peter's Peacocks",
+        "line": "MAN -4.5",
+        "favorite": "Manhattan Jaspers -fav",
+        "final": "Manhattan Jaspers 72, Saint Peter's Peacocks 79",
+        "cover": "Saint Peter's Peacocks",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 9.31,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet (101-117, 46%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 7,
+            "sp": -3.5,
+            "best_h": -2.5,
+            "best_a": 3.5,
+            "tot": 129.5,
+            "pin_sp": -3.5,
+            "pin_h": -101,
+            "pin_a": -115,
+            "pin_tot": 129.5,
+            "pin_ml": [
+              -154,
+              131
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Manhattan Jaspers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Saint Peter's Peacocks",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Saint Peter's Peacocks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Manhattan Jaspers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Saint Peter's Peacocks",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Saint Peter's Peacocks",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Saint Peter's Peacocks",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Florida International Panthers (H) vs Florida Atlantic Owls (A)",
+        "team_home": "Florida International Panthers",
+        "team_away": "Florida Atlantic Owls",
+        "line": "FIU -1.5",
+        "favorite": "Florida International Panthers -fav",
+        "final": "Florida International Panthers 83, Florida Atlantic Owls 97",
+        "cover": "Florida Atlantic Owls",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 9.31,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet (101-117, 46%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": -1.5,
+            "best_h": -1,
+            "best_a": 1.5,
+            "tot": 164.5,
+            "pin_sp": -1.5,
+            "pin_h": -101,
+            "pin_a": -116,
+            "pin_tot": 164.5,
+            "pin_ml": [
+              -111,
+              -105
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Florida International Panthers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Florida Atlantic Owls",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Florida Atlantic Owls",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Florida Atlantic Owls",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Florida International Panthers",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Florida Atlantic Owls",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Illinois Chicago Flames (H) vs Valparaiso Beacons (A)",
+        "team_home": "Illinois Chicago Flames",
+        "team_away": "Valparaiso Beacons",
+        "line": "UIC -4.5",
+        "favorite": "Illinois Chicago Flames -fav",
+        "final": "Illinois Chicago Flames 79, Valparaiso Beacons 70",
+        "cover": "Illinois Chicago Flames",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 43.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move with consensus &middot; Confidence 100%+ &middot; Consensus on the underdog (14-19, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": null,
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Valparaiso Beacons",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Valparaiso Beacons",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Valparaiso Beacons",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Valparaiso Beacons",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Valparaiso Beacons",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Valparaiso Beacons",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Queens Royals (H) vs Coastal Carolina Chanticleers (A)",
+        "team_home": "Queens Royals",
+        "team_away": "Coastal Carolina Chanticleers",
+        "line": "QUC -4.5",
+        "favorite": "Queens Royals -fav",
+        "final": "Queens Royals 86, Coastal Carolina Chanticleers 62",
+        "cover": "Queens Royals",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 34.35,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Line move with consensus (190-153, 55%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (138-189, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0041,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": -4.5,
+            "best_h": -4.5,
+            "best_a": 5.5,
+            "tot": 158,
+            "pin_sp": -4.5,
+            "pin_h": -115,
+            "pin_a": -101,
+            "pin_tot": 158,
+            "pin_ml": [
+              -209,
+              176
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Queens Royals",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Queens Royals",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Coastal Carolina Chanticleers",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Queens Royals",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Queens Royals",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Queens Royals",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Cincinnati Bearcats (H) vs Monmouth Hawks (A)",
+        "team_home": "Cincinnati Bearcats",
+        "team_away": "Monmouth Hawks",
+        "line": "CIN -24.5",
+        "favorite": "Cincinnati Bearcats -fav",
+        "final": "Cincinnati Bearcats 75, Monmouth Hawks 53",
+        "cover": "Monmouth Hawks",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 26.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 75%+ &middot; Consensus on the favorite (37-57, 39%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 11,
+            "sp": -25.5,
+            "best_h": -25,
+            "best_a": 25.5,
+            "tot": 147.5,
+            "pin_sp": -25.5,
+            "pin_h": -100,
+            "pin_a": -117,
+            "pin_tot": 148
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Cincinnati Bearcats",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Cincinnati Bearcats",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Monmouth Hawks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Cincinnati Bearcats",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Cincinnati Bearcats",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Cincinnati Bearcats",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Monmouth Hawks",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Dayton Flyers (H) vs Loyola Maryland Greyhounds (A)",
+        "team_home": "Dayton Flyers",
+        "team_away": "Loyola Maryland Greyhounds",
+        "line": "DAY -23.5",
+        "favorite": "Dayton Flyers -fav",
+        "final": "Dayton Flyers 87, Loyola Maryland Greyhounds 43",
+        "cover": "Dayton Flyers",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 43.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "3 of 3 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move with consensus &middot; Confidence 100%+ &middot; Consensus on the underdog (14-19, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 8,
+            "sp": -22.75,
+            "best_h": -22.5,
+            "best_a": 23.5,
+            "tot": 139.5,
+            "pin_sp": -23,
+            "pin_h": -101,
+            "pin_a": -116,
+            "pin_tot": 139.5
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Loyola Maryland Greyhounds",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Loyola Maryland Greyhounds",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Loyola Maryland Greyhounds",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Loyola Maryland Greyhounds",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Loyola Maryland Greyhounds",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "South Carolina Upstate Spartans (H) vs Georgia Southern Eagles (A)",
+        "team_home": "South Carolina Upstate Spartans",
+        "team_away": "Georgia Southern Eagles",
+        "line": "GASO -4.5",
+        "favorite": "Georgia Southern Eagles -fav",
+        "final": "South Carolina Upstate Spartans 88, Georgia Southern Eagles 81",
+        "cover": "South Carolina Upstate Spartans",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": 3.5,
+            "best_h": 4.5,
+            "best_a": -3.5,
+            "tot": 155.5,
+            "pin_sp": 4,
+            "pin_h": -116,
+            "pin_a": -101,
+            "pin_tot": 154.5,
+            "pin_ml": [
+              138,
+              -162
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Georgia Southern Eagles",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "South Carolina Upstate Spartans",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "South Carolina Upstate Spartans",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Georgia Southern Eagles",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "South Carolina Upstate Spartans",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Delaware Blue Hens (H) vs Bucknell Bison (A)",
+        "team_home": "Delaware Blue Hens",
+        "team_away": "Bucknell Bison",
+        "line": "DEL -6.5",
+        "favorite": "Delaware Blue Hens -fav",
+        "final": "Delaware Blue Hens 79, Bucknell Bison 54",
+        "cover": "Delaware Blue Hens",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 18.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": null,
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Delaware Blue Hens",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Delaware Blue Hens",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Bucknell Bison",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Delaware Blue Hens",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Bucknell Bison",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Delaware Blue Hens",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Delaware Blue Hens",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Bucknell Bison",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "NJIT Highlanders (H) vs Navy Midshipmen (A)",
+        "team_home": "NJIT Highlanders",
+        "team_away": "Navy Midshipmen",
+        "line": "NAVY -1.5",
+        "favorite": "Navy Midshipmen -fav",
+        "final": "NJIT Highlanders 74, Navy Midshipmen 58",
+        "cover": "NJIT Highlanders",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 18.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 4,
+            "sp": -1.5,
+            "best_h": -1.5,
+            "best_a": 2.5,
+            "tot": 132.5
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Navy Midshipmen",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Navy Midshipmen",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Navy Midshipmen",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "NJIT Highlanders",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "NJIT Highlanders",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Navy Midshipmen",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Navy Midshipmen",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "NJIT Highlanders",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Marshall Thundering Herd (H) vs UNC Wilmington Seahawks (A)",
+        "team_home": "Marshall Thundering Herd",
+        "team_away": "UNC Wilmington Seahawks",
+        "line": "UNCW -3.5",
+        "favorite": "UNC Wilmington Seahawks -fav",
+        "final": "Marshall Thundering Herd 75, UNC Wilmington Seahawks 86",
+        "cover": "UNC Wilmington Seahawks",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 26.56,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 75%+ (66-83, 44%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": 2.5,
+            "best_h": 3,
+            "best_a": -2.5,
+            "tot": 156,
+            "pin_sp": 3,
+            "pin_h": -118,
+            "pin_a": 101,
+            "pin_tot": 156.5,
+            "pin_ml": [
+              120,
+              -141
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "UNC Wilmington Seahawks",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Marshall Thundering Herd",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Marshall Thundering Herd",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Marshall Thundering Herd",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Marshall Thundering Herd",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Marshall Thundering Herd",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Northeastern Huskies (H) vs Holy Cross Crusaders (A)",
+        "team_home": "Northeastern Huskies",
+        "team_away": "Holy Cross Crusaders",
+        "line": "NE -15.5",
+        "favorite": "Northeastern Huskies -fav",
+        "final": "Northeastern Huskies 89, Holy Cross Crusaders 54",
+        "cover": "Northeastern Huskies",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 24.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": -14.5,
+            "best_h": -14,
+            "best_a": 14.5,
+            "tot": 154.5,
+            "pin_sp": -14,
+            "pin_h": -114,
+            "pin_a": -102,
+            "pin_tot": 154.5,
+            "pin_ml": [
+              -1306,
+              812
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Northeastern Huskies",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Northeastern Huskies",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Holy Cross Crusaders",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Northeastern Huskies",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Northeastern Huskies",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Holy Cross Crusaders",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Northeastern Huskies",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Holy Cross Crusaders",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Longwood Lancers (H) vs Campbell Fighting Camels (A)",
+        "team_home": "Longwood Lancers",
+        "team_away": "Campbell Fighting Camels",
+        "line": "CAM -1.5",
+        "favorite": "Campbell Fighting Camels -fav",
+        "final": "Longwood Lancers 79, Campbell Fighting Camels 76",
+        "cover": "Longwood Lancers",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 1.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Consensus on the favorite (88-130, 40%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": -1.5,
+            "best_h": -1,
+            "best_a": 1.5,
+            "tot": 155.5,
+            "pin_sp": -1.5,
+            "pin_h": -101,
+            "pin_a": -115,
+            "pin_tot": 156,
+            "pin_ml": [
+              -113,
+              -104
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Campbell Fighting Camels",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Longwood Lancers",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Longwood Lancers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Campbell Fighting Camels",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Campbell Fighting Camels",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Longwood Lancers",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Campbell Fighting Camels",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Campbell Fighting Camels",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Longwood Lancers",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Davidson Wildcats (H) vs Dartmouth Big Green (A)",
+        "team_home": "Davidson Wildcats",
+        "team_away": "Dartmouth Big Green",
+        "line": "DAV -14.5",
+        "favorite": "Davidson Wildcats -fav",
+        "final": "Davidson Wildcats 74, Dartmouth Big Green 59",
+        "cover": "Davidson Wildcats",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 34.35,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Line move with consensus (190-153, 55%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (138-189, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0041,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -14.5,
+            "best_h": -13.5,
+            "best_a": 14.5,
+            "tot": 139.5,
+            "pin_sp": -14.5,
+            "pin_h": 100,
+            "pin_a": -117,
+            "pin_tot": 140,
+            "pin_ml": [
+              -1300,
+              810
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Davidson Wildcats",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Davidson Wildcats",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Dartmouth Big Green",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Davidson Wildcats",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Davidson Wildcats",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Davidson Wildcats",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "High Point Panthers (H) vs George Mason Patriots (A)",
+        "team_home": "High Point Panthers",
+        "team_away": "George Mason Patriots",
+        "line": "HPU -4.5",
+        "favorite": "High Point Panthers -fav",
+        "final": "High Point Panthers 72, George Mason Patriots 49",
+        "cover": "High Point Panthers",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 35.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 100%+ (58-75, 44%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": -4,
+            "best_h": -3.5,
+            "best_a": 4.5,
+            "tot": 145,
+            "pin_sp": -4,
+            "pin_h": -111,
+            "pin_a": -105,
+            "pin_tot": 145,
+            "pin_ml": [
+              -179,
+              152
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "George Mason Patriots",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "George Mason Patriots",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "George Mason Patriots",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "George Mason Patriots",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "George Mason Patriots",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "High Point Panthers",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "George Mason Patriots",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Long Island Sharks (H) vs Cornell Big Red (A)",
+        "team_home": "Long Island Sharks",
+        "team_away": "Cornell Big Red",
+        "line": "COR -2.5",
+        "favorite": "Cornell Big Red -fav",
+        "final": "Long Island Sharks 81, Cornell Big Red 92",
+        "cover": "Cornell Big Red",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 32.0,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 75%+ &middot; Consensus on the favorite (37-57, 39%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 7,
+            "sp": -1.5,
+            "best_h": 1.5,
+            "best_a": 1.5,
+            "tot": 159.5
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Cornell Big Red",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Cornell Big Red",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Cornell Big Red",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Cornell Big Red",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Long Island Sharks",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Cornell Big Red",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Cornell Big Red",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Long Island Sharks",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Cleveland State Vikings (H) vs Youngstown State Penguins (A)",
+        "team_home": "Cleveland State Vikings",
+        "team_away": "Youngstown State Penguins",
+        "line": "CLE -1.5",
+        "favorite": "Cleveland State Vikings -fav",
+        "final": "Cleveland State Vikings 77, Youngstown State Penguins 87",
+        "cover": "Youngstown State Penguins",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 9.31,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet (101-117, 46%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -1.5,
+            "best_h": -1,
+            "best_a": 1.5,
+            "tot": 145.5,
+            "pin_sp": -1.5,
+            "pin_h": -106,
+            "pin_a": -110,
+            "pin_tot": 145,
+            "pin_ml": [
+              -117,
+              100
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Youngstown State Penguins",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Youngstown State Penguins",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Youngstown State Penguins",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Cleveland State Vikings",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Cleveland State Vikings",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Youngstown State Penguins",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Youngstown State Penguins",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Cleveland State Vikings",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Purdue Fort Wayne Mastodons (H) vs Detroit Mercy Titans (A)",
+        "team_home": "Purdue Fort Wayne Mastodons",
+        "team_away": "Detroit Mercy Titans",
+        "line": "PFW -12.5",
+        "favorite": "Purdue Fort Wayne Mastodons -fav",
+        "final": "Purdue Fort Wayne Mastodons 58, Detroit Mercy Titans 65",
+        "cover": "Detroit Mercy Titans",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 1.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Consensus on the favorite (88-130, 40%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -11.5,
+            "best_h": -10.5,
+            "best_a": 11.5,
+            "tot": 155.5,
+            "pin_sp": -11.5,
+            "pin_h": -102,
+            "pin_a": -114,
+            "pin_tot": 155,
+            "pin_ml": [
+              -691,
+              507
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Purdue Fort Wayne Mastodons",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Purdue Fort Wayne Mastodons",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Detroit Mercy Titans",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Purdue Fort Wayne Mastodons",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Detroit Mercy Titans",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Detroit Mercy Titans",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Purdue Fort Wayne Mastodons",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Oakland Golden Grizzlies (H) vs Northern Kentucky Norse (A)",
+        "team_home": "Oakland Golden Grizzlies",
+        "team_away": "Northern Kentucky Norse",
+        "line": "OAK -6.5",
+        "favorite": "Oakland Golden Grizzlies -fav",
+        "final": "Oakland Golden Grizzlies 75, Northern Kentucky Norse 84",
+        "cover": "Northern Kentucky Norse",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 32.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 75%+ (66-83, 44%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -6.5,
+            "best_h": -6,
+            "best_a": 6.5,
+            "tot": 149.5,
+            "pin_sp": -6,
+            "pin_h": -115,
+            "pin_a": -102,
+            "pin_tot": 149,
+            "pin_ml": [
+              -266,
+              221
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Northern Kentucky Norse",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Northern Kentucky Norse",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Northern Kentucky Norse",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Oakland Golden Grizzlies",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Northern Kentucky Norse",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Northern Kentucky Norse",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Lamar Cardinals (H) vs UL Monroe Warhawks (A)",
+        "team_home": "Lamar Cardinals",
+        "team_away": "UL Monroe Warhawks",
+        "line": "LAM -15.5",
+        "favorite": "Lamar Cardinals -fav",
+        "final": "Lamar Cardinals 95, UL Monroe Warhawks 78",
+        "cover": "Lamar Cardinals",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 40.1,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Line move with consensus (190-153, 55%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (138-189, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0041,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 8,
+            "sp": -16.75,
+            "best_h": -16.5,
+            "best_a": 17.5,
+            "tot": 163.0
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Lamar Cardinals",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Lamar Cardinals",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "UL Monroe Warhawks",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Lamar Cardinals",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Lamar Cardinals",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Lamar Cardinals",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Lamar Cardinals",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Maryland Terrapins (H) vs American Eagles (A)",
+        "team_home": "Maryland Terrapins",
+        "team_away": "American Eagles",
+        "line": "MD -18.5",
+        "favorite": "Maryland Terrapins -fav",
+        "final": "Maryland Terrapins 89, American Eagles 81",
+        "cover": "American Eagles",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 40.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ (234-288, 45%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": null,
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "American Eagles",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "American Eagles",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "American Eagles",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "American Eagles",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Maryland Terrapins",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "American Eagles",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "American Eagles",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Maryland Terrapins",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "PUSH",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Ohio Bobcats (H) vs Toledo Rockets (A)",
+        "team_home": "Ohio Bobcats",
+        "team_away": "Toledo Rockets",
+        "line": "OHIO -3.5",
+        "favorite": "Ohio Bobcats -fav",
+        "final": "Ohio Bobcats 82, Toledo Rockets 85",
+        "cover": "Toledo Rockets",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 19.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (strong money gap, 16 pts)"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Consensus on the favorite (117-167, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 1.0,
+            "tier": 0.5,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -2.5,
+            "best_h": -2,
+            "best_a": 2.5,
+            "tot": 159.5,
+            "pin_sp": -2.5,
+            "pin_h": -112,
+            "pin_a": -104,
+            "pin_tot": 160.5,
+            "pin_ml": [
+              -141,
+              121
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Ohio Bobcats",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Ohio Bobcats",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Toledo Rockets",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Toledo Rockets",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Ohio Bobcats",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Toledo Rockets",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Ohio Bobcats",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Ohio Bobcats",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Ohio Bobcats",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Western Michigan Broncos (H) vs Buffalo Bulls (A)",
+        "team_home": "Western Michigan Broncos",
+        "team_away": "Buffalo Bulls",
+        "line": "WMU -7.5",
+        "favorite": "Western Michigan Broncos -fav",
+        "final": "Western Michigan Broncos 75, Buffalo Bulls 64",
+        "cover": "Western Michigan Broncos",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 24.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -6.5,
+            "best_h": -6,
+            "best_a": 6.5,
+            "tot": 145.5,
+            "pin_sp": -6,
+            "pin_h": -114,
+            "pin_a": -102,
+            "pin_tot": 146,
+            "pin_ml": [
+              -297,
+              244
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Western Michigan Broncos",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Western Michigan Broncos",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Buffalo Bulls",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Western Michigan Broncos",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Western Michigan Broncos",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Buffalo Bulls",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Western Michigan Broncos",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Kent State Golden Flashes (H) vs Bowling Green Falcons (A)",
+        "team_home": "Kent State Golden Flashes",
+        "team_away": "Bowling Green Falcons",
+        "line": "KENT -3.5",
+        "favorite": "Kent State Golden Flashes -fav",
+        "final": "Kent State Golden Flashes 82, Bowling Green Falcons 74",
+        "cover": "Kent State Golden Flashes",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 35.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "5 of 5 models back it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 100%+ (58-75, 44%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -3.5,
+            "best_h": -3.5,
+            "best_a": 4,
+            "tot": 145,
+            "pin_sp": -3.5,
+            "pin_h": -116,
+            "pin_a": -101,
+            "pin_tot": 145.5,
+            "pin_ml": [
+              -180,
+              152
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Bowling Green Falcons",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Bowling Green Falcons",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Bowling Green Falcons",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Bowling Green Falcons",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Bowling Green Falcons",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Bowling Green Falcons",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Bowling Green Falcons",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Miami (OH) RedHawks (H) vs Central Michigan Chippewas (A)",
+        "team_home": "Miami (OH) RedHawks",
+        "team_away": "Central Michigan Chippewas",
+        "line": "M-OH -13.5",
+        "favorite": "Miami (OH) RedHawks -fav",
+        "final": "Miami (OH) RedHawks 93, Central Michigan Chippewas 83",
+        "cover": "Central Michigan Chippewas",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 12,
+            "sp": -13.0,
+            "best_h": -13,
+            "best_a": 13.5,
+            "tot": 156.5,
+            "pin_sp": -13,
+            "pin_h": -105,
+            "pin_a": -112,
+            "pin_tot": 156.5,
+            "pin_ml": [
+              -997,
+              671
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Miami (OH) RedHawks",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Miami (OH) RedHawks",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Central Michigan Chippewas",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Central Michigan Chippewas",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Akron Zips (H) vs Ball State Cardinals (A)",
+        "team_home": "Akron Zips",
+        "team_away": "Ball State Cardinals",
+        "line": "AKR -12.5",
+        "favorite": "Akron Zips -fav",
+        "final": "Akron Zips 71, Ball State Cardinals 53",
+        "cover": "Akron Zips",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 13.63,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Sharps against consensus &middot; Confidence 80%+ (23-9, 72%, Wilson 55%)"
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Consensus on the favorite (117-167, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.185,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 13,
+            "sp": -12.5,
+            "best_h": -12,
+            "best_a": 12.5,
+            "tot": 138.5,
+            "pin_sp": -12.5,
+            "pin_h": -104,
+            "pin_a": -112,
+            "pin_tot": 138.5,
+            "pin_ml": [
+              -834,
+              587
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Akron Zips",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Akron Zips",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Ball State Cardinals",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Akron Zips",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Akron Zips",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Ball State Cardinals",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Akron Zips",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Ball State Cardinals",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Ball State Cardinals",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Xavier Musketeers (H) vs Texas Southern Tigers (A)",
+        "team_home": "Xavier Musketeers",
+        "team_away": "Texas Southern Tigers",
+        "line": "XAV -36.5",
+        "favorite": "Xavier Musketeers -fav",
+        "final": "Xavier Musketeers 96, Texas Southern Tigers 68",
+        "cover": "Texas Southern Tigers",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 24.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-12-01T20:45:14-0500",
+            "n": 1,
+            "sp": -36.5,
+            "best_h": -36.5,
+            "best_a": 36.5,
+            "tot": 156.5
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": -36,
+            "best_h": -35.5,
+            "best_a": 36.5,
+            "tot": 157.5,
+            "pin_sp": -36.5,
+            "pin_h": -100,
+            "pin_a": -116,
+            "pin_tot": 158.5
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Xavier Musketeers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Xavier Musketeers",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Texas Southern Tigers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Xavier Musketeers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Xavier Musketeers",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Texas Southern Tigers",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Xavier Musketeers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Butler Bulldogs (H) vs Presbyterian Blue Hose (A)",
+        "team_home": "Butler Bulldogs",
+        "team_away": "Presbyterian Blue Hose",
+        "line": "BTLR -19.5",
+        "favorite": "Butler Bulldogs -fav",
+        "final": "Butler Bulldogs 74, Presbyterian Blue Hose 70",
+        "cover": "Presbyterian Blue Hose",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T18:45:09-05:00",
+        "score": {
+          "value": 18.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T18:45:10-0500",
+            "n": 9,
+            "sp": -18.5,
+            "best_h": -17.5,
+            "best_a": 18.5,
+            "tot": 151.5,
+            "pin_sp": -18.5,
+            "pin_h": -108,
+            "pin_a": -108,
+            "pin_tot": 153
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Butler Bulldogs",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Butler Bulldogs",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Presbyterian Blue Hose",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Butler Bulldogs",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Presbyterian Blue Hose",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Butler Bulldogs",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Butler Bulldogs",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Virginia Cavaliers (H) vs Kentucky Wildcats (A)",
+        "team_home": "Virginia Cavaliers",
+        "team_away": "Kentucky Wildcats",
+        "line": "UVA -13.5",
+        "favorite": "Virginia Cavaliers -fav",
+        "final": "Virginia Cavaliers 73, Kentucky Wildcats 76",
+        "cover": "Kentucky Wildcats",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:00:15-05:00",
+        "score": {
+          "value": 18.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:00:16-0500",
+            "n": 13,
+            "sp": -13,
+            "best_h": -12.5,
+            "best_a": 13.5,
+            "tot": 155,
+            "pin_sp": -13,
+            "pin_h": -107,
+            "pin_a": -109,
+            "pin_tot": 155,
+            "pin_ml": [
+              -952,
+              649
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Virginia Cavaliers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Virginia Cavaliers",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Kentucky Wildcats",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Virginia Cavaliers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Kentucky Wildcats",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Virginia Cavaliers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Kentucky Wildcats",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "PUSH",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Notre Dame Fighting Irish (H) vs Vanderbilt Commodores (A)",
+        "team_home": "Notre Dame Fighting Irish",
+        "team_away": "Vanderbilt Commodores",
+        "line": "VAN -6.5",
+        "favorite": "Vanderbilt Commodores -fav",
+        "final": "Notre Dame Fighting Irish 67, Vanderbilt Commodores 82",
+        "cover": "Vanderbilt Commodores",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:00:15-05:00",
+        "score": {
+          "value": 4.83,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Sharps against consensus &middot; Confidence 75%+ (42-24, 64%, Wilson 52%)"
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Consensus on the favorite (117-167, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0632,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T19:30:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:00:16-0500",
+            "n": 13,
+            "sp": 5.5,
+            "best_h": 5.5,
+            "best_a": -5,
+            "tot": 152.5,
+            "pin_sp": 5.5,
+            "pin_h": -108,
+            "pin_a": -108,
+            "pin_tot": 152,
+            "pin_ml": [
+              201,
+              -240
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Vanderbilt Commodores",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Vanderbilt Commodores",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Notre Dame Fighting Irish",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Vanderbilt Commodores",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Notre Dame Fighting Irish",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Vanderbilt Commodores",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Notre Dame Fighting Irish",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Notre Dame Fighting Irish",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "UAB Blazers (H) vs Samford Bulldogs (A)",
+        "team_home": "UAB Blazers",
+        "team_away": "Samford Bulldogs",
+        "line": "UAB -5.5",
+        "favorite": "UAB Blazers -fav",
+        "final": "UAB Blazers 83, Samford Bulldogs 85",
+        "cover": "Samford Bulldogs",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:15:11-05:00",
+        "score": {
+          "value": 26.2,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Sharps against consensus &middot; Confidence 80%+ &middot; Consensus on the underdog (16-2, 89%, Wilson 67%)"
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Confidence 75%+ (117-146, 44%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.688,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:15:12-0500",
+            "n": 13,
+            "sp": -5,
+            "best_h": -5,
+            "best_a": 5.5,
+            "tot": 159,
+            "pin_sp": -5,
+            "pin_h": -112,
+            "pin_a": -104,
+            "pin_tot": 159,
+            "pin_ml": [
+              -224,
+              188
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Samford Bulldogs",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Samford Bulldogs",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Samford Bulldogs",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Samford Bulldogs",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "UAB Blazers",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "UAB Blazers",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Samford Bulldogs",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "UAB Blazers",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "UAB Blazers",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Morehead State Eagles (H) vs Bellarmine Knights (A)",
+        "team_home": "Morehead State Eagles",
+        "team_away": "Bellarmine Knights",
+        "line": "BELL -1.5",
+        "favorite": "Bellarmine Knights -fav",
+        "final": "Morehead State Eagles 51, Bellarmine Knights 58",
+        "cover": "Bellarmine Knights",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:30:12-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:30:13-0500",
+            "n": 9,
+            "sp": 1.5,
+            "best_h": 1.5,
+            "best_a": -1.5,
+            "tot": 142.5,
+            "pin_sp": 1.5,
+            "pin_h": -107,
+            "pin_a": -110,
+            "pin_tot": 142.5,
+            "pin_ml": [
+              103,
+              -120
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M2: Relevance": {
+            "pick": "Morehead State Eagles",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Bellarmine Knights",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Morehead State Eagles",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Bellarmine Knights",
+            "result": "WIN"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Bellarmine Knights",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "Bellarmine Knights",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Bellarmine Knights",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Houston Cougars (H) vs Central Arkansas Bears (A)",
+        "team_home": "Houston Cougars",
+        "team_away": "Central Arkansas Bears",
+        "line": "HOU -32.5",
+        "favorite": "Houston Cougars -fav",
+        "final": "Houston Cougars 77, Central Arkansas Bears 38",
+        "cover": "Houston Cougars",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-12-01T15:00:11-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 13,
+            "sp": -32.5,
+            "best_h": -32,
+            "best_a": 33,
+            "tot": 143,
+            "pin_sp": -32,
+            "pin_h": -111,
+            "pin_a": -105,
+            "pin_tot": 143
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Houston Cougars",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Houston Cougars",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Central Arkansas Bears",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Central Arkansas Bears",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Central Arkansas Bears",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Houston Cougars",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Texas State Bobcats (H) vs Louisiana Tech Bulldogs (A)",
+        "team_home": "Texas State Bobcats",
+        "team_away": "Louisiana Tech Bulldogs",
+        "line": "TXST -11.5",
+        "favorite": "Texas State Bobcats -fav",
+        "final": "Texas State Bobcats 82, Louisiana Tech Bulldogs 54",
+        "cover": "Texas State Bobcats",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": {
+          "value": -14.0,
+          "tier": "Conflicted",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Consensus on the favorite (117-167, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-12-01T07:20:03-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 13,
+            "sp": -9.5,
+            "best_h": -8.5,
+            "best_a": 10,
+            "tot": 139.5,
+            "pin_sp": -10,
+            "pin_h": -101,
+            "pin_a": -116,
+            "pin_tot": 139,
+            "pin_ml": [
+              -565,
+              430
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Texas State Bobcats",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Texas State Bobcats",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Texas State Bobcats",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Texas State Bobcats",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Eastern Illinois Panthers (H) vs Illinois State Redbirds (A)",
+        "team_home": "Eastern Illinois Panthers",
+        "team_away": "Illinois State Redbirds",
+        "line": "ILST -18.5",
+        "favorite": "Illinois State Redbirds -fav",
+        "final": "Eastern Illinois Panthers 57, Illinois State Redbirds 74",
+        "cover": "Eastern Illinois Panthers",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": {
+          "value": 40.1,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Line move with consensus (190-153, 55%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (138-189, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0041,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 13,
+            "sp": 18,
+            "best_h": 18.5,
+            "best_a": -17.5,
+            "tot": 140.5,
+            "pin_sp": 18,
+            "pin_h": -106,
+            "pin_a": -110,
+            "pin_tot": 140
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Illinois State Redbirds",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Illinois State Redbirds",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Eastern Illinois Panthers",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Illinois State Redbirds",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Illinois State Redbirds",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Illinois State Redbirds",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Illinois State Redbirds",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Charlotte 49ers (H) vs Charleston Cougars (A)",
+        "team_home": "Charlotte 49ers",
+        "team_away": "Charleston Cougars",
+        "line": "CLT -4.5",
+        "favorite": "Charlotte 49ers -fav",
+        "final": "Charlotte 49ers 75, Charleston Cougars 65",
+        "cover": "Charlotte 49ers",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 13,
+            "sp": -5,
+            "best_h": -4.5,
+            "best_a": 5,
+            "tot": 155,
+            "pin_sp": -4.5,
+            "pin_h": -115,
+            "pin_a": -101,
+            "pin_tot": 155,
+            "pin_ml": [
+              -195,
+              165
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Charlotte 49ers",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Charlotte 49ers",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Charleston Cougars",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Charleston Cougars",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Charleston Cougars",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Charleston Cougars",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Louisiana Ragin' Cajuns (H) vs Houston Christian Huskies (A)",
+        "team_home": "Louisiana Ragin' Cajuns",
+        "team_away": "Houston Christian Huskies",
+        "line": "UL -1.5",
+        "favorite": "Louisiana Ragin' Cajuns -fav",
+        "final": "Louisiana Ragin' Cajuns 63, Houston Christian Huskies 68",
+        "cover": "Houston Christian Huskies",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": {
+          "value": 24.31,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ (87-123, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-30T07:28:22-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 9,
+            "sp": -2,
+            "best_h": -1.5,
+            "best_a": 2.5,
+            "tot": 129.5,
+            "pin_sp": -2,
+            "pin_h": -103,
+            "pin_a": -113,
+            "pin_tot": 129.5,
+            "pin_ml": [
+              -124,
+              107
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Houston Christian Huskies",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Houston Christian Huskies",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Houston Christian Huskies",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Houston Christian Huskies",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Louisiana Ragin' Cajuns",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Louisiana Ragin' Cajuns",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Houston Christian Huskies",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Lipscomb Bisons (H) vs UNC Asheville Bulldogs (A)",
+        "team_home": "Lipscomb Bisons",
+        "team_away": "UNC Asheville Bulldogs",
+        "line": "LIP -6.5",
+        "favorite": "Lipscomb Bisons -fav",
+        "final": "Lipscomb Bisons 60, UNC Asheville Bulldogs 75",
+        "cover": "UNC Asheville Bulldogs",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-29T20:30:32-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 9,
+            "sp": -8.5,
+            "best_h": -8.5,
+            "best_a": 9.5,
+            "tot": 159.5,
+            "pin_sp": -8.5,
+            "pin_h": -110,
+            "pin_a": -106,
+            "pin_tot": 159,
+            "pin_ml": [
+              -392,
+              313
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "UNC Asheville Bulldogs",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Lipscomb Bisons",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "UNC Asheville Bulldogs",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Lipscomb Bisons",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Lipscomb Bisons",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Lipscomb Bisons",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Murray State Racers (H) vs Chicago State Cougars (A)",
+        "team_home": "Murray State Racers",
+        "team_away": "Chicago State Cougars",
+        "line": "MUR -26.5",
+        "favorite": "Murray State Racers -fav",
+        "final": "Murray State Racers 89, Chicago State Cougars 53",
+        "cover": "Murray State Racers",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 9,
+            "sp": -26.5,
+            "best_h": -26.5,
+            "best_a": 27.5,
+            "tot": 150,
+            "pin_sp": -26.5,
+            "pin_h": -116,
+            "pin_a": -101,
+            "pin_tot": 150
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Murray State Racers",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Murray State Racers",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Chicago State Cougars",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Chicago State Cougars",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Chicago State Cougars",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "Chicago State Cougars",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Chicago State Cougars",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Oklahoma State Cowboys (H) vs Grand Canyon Lopes (A)",
+        "team_home": "Oklahoma State Cowboys",
+        "team_away": "Grand Canyon Lopes",
+        "line": "OKST -5.5",
+        "favorite": "Oklahoma State Cowboys -fav",
+        "final": "Oklahoma State Cowboys 77, Grand Canyon Lopes 58",
+        "cover": "Oklahoma State Cowboys",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 13,
+            "sp": -5.5,
+            "best_h": -5,
+            "best_a": 5.5,
+            "tot": 163.5,
+            "pin_sp": -5.5,
+            "pin_h": -102,
+            "pin_a": -115,
+            "pin_tot": 163.5,
+            "pin_ml": [
+              -227,
+              190
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Oklahoma State Cowboys",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Grand Canyon Lopes",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Grand Canyon Lopes",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Oklahoma State Cowboys",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Grand Canyon Lopes",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Oklahoma State Cowboys",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Saint Louis Billikens (H) vs Arkansas-Pine Bluff Golden Lions (A)",
+        "team_home": "Saint Louis Billikens",
+        "team_away": "Arkansas-Pine Bluff Golden Lions",
+        "line": "SLU -41.5",
+        "favorite": "Saint Louis Billikens -fav",
+        "final": "Saint Louis Billikens 110, Arkansas-Pine Bluff Golden Lions 65",
+        "cover": "Saint Louis Billikens",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T19:45:09-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-12-01T20:30:13-0500",
+            "n": 1,
+            "sp": -44.5,
+            "best_h": -44.5,
+            "best_a": 44.5,
+            "tot": 163.5
+          },
+          "close": {
+            "t": "2026-12-02T19:45:11-0500",
+            "n": 9,
+            "sp": -44.5,
+            "best_h": -44.5,
+            "best_a": 45,
+            "tot": 161.5,
+            "pin_sp": -44.5,
+            "pin_h": -114,
+            "pin_a": -102,
+            "pin_tot": 162.5
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Saint Louis Billikens",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Saint Louis Billikens",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Arkansas-Pine Bluff Golden Lions",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M5: Rest": {
+            "pick": "Arkansas-Pine Bluff Golden Lions",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Nebraska Cornhuskers (H) vs Ohio State Buckeyes (A)",
+        "team_home": "Nebraska Cornhuskers",
+        "team_away": "Ohio State Buckeyes",
+        "line": "NEB -7.5",
+        "favorite": "Nebraska Cornhuskers -fav",
+        "final": "Nebraska Cornhuskers 75, Ohio State Buckeyes 85",
+        "cover": "Ohio State Buckeyes",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T20:15:09-05:00",
+        "score": {
+          "value": 1.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Consensus on the favorite (88-130, 40%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:30:39-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T20:15:11-0500",
+            "n": 13,
+            "sp": -7.5,
+            "best_h": -7,
+            "best_a": 8,
+            "tot": 151.5,
+            "pin_sp": -7,
+            "pin_h": -109,
+            "pin_a": -107,
+            "pin_tot": 152,
+            "pin_ml": [
+              -307,
+              252
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Nebraska Cornhuskers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Ohio State Buckeyes",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Ohio State Buckeyes",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Nebraska Cornhuskers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Nebraska Cornhuskers",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Ohio State Buckeyes",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Nebraska Cornhuskers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Ohio State Buckeyes",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Nebraska Cornhuskers",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Southern Miss Golden Eagles (H) vs Tulane Green Wave (A)",
+        "team_home": "Southern Miss Golden Eagles",
+        "team_away": "Tulane Green Wave",
+        "line": "USM -2.5",
+        "favorite": "Southern Miss Golden Eagles -fav",
+        "final": "Southern Miss Golden Eagles 84, Tulane Green Wave 94",
+        "cover": "Tulane Green Wave",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T20:15:09-05:00",
+        "score": {
+          "value": 18.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:00:35-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T20:15:11-0500",
+            "n": 13,
+            "sp": -2,
+            "best_h": -1.5,
+            "best_a": 2.5,
+            "tot": 149,
+            "pin_sp": -2.5,
+            "pin_h": -103,
+            "pin_a": -114,
+            "pin_tot": 149,
+            "pin_ml": [
+              -135,
+              115
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Southern Miss Golden Eagles",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Southern Miss Golden Eagles",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Tulane Green Wave",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Southern Miss Golden Eagles",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Tulane Green Wave",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Southern Miss Golden Eagles",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Southern Miss Golden Eagles",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Utah Utes (H) vs California Golden Bears (A)",
+        "team_home": "Utah Utes",
+        "team_away": "California Golden Bears",
+        "line": "UTAH -1.5",
+        "favorite": "Utah Utes -fav",
+        "final": "Utah Utes 74, California Golden Bears 78",
+        "cover": "California Golden Bears",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T20:45:10-05:00",
+        "score": {
+          "value": 61.31,
+          "tier": "Strong",
+          "star": true,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (extreme money gap, 28 pts)"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus (45-53, 46%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 1.0,
+            "tier": 1.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:30:39-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T20:45:11-0500",
+            "n": 13,
+            "sp": 1,
+            "best_h": 1.5,
+            "best_a": 1,
+            "tot": 141.5,
+            "pin_sp": 1,
+            "pin_h": -107,
+            "pin_a": -109,
+            "pin_tot": 141.5,
+            "pin_ml": [
+              -102,
+              -114
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "Utah Utes",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "California Golden Bears",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Wyoming Cowboys (H) vs Austin Peay Governors (A)",
+        "team_home": "Wyoming Cowboys",
+        "team_away": "Austin Peay Governors",
+        "line": "WYO -13.5",
+        "favorite": "Wyoming Cowboys -fav",
+        "final": "Wyoming Cowboys 93, Austin Peay Governors 67",
+        "cover": "Wyoming Cowboys",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T20:45:10-05:00",
+        "score": {
+          "value": 18.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (55-88, 38%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T23:47:48-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T20:45:11-0500",
+            "n": 13,
+            "sp": -14,
+            "best_h": -13.5,
+            "best_a": 14.5,
+            "tot": 149.5,
+            "pin_sp": -14,
+            "pin_h": -111,
+            "pin_a": -106,
+            "pin_tot": 149,
+            "pin_ml": [
+              -1164,
+              751
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Wyoming Cowboys",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Wyoming Cowboys",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Austin Peay Governors",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Wyoming Cowboys",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Austin Peay Governors",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Wyoming Cowboys",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "N/A",
+            "result": null
+          }
+        }
+      },
+      {
+        "game": "Miami Hurricanes (H) vs Alabama Crimson Tide (A)",
+        "team_home": "Miami Hurricanes",
+        "team_away": "Alabama Crimson Tide",
+        "line": "MIA -5.5",
+        "favorite": "Miami Hurricanes -fav",
+        "final": "Miami Hurricanes 101, Alabama Crimson Tide 68",
+        "cover": "Miami Hurricanes",
+        "status": null,
+        "confidence": "100%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T21:00:12-05:00",
+        "score": {
+          "value": 22.97,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 100%"
+            },
+            {
+              "t": "4 of 4 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Sharps against consensus &middot; Line move against consensus &middot; Confidence 100%+ (6-0, 100%, Wilson 61%)"
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Consensus on the favorite (117-167, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 1.0,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.4386,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": null,
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Miami Hurricanes",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Miami Hurricanes",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Miami Hurricanes",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Miami Hurricanes",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Alabama Crimson Tide",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Miami Hurricanes",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Alabama Crimson Tide",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Alabama Crimson Tide",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Texas A&M Aggies (H) vs Stanford Cardinal (A)",
+        "team_home": "Texas A&M Aggies",
+        "team_away": "Stanford Cardinal",
+        "line": "TA&M -11.5",
+        "favorite": "Texas A&M Aggies -fav",
+        "final": "Texas A&M Aggies 75, Stanford Cardinal 72",
+        "cover": "Stanford Cardinal",
+        "status": null,
+        "confidence": "60%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T21:00:12-05:00",
+        "score": {
+          "value": 1.0,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 60%"
+            },
+            {
+              "t": "3 of 5 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Consensus on the favorite (88-130, 40%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.3333,
+            "agree": 0.6,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T22:00:30-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T21:00:13-0500",
+            "n": 9,
+            "sp": -11.5,
+            "best_h": -10.5,
+            "best_a": 11.5,
+            "tot": 154.5,
+            "pin_sp": -11.5,
+            "pin_h": -103,
+            "pin_a": -113,
+            "pin_tot": 154.5,
+            "pin_ml": [
+              -665,
+              491
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Texas A&M Aggies",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Stanford Cardinal",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Stanford Cardinal",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Texas A&M Aggies",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "Texas A&M Aggies",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Stanford Cardinal",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Texas A&M Aggies",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Texas A&M Aggies",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Stanford Cardinal",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Mississippi State Bulldogs (H) vs Georgia Tech Yellow Jackets (A)",
+        "team_home": "Mississippi State Bulldogs",
+        "team_away": "Georgia Tech Yellow Jackets",
+        "line": "MSST -13.5",
+        "favorite": "Mississippi State Bulldogs -fav",
+        "final": "Mississippi State Bulldogs 90, Georgia Tech Yellow Jackets 80",
+        "cover": "Georgia Tech Yellow Jackets",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T21:00:12-05:00",
+        "score": {
+          "value": 34.35,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Line move with consensus (190-153, 55%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (138-189, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0041,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T21:30:39-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T21:00:13-0500",
+            "n": 13,
+            "sp": -14.5,
+            "best_h": -14.5,
+            "best_a": 15,
+            "tot": 158.5,
+            "pin_sp": -14.5,
+            "pin_h": -111,
+            "pin_a": -105,
+            "pin_tot": 158.5,
+            "pin_ml": [
+              -1231,
+              780
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Mississippi State Bulldogs",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Mississippi State Bulldogs",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Georgia Tech Yellow Jackets",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Mississippi State Bulldogs",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Mississippi State Bulldogs",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Mississippi State Bulldogs",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Georgia Tech Yellow Jackets",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "San Francisco Dons (H) vs UNLV Rebels (A)",
+        "team_home": "San Francisco Dons",
+        "team_away": "UNLV Rebels",
+        "line": "SF -1.5",
+        "favorite": "San Francisco Dons -fav",
+        "final": "San Francisco Dons 58, UNLV Rebels 75",
+        "cover": "UNLV Rebels",
+        "status": null,
+        "confidence": "67%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T21:45:11-05:00",
+        "score": {
+          "value": 40.31,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 67%"
+            },
+            {
+              "t": "2 of 3 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (lean money gap, 4 pts)"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: Sharps with consensus (45-53, 46%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.5667,
+            "agree": 0.6667,
+            "sharp": 1.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T22:30:29-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T21:45:13-0500",
+            "n": 13,
+            "sp": 1,
+            "best_h": 1.5,
+            "best_a": 1.5,
+            "tot": 152.5,
+            "pin_sp": 1,
+            "pin_h": -106,
+            "pin_a": -110,
+            "pin_tot": 152.5,
+            "pin_ml": [
+              -101,
+              -116
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "UNLV Rebels",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "San Francisco Dons",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "UNLV Rebels",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "UNLV Rebels",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "UNLV Rebels",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "UNLV Rebels",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "UNLV Rebels",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Santa Clara Broncos (H) vs Fresno State Bulldogs (A)",
+        "team_home": "Santa Clara Broncos",
+        "team_away": "Fresno State Bulldogs",
+        "line": "SCU -12.5",
+        "favorite": "Santa Clara Broncos -fav",
+        "final": "Santa Clara Broncos 101, Fresno State Bulldogs 76",
+        "cover": "Santa Clara Broncos",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T21:45:11-05:00",
+        "score": {
+          "value": 18.56,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Consensus on the underdog (196-157, 56%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Line move against consensus &middot; Confidence 75%+ (87-123, 41%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0123,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T22:30:29-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T21:45:13-0500",
+            "n": 13,
+            "sp": -12.5,
+            "best_h": -12.5,
+            "best_a": 13.5,
+            "tot": 161.5,
+            "pin_sp": -12.5,
+            "pin_h": -112,
+            "pin_a": -104,
+            "pin_tot": 161.5,
+            "pin_ml": [
+              -862,
+              602
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Santa Clara Broncos",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Fresno State Bulldogs",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Fresno State Bulldogs",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Fresno State Bulldogs",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Santa Clara Broncos",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Fresno State Bulldogs",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "N/A",
+            "result": null
+          },
+          "Sharp: DraftKings": {
+            "pick": "Fresno State Bulldogs",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Nevada Wolf Pack (H) vs Pacific Tigers (A)",
+        "team_home": "Nevada Wolf Pack",
+        "team_away": "Pacific Tigers",
+        "line": "NEV -11.5",
+        "favorite": "Nevada Wolf Pack -fav",
+        "final": "Nevada Wolf Pack 79, Pacific Tigers 64",
+        "cover": "Nevada Wolf Pack",
+        "status": null,
+        "confidence": "75%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T21:45:11-05:00",
+        "score": {
+          "value": 15.5,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 75%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a winning pattern: Sharps against consensus &middot; Consensus on the underdog (26-7, 79%, Wilson 62%)"
+            },
+            {
+              "t": "Fits a losing pattern: Line move against consensus &middot; Confidence 75%+ (117-146, 44%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8333,
+            "agree": 0.75,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.4899,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T22:30:29-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T21:45:13-0500",
+            "n": 12,
+            "sp": -12.0,
+            "best_h": -11.5,
+            "best_a": 12.5,
+            "tot": 140.5,
+            "pin_sp": -11.5,
+            "pin_h": -118,
+            "pin_a": 101,
+            "pin_tot": 140,
+            "pin_ml": [
+              -768,
+              551
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Nevada Wolf Pack",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Pacific Tigers",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Pacific Tigers",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Pacific Tigers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Nevada Wolf Pack",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Pacific Tigers",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Nevada Wolf Pack",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Nevada Wolf Pack",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "USC Trojans (H) vs Washington Huskies (A)",
+        "team_home": "USC Trojans",
+        "team_away": "Washington Huskies",
+        "line": "USC -14.5",
+        "favorite": "USC Trojans -fav",
+        "final": "USC Trojans 77, Washington Huskies 72",
+        "cover": "Washington Huskies",
+        "status": null,
+        "confidence": "80%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-02T22:15:09-05:00",
+        "score": {
+          "value": 40.1,
+          "tier": "Fair",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 80%"
+            },
+            {
+              "t": "4 of 5 models back it"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a winning pattern: Line move with consensus (190-153, 55%, Wilson 50%)"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (138-189, 42%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 1.0,
+            "agree": 0.8,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0041,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T23:47:48-0500",
+            "n": 1
+          },
+          "close": {
+            "t": "2026-12-02T22:15:11-0500",
+            "n": 13,
+            "sp": -14,
+            "best_h": -13.5,
+            "best_a": 14.5,
+            "tot": 150,
+            "pin_sp": -14,
+            "pin_h": -106,
+            "pin_a": -110,
+            "pin_tot": 150.5,
+            "pin_ml": [
+              -1246,
+              787
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "USC Trojans",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "USC Trojans",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Washington Huskies",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "USC Trojans",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "USC Trojans",
+            "result": "LOSS"
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "USC Trojans",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "USC Trojans",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Washington Huskies",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "USC Trojans",
+            "result": "LOSS"
+          }
+        }
+      }
+    ],
     "2026-12-01": [
       {
         "game": "West Georgia Wolves (H) vs Southern Indiana Screaming Eagles (A)",
