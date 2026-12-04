@@ -9726,6 +9726,284 @@
           "espn_away": "San Antonio Spurs"
         }
       ]
+    },
+    {
+      "time": "2026-12-04T17:30:07-05:00",
+      "games": [
+        {
+          "game": "Atlanta Hawks (H) vs Philadelphia 76ers (A)",
+          "spread": "PHI -1.5",
+          "favorite": "Philadelphia 76ers -fav",
+          "confidence": "50%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Philadelphia 76ers",
+            "M2: Relevance": "TAKE: Atlanta Hawks",
+            "M3: Efficiency": "TAKE: Atlanta Hawks",
+            "M4: ATS Trends": "TAKE: Philadelphia 76ers",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "PUSH",
+            "M8: Line Movement": "TAKE: Atlanta Hawks",
+            "CONSENSUS": "SPLIT",
+            "Sharp: Circa": "TAKE: Atlanta Hawks",
+            "Sharp: DraftKings": "TAKE: Atlanta Hawks"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 45,
+              "away": 61
+            },
+            "M2: Relevance": {
+              "home": 54.7292,
+              "away": 51.5386
+            },
+            "M3: Efficiency": {
+              "margin": 0.4
+            },
+            "M4: ATS Trends": {
+              "home": 3,
+              "away": 11
+            },
+            "M5: Rest": {
+              "home": 2,
+              "away": 2,
+              "home_last3": 2,
+              "away_last3": 2
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [],
+              "away_out": [],
+              "home_repl": [],
+              "away_repl": [],
+              "home_impact": 0.0,
+              "away_impact": 0.0,
+              "home_other": [
+                {
+                  "name": "Asa Newell",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "CJ McCollum",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Henri Veesaar",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Mouhamed Gueye",
+                  "status": "Out",
+                  "kind": "long"
+                }
+              ],
+              "away_other": [
+                {
+                  "name": "Ariel Hukporti",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Dean Wade",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Jaylen Brown",
+                  "status": "Out",
+                  "kind": "long"
+                }
+              ]
+            },
+            "M8: Line Movement": {
+              "open_home": 3.5,
+              "current_home": 1.5,
+              "delta": -2.0,
+              "crosses_key": false,
+              "size": 2.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": 1.5,
+                "last": 1.0,
+                "delta": -0.5
+              }
+            }
+          },
+          "team_home": "Atlanta Hawks",
+          "team_away": "Philadelphia 76ers",
+          "start": "2026-12-05T00:00Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 25.0,
+              "home_m": 94.0,
+              "away_b": 75.0,
+              "away_m": 6.0,
+              "line": "+1",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 24.0,
+              "home_m": 43.0,
+              "away_b": 76.0,
+              "away_m": 57.0,
+              "line": "+1.5",
+              "thin": false
+            }
+          },
+          "event_id": "401909450",
+          "espn_home": "Atlanta Hawks",
+          "espn_away": "Philadelphia 76ers"
+        },
+        {
+          "game": "Dallas Mavericks (H) vs San Antonio Spurs (A)",
+          "spread": "SA -8.5",
+          "favorite": "San Antonio Spurs -fav",
+          "confidence": "50%",
+          "picks": {
+            "M1: Normal Score": "TAKE: San Antonio Spurs",
+            "M2: Relevance": "TAKE: San Antonio Spurs",
+            "M3: Efficiency": "TAKE: Dallas Mavericks",
+            "M4: ATS Trends": "TAKE: Dallas Mavericks",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M7: Injury Edge": "PUSH",
+            "M8: Line Movement": "TAKE: Dallas Mavericks",
+            "CONSENSUS": "SPLIT",
+            "Sharp: Circa": "TAKE: San Antonio Spurs",
+            "Sharp: DraftKings": "TAKE: San Antonio Spurs"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 31,
+              "away": 74
+            },
+            "M2: Relevance": {
+              "home": 43.1627,
+              "away": 63.26
+            },
+            "M3: Efficiency": {
+              "margin": -5.4
+            },
+            "M4: ATS Trends": {
+              "home": 12,
+              "away": 0
+            },
+            "M5: Rest": {
+              "home": 2,
+              "away": 2,
+              "home_last3": 1,
+              "away_last3": 1
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: Injury Edge": {
+              "home_out": [],
+              "away_out": [],
+              "home_repl": [],
+              "away_repl": [],
+              "home_impact": 0.0,
+              "away_impact": 0.0,
+              "home_other": [
+                {
+                  "name": "Dereck Lively II",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Sergio de Larrea",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Tarik Biberovic",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Tobi Lawal",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Caleb Martin",
+                  "status": "Day to day",
+                  "kind": "bench"
+                },
+                {
+                  "name": "Marcus Sasser",
+                  "status": "Day to day",
+                  "kind": "bench"
+                }
+              ],
+              "away_other": [
+                {
+                  "name": "Jayden Quaintance",
+                  "status": "Out",
+                  "kind": "long"
+                },
+                {
+                  "name": "Tobias Harris",
+                  "status": "Out",
+                  "kind": "long"
+                }
+              ]
+            },
+            "M8: Line Movement": {
+              "open_home": 9.5,
+              "current_home": 8.5,
+              "delta": -1.0,
+              "crosses_key": false,
+              "size": 1.0,
+              "sources": [
+                "dk"
+              ],
+              "circa": {
+                "first": 8.0,
+                "last": 8.0,
+                "delta": 0.0
+              }
+            }
+          },
+          "team_home": "Dallas Mavericks",
+          "team_away": "San Antonio Spurs",
+          "start": "2026-12-05T02:30Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 50.0,
+              "home_m": 24.0,
+              "away_b": 50.0,
+              "away_m": 76.0,
+              "line": "+8",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 36.0,
+              "home_m": 18.0,
+              "away_b": 64.0,
+              "away_m": 82.0,
+              "line": "+8.5",
+              "thin": false
+            }
+          },
+          "event_id": "401909451",
+          "espn_home": "Dallas Mavericks",
+          "espn_away": "San Antonio Spurs"
+        }
+      ]
     }
   ]
 }
