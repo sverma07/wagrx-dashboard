@@ -6495,6 +6495,145 @@
           "locked_run": "2026-12-03T20:00:26-05:00"
         }
       ]
+    },
+    {
+      "time": "2026-12-03T20:45:07-05:00",
+      "games": [
+        {
+          "game": "Los Angeles Rams (H) vs Kansas City Chiefs (A)",
+          "spread": "KC -1.5",
+          "favorite": "Kansas City Chiefs -fav",
+          "confidence": "53%",
+          "picks": {
+            "M1: Normal Score": "TAKE: Kansas City Chiefs",
+            "M2: Relevance": "TAKE: Kansas City Chiefs",
+            "M3: Efficiency": "TAKE: Los Angeles Rams",
+            "M4: ATS Trends": "TAKE: Los Angeles Rams",
+            "M5: Rest": "PUSH",
+            "M6: Sharp Money": "N/A",
+            "M7: QB Injury Edge": "PUSH",
+            "M8: Line Movement": "PUSH",
+            "CONSENSUS": "TAKE: Kansas City Chiefs",
+            "Sharp: Circa": "TAKE: Los Angeles Rams",
+            "Sharp: DraftKings": "TAKE: Los Angeles Rams"
+          },
+          "detail": {
+            "M1: Normal Score": {
+              "home": 22,
+              "away": 24
+            },
+            "M2: Relevance": {
+              "home": 30.9336,
+              "away": 40.807
+            },
+            "M3: Efficiency": {
+              "margin": -1.4
+            },
+            "M4: ATS Trends": {
+              "home": 8,
+              "away": 4
+            },
+            "M5: Rest": {
+              "home": 8,
+              "away": 7,
+              "home_last3": 0,
+              "away_last3": 0
+            },
+            "M6: Sharp Money": {
+              "home_b": null,
+              "home_m": null,
+              "away_b": null,
+              "away_m": null
+            },
+            "M7: QB Injury Edge": {
+              "home_status": "Ty Simpson (Out) -> Matthew Stafford (Active) starting",
+              "away_status": "Garrett Nussmeier (Out) -> Patrick Mahomes (Active) starting",
+              "home_rb": "Dean Connors (Injured Reserve) -> Blake Corum (Active) starting",
+              "away_rb": "Brashard Smith (Injured Reserve) -> Kenneth Walker III (Active) starting",
+              "home_mlb": "Nate Landman (Active)",
+              "away_mlb": "Nick Bolton (Active)",
+              "home_impact": 7.0,
+              "away_impact": 7.0
+            },
+            "M8: Line Movement": {
+              "open_home": -3.5,
+              "current_home": -1.5,
+              "delta": 2.0,
+              "crosses_key": true,
+              "size": 2.0,
+              "sources": [
+                "circa",
+                "dk"
+              ],
+              "circa": {
+                "first": 1.5,
+                "last": 1.0,
+                "delta": -0.5
+              },
+              "conflict": true,
+              "vs_consensus": null
+            }
+          },
+          "team_home": "Los Angeles Rams",
+          "team_away": "Kansas City Chiefs",
+          "start": "2026-12-04T01:15Z",
+          "sharp_books": {
+            "circa": {
+              "home_b": 39.0,
+              "home_m": 45.0,
+              "away_b": 61.0,
+              "away_m": 55.0,
+              "line": "+1",
+              "thin": false
+            },
+            "dk": {
+              "home_b": 45.0,
+              "home_m": 46.0,
+              "away_b": 55.0,
+              "away_m": 54.0,
+              "line": "-1.5",
+              "thin": false
+            }
+          },
+          "home_id": "14",
+          "away_id": "12",
+          "espn_home": "Los Angeles Rams",
+          "espn_away": "Kansas City Chiefs",
+          "event_id": "401873096",
+          "score": {
+            "value": -14.5,
+            "tier": "Conflicted",
+            "star": false,
+            "why": [
+              {
+                "t": "Consensus confidence 53%"
+              },
+              {
+                "t": "2 of 4 models back it"
+              },
+              {
+                "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+                "warn": true
+              },
+              {
+                "t": "Fits a losing pattern: No line move yet (17-20, 46%)",
+                "warn": true
+              }
+            ],
+            "x": {
+              "conf": 0.1,
+              "agree": 0.5,
+              "sharp": -1.0,
+              "tier": 0.0,
+              "line": 0.0,
+              "pattern": 0.0,
+              "loss": 1.0
+            },
+            "wv": 0
+          },
+          "locked_run": "2026-12-03T20:00:26-05:00"
+        }
+      ]
     }
   ]
 }
