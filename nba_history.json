@@ -1,7 +1,191 @@
 {
   "sport": "NBA",
-  "updated": "2026-12-04T06:55:02-05:00",
+  "updated": "2026-12-05T06:55:01-05:00",
   "days": {
+    "2026-12-04": [
+      {
+        "game": "Atlanta Hawks (H) vs Philadelphia 76ers (A)",
+        "team_home": "Atlanta Hawks",
+        "team_away": "Philadelphia 76ers",
+        "line": "PHI -1.5",
+        "favorite": "Philadelphia 76ers -fav",
+        "final": "Atlanta Hawks 107, Philadelphia 76ers 98",
+        "cover": "Atlanta Hawks",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-04T18:45:08-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-28T06:56:31-0500",
+            "n": 2,
+            "sp": 0.0,
+            "best_h": 1.5,
+            "best_a": 1.5,
+            "tot": 230.0
+          },
+          "close": {
+            "t": "2026-12-04T18:45:08-0500",
+            "n": 13,
+            "sp": 1,
+            "best_h": 1.5,
+            "best_a": 0,
+            "tot": 225.5,
+            "pin_sp": 1,
+            "pin_h": -103,
+            "pin_a": -105,
+            "pin_tot": 226,
+            "pin_ml": [
+              102,
+              -110
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Philadelphia 76ers",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Atlanta Hawks",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Atlanta Hawks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Philadelphia 76ers",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Atlanta Hawks",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "Atlanta Hawks",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Atlanta Hawks",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Dallas Mavericks (H) vs San Antonio Spurs (A)",
+        "team_home": "Dallas Mavericks",
+        "team_away": "San Antonio Spurs",
+        "line": "SA -8.5",
+        "favorite": "San Antonio Spurs -fav",
+        "final": "Dallas Mavericks 122, San Antonio Spurs 129",
+        "cover": "Dallas Mavericks",
+        "status": null,
+        "confidence": "50%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-04T21:15:08-05:00",
+        "score": null,
+        "market": {
+          "open": {
+            "t": "2026-11-28T06:56:31-0500",
+            "n": 2,
+            "sp": 8.5,
+            "best_h": 8.5,
+            "best_a": -8.5,
+            "tot": 223.0
+          },
+          "close": {
+            "t": "2026-12-04T21:15:08-0500",
+            "n": 13,
+            "sp": 8.5,
+            "best_h": 9,
+            "best_a": -8.5,
+            "tot": 224.5,
+            "pin_sp": 9,
+            "pin_h": -102,
+            "pin_a": -108,
+            "pin_tot": 225,
+            "pin_ml": [
+              286,
+              -325
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Dallas Mavericks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Dallas Mavericks",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M7: Injury Edge": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Dallas Mavericks",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "SPLIT",
+            "result": null
+          },
+          "Sharp: Circa": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "San Antonio Spurs",
+            "result": "LOSS"
+          }
+        }
+      }
+    ],
     "2026-12-03": [
       {
         "game": "Miami Heat (H) vs Washington Wizards (A)",
