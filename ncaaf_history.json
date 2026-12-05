@@ -1,7 +1,604 @@
 {
   "sport": "NCAAF",
-  "updated": "2026-12-04T06:35:02-05:00",
+  "updated": "2026-12-05T06:35:02-05:00",
   "days": {
+    "2026-12-04": [
+      {
+        "game": "Liberty Flames (H) vs Jacksonville State Gamecocks (A)",
+        "team_home": "Liberty Flames",
+        "team_away": "Jacksonville State Gamecocks",
+        "line": "LIB -12.5",
+        "favorite": "Liberty Flames -fav",
+        "final": "Liberty Flames 17, Jacksonville State Gamecocks 20",
+        "cover": "Jacksonville State Gamecocks",
+        "status": null,
+        "confidence": "76%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-04T17:45:03-05:00",
+        "score": {
+          "value": 4.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 76%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Sharps against consensus &middot; Confidence 75%+ &middot; Consensus on the favorite (19-33, 37%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8667,
+            "agree": 0.75,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-28T18:00:05-0500",
+            "n": 1,
+            "sp": -12.5,
+            "best_h": -12.5,
+            "best_a": 12.5,
+            "tot": 51.5
+          },
+          "close": {
+            "t": "2026-12-04T17:45:03-0500",
+            "n": 12,
+            "sp": -11.5,
+            "best_h": -11.5,
+            "best_a": 12.5,
+            "tot": 50.5,
+            "pin_sp": -11.5,
+            "pin_h": -108,
+            "pin_a": -104,
+            "pin_tot": 50.5,
+            "pin_ml": [
+              -496,
+              401
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Liberty Flames",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Liberty Flames",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Jacksonville State Gamecocks",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Liberty Flames",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Jacksonville State Gamecocks",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Liberty Flames",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Jacksonville State Gamecocks",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Jacksonville State Gamecocks",
+            "result": "WIN"
+          }
+        }
+      },
+      {
+        "game": "Georgia Southern Eagles (H) vs Louisiana Tech Bulldogs (A)",
+        "team_home": "Georgia Southern Eagles",
+        "team_away": "Louisiana Tech Bulldogs",
+        "line": "GASO -3",
+        "favorite": "Georgia Southern Eagles -fav",
+        "final": "Georgia Southern Eagles 41, Louisiana Tech Bulldogs 17",
+        "cover": "Georgia Southern Eagles",
+        "status": null,
+        "confidence": "76%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-04T18:45:03-05:00",
+        "score": {
+          "value": 12.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 76%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Most sharp sources lean the other way (2 of 2: Circa, DraftKings)",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Sharps against consensus &middot; No line move yet &middot; Consensus on the favorite (8-23, 26%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8667,
+            "agree": 0.75,
+            "sharp": -1.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-28T23:30:17-0500",
+            "n": 8,
+            "sp": -2.0,
+            "best_h": 0,
+            "best_a": 3.5,
+            "tot": 52.0
+          },
+          "close": {
+            "t": "2026-12-04T18:45:03-0500",
+            "n": 12,
+            "sp": -3.5,
+            "best_h": -3,
+            "best_a": 3.5,
+            "tot": 50.5,
+            "pin_sp": -3.5,
+            "pin_h": 101,
+            "pin_a": -113,
+            "pin_tot": 50.5,
+            "pin_ml": [
+              -169,
+              151
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Georgia Southern Eagles",
+            "result": "WIN"
+          },
+          "M2: Relevance": {
+            "pick": "Georgia Southern Eagles",
+            "result": "WIN"
+          },
+          "M3: Efficiency": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          },
+          "M4: ATS Trends": {
+            "pick": "Georgia Southern Eagles",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "Georgia Southern Eagles",
+            "result": "WIN"
+          },
+          "Sharp: Circa": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Louisiana Tech Bulldogs",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Utah Utes (H) vs Texas Tech Red Raiders (A)",
+        "team_home": "Utah Utes",
+        "team_away": "Texas Tech Red Raiders",
+        "line": "UTAH -2.5",
+        "favorite": "Utah Utes -fav",
+        "final": "Utah Utes 34, Texas Tech Red Raiders 33",
+        "cover": "Texas Tech Red Raiders",
+        "status": null,
+        "confidence": "76%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-04T19:45:03-05:00",
+        "score": {
+          "value": 19.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 76%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "The line has moved against it",
+              "warn": true
+            },
+            {
+              "t": "Fits a losing pattern: Confidence 75%+ &middot; Consensus on the favorite (90-101, 47%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8667,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": -1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-27T06:35:34-0500",
+            "n": 3,
+            "sp": -2.5,
+            "best_h": -2.5,
+            "best_a": 2.5,
+            "tot": 58.0
+          },
+          "close": {
+            "t": "2026-12-04T19:45:03-0500",
+            "n": 12,
+            "sp": -1.5,
+            "best_h": -1,
+            "best_a": 1.5,
+            "tot": 62.5,
+            "pin_sp": -1,
+            "pin_h": -103,
+            "pin_a": -109,
+            "pin_tot": 62.5,
+            "pin_ml": [
+              -108,
+              -102
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Utah Utes",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Utah Utes",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "Texas Tech Red Raiders",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "Utah Utes",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Texas Tech Red Raiders",
+            "result": "WIN"
+          },
+          "CONSENSUS": {
+            "pick": "Utah Utes",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Texas Tech Red Raiders",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Utah Utes",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "Boise State Broncos (H) vs San Diego State Aztecs (A)",
+        "team_home": "Boise State Broncos",
+        "team_away": "San Diego State Aztecs",
+        "line": "BOIS -17.5",
+        "favorite": "Boise State Broncos -fav",
+        "final": "Boise State Broncos 28, San Diego State Aztecs 17",
+        "cover": "San Diego State Aztecs",
+        "status": null,
+        "confidence": "51%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-04T19:45:03-05:00",
+        "score": {
+          "value": 21.5,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 51%"
+            },
+            {
+              "t": "2 of 4 models back it"
+            },
+            {
+              "t": "Sharp sources side with it (lean money gap, 1 pts)"
+            },
+            {
+              "t": "The line has moved toward it"
+            },
+            {
+              "t": "Fits a losing pattern: Consensus on the favorite (168-177, 49%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.0333,
+            "agree": 0.5,
+            "sharp": 1.0,
+            "tier": 0.0,
+            "line": 1.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-27T06:35:34-0500",
+            "n": 8,
+            "sp": -15.75,
+            "best_h": -15.5,
+            "best_a": 16,
+            "tot": 58.25
+          },
+          "close": {
+            "t": "2026-12-04T19:45:03-0500",
+            "n": 12,
+            "sp": -17.5,
+            "best_h": -17,
+            "best_a": 17.5,
+            "tot": 55.5,
+            "pin_sp": -17.5,
+            "pin_h": -101,
+            "pin_a": -111,
+            "pin_tot": 55,
+            "pin_ml": [
+              -762,
+              576
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "Boise State Broncos",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "Boise State Broncos",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "San Diego State Aztecs",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "San Diego State Aztecs",
+            "result": "WIN"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "Boise State Broncos",
+            "result": "LOSS"
+          },
+          "CONSENSUS": {
+            "pick": "Boise State Broncos",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "Boise State Broncos",
+            "result": "LOSS"
+          },
+          "Sharp: DraftKings": {
+            "pick": "Boise State Broncos",
+            "result": "LOSS"
+          }
+        }
+      },
+      {
+        "game": "New Mexico Lobos (H) vs North Dakota State Bison (A)",
+        "team_home": "New Mexico Lobos",
+        "team_away": "North Dakota State Bison",
+        "line": "UNM -9.5",
+        "favorite": "New Mexico Lobos -fav",
+        "final": "New Mexico Lobos 30, North Dakota State Bison 27",
+        "cover": "North Dakota State Bison",
+        "status": null,
+        "confidence": "76%",
+        "sharp": {
+          "home_b": null,
+          "home_m": null,
+          "away_b": null,
+          "away_m": null
+        },
+        "graded_run": "2026-12-04T20:45:03-05:00",
+        "score": {
+          "value": 27.25,
+          "tier": "Weak",
+          "star": false,
+          "why": [
+            {
+              "t": "Consensus confidence 76%"
+            },
+            {
+              "t": "3 of 4 models back it"
+            },
+            {
+              "t": "Fits a losing pattern: No sharp consensus &middot; No line move yet &middot; Confidence 60%+ &middot; Consensus on the favorite (8-21, 28%)",
+              "warn": true
+            }
+          ],
+          "x": {
+            "conf": 0.8667,
+            "agree": 0.75,
+            "sharp": 0.0,
+            "tier": 0.0,
+            "line": 0.0,
+            "pattern": 0.0,
+            "loss": 1.0
+          },
+          "wv": 0
+        },
+        "market": {
+          "open": {
+            "t": "2026-11-29T23:30:17-0500",
+            "n": 8,
+            "sp": -7.0,
+            "best_h": -6.5,
+            "best_a": 7.5,
+            "tot": 39.75,
+            "pin_sp": -7,
+            "pin_h": -108,
+            "pin_a": -104,
+            "pin_tot": 39.5,
+            "pin_ml": [
+              -284,
+              245
+            ]
+          },
+          "close": {
+            "t": "2026-12-04T20:45:03-0500",
+            "n": 8,
+            "sp": -9.5,
+            "best_h": -8.5,
+            "best_a": 9.5,
+            "tot": 37.5,
+            "pin_sp": -9.5,
+            "pin_h": -105,
+            "pin_a": -107,
+            "pin_tot": 37,
+            "pin_ml": [
+              -339,
+              288
+            ]
+          }
+        },
+        "picks": {
+          "M1: Normal Score": {
+            "pick": "New Mexico Lobos",
+            "result": "LOSS"
+          },
+          "M2: Relevance": {
+            "pick": "New Mexico Lobos",
+            "result": "LOSS"
+          },
+          "M3: Efficiency": {
+            "pick": "North Dakota State Bison",
+            "result": "WIN"
+          },
+          "M4: ATS Trends": {
+            "pick": "New Mexico Lobos",
+            "result": "LOSS"
+          },
+          "M5: Rest": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "M6: Sharp Money": {
+            "pick": "N/A",
+            "result": null
+          },
+          "M8: Line Movement": {
+            "pick": "PUSH",
+            "result": null
+          },
+          "CONSENSUS": {
+            "pick": "New Mexico Lobos",
+            "result": "LOSS"
+          },
+          "Sharp: Circa": {
+            "pick": "North Dakota State Bison",
+            "result": "WIN"
+          },
+          "Sharp: DraftKings": {
+            "pick": "New Mexico Lobos",
+            "result": "LOSS"
+          }
+        }
+      }
+    ],
     "2026-12-03": [],
     "2026-12-02": [],
     "2026-12-01": [],
